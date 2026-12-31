@@ -601,3 +601,18 @@ Effacer le classement ¦ Rangliste löschen ¦ Clear the ranking ¦ Borrar la cl
 cliquez dans la page pour activer l'écoute ¦ klickt auf die Seite, um den Ton zu aktivieren ¦ click the page to enable listening ¦ haced clic en la página para activar la escucha
 Extraits de 30 s choisis par Deezer (en général le refrain) : aucun compte, aucun abonnement, rien à installer. La visualisation analyse directement la musique. ¦ Von Deezer gewählte Ausschnitte von 30 s (meist der Refrain): kein Konto, kein Abo, nichts zu installieren. Die Visualisierung reagiert direkt auf die Musik. ¦ 30 s clips chosen by Deezer (usually the chorus): no account, no subscription, nothing to install. The visuals react directly to the music. ¦ Extractos de 30 s elegidos por Deezer (normalmente el estribillo): sin cuenta, sin suscripción, nada que instalar. La visualización analiza directamente la música.
 logiciel libre (GPL v3), code source ¦ freie Software (GPL v3), Quellcode ¦ free software (GPL v3), source code ¦ software libre (GPL v3), código fuente
+📖 Mode d'emploi ¦ 📖 Anleitung ¦ 📖 Manual ¦ 📖 Instrucciones
+Mode d'emploi ¦ Anleitung ¦ Manual ¦ Instrucciones
+📤 Partager le jeu ¦ 📤 Spiel teilen ¦ 📤 Share the game ¦ 📤 Compartir el juego
+Par Internet ¦ Über das Internet ¦ Over the internet ¦ Por Internet
+Windows, Mac et Android, avec le mode d'emploi. ¦ Windows, Mac und Android, mit Anleitung. ¦ Windows, Mac and Android, with the manual. ¦ Windows, Mac y Android, con las instrucciones.
+Envoyer le lien ¦ Link senden ¦ Send the link ¦ Enviar el enlace
+Copier le lien ¦ Link kopieren ¦ Copy the link ¦ Copiar el enlace
+Lien copié. ¦ Link kopiert. ¦ Link copied. ¦ Enlace copiado.
+Sans Internet, pour Android ¦ Ohne Internet, für Android ¦ Without internet, for Android ¦ Sin Internet, para Android
+Le téléphone de votre ami doit être sur le même Wi-Fi que cet appareil. ¦ Das Handy eures Freundes muss im selben WLAN sein wie dieses Gerät. ¦ Your friend's phone must be on the same Wi-Fi as this device. ¦ El teléfono de vuestro amigo debe estar en el mismo Wi-Fi que este dispositivo.
+Envoyer l'app ¦ App senden ¦ Send the app ¦ Enviar la app
+Pour jouer ce soir, vos amis n'ont rien à installer : ils scannent le QR code de l'accueil. ¦ Zum Mitspielen müssen eure Freunde nichts installieren: Sie scannen den QR-Code auf der Startseite. ¦ To play tonight, your friends have nothing to install: they scan the QR code on the home screen. ¦ Para jugar hoy, vuestros amigos no tienen que instalar nada: escanean el código QR de la pantalla de inicio.
+Blind Test, le quiz musical entre amis : ¦ Blind Test, das Musikquiz unter Freunden: ¦ Blind Test, the music quiz for friends: ¦ Blind Test, el quiz musical entre amigos:
+📖 Comment jouer ? ¦ 📖 Wie spielt man? ¦ 📖 How to play? ¦ 📖 ¿Cómo se juega?
+📖 Mon manuel ¦ 📖 Mein Handbuch ¦ 📖 My manual ¦ 📖 Mi manual

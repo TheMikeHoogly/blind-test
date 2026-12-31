@@ -2273,3 +2273,51 @@ body.phonemode .ans-table .row {
 .ingame .about {
   display: none;
 }
+
+/* Mode d'emploi et partage */
+#top-tools {
+  order: -8;
+  margin-bottom: 12px;
+}
+.join-ov .man {
+  max-width: 920px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+.man h2,
+.shr h2 {
+  margin: 0;
+}
+.man iframe {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  background: #fff;
+}
+.join-ov .shr {
+  max-width: 640px;
+  max-height: 100%;
+  overflow: auto;
+}
+.shr-in {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 14px;
+}
+.shr .qr {
+  width: min(210px, 60vw);
+  margin: 0 auto 10px;
+}
+.shr p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+.shr .btn-p,
+.shr-in .btn-s {
+  margin: 6px 4px 0;
+}

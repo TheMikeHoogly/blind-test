@@ -329,7 +329,16 @@ function pathCard() {
 }
 document.addEventListener('click', (e) => {
   if (e.target.id === 'b-path') showPath();
+  if (e.target.id === 'b-man') manualOpen();
+  if (e.target.id === 'b-man-x') $('man').remove();
 });
+/* Le mode d'emploi par-dessus la console ; il survit aux mises à jour de l'écran */
+function manualOpen() {
+  const d = document.createElement('div');
+  d.id = 'man';
+  d.innerHTML = `<button id="b-man-x">Fermer</button><iframe title="Mode d'emploi" src="/manual/${LANG}#play"></iframe>`;
+  document.body.appendChild(d);
+}
 /* Quitte la partie et oublie l'identité du téléphone */
 function forget() {
   delete ME.id;
@@ -1094,6 +1103,7 @@ function draw() {
         levBar() +
         pathCard() +
         statCard() +
+        '<button id="b-man" style="width:100%">📖 Comment jouer ?</button>' +
         emoBar(),
     );
   if (p === 'wait') return shell(center('⏳', 'Tu entres à la prochaine chanson', 'La manche en cours se termine.'));

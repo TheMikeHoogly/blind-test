@@ -48,6 +48,7 @@ Three rules hold everything together:
 | `touch.js` | The answer consoles, on a shared touch screen; also the scoring used with phones |
 | `effects.js`, `visuals-ui.js` | Sounds, confetti; choice of the visuals |
 | `lyrics-sync.js`, `karaoke.js` | Lyrics: finding, timing, display, challenge |
+| `share.js` | Manual and sharing windows |
 | `events.js` | Connects the buttons and starts the page |
 
 They are plain scripts sharing one scope, not modules, so that the page also works by double-click, without the server.
@@ -73,6 +74,8 @@ Year placed correctly, artist, title: 1 point each. Hitting STOP is a bet: +2 if
 | Route | Who | Purpose |
 | --- | --- | --- |
 | `/blindtest.html`, `/j` | host, phones | The two pages |
+| `/manual/fr` (`de`, `en`, `es`) | everyone | The manual, the same page as the PDF |
+| `/app.apk` | everyone | The Android app, if the program knows one |
 | `/api/join`, `/api/act`, `/api/leave` | phones | Join or update a profile, send a choice, leave |
 | `/api/events` | phones | Stream of states |
 | `/api/host/events`, `/api/host/push` | host | Stream of actions; states to deliver |
@@ -84,7 +87,7 @@ Recorded games are kept in `BlindTest/parties.json`, in the user's settings fold
 
 ## Adding a music source
 
-`music.js` calls `FULL`, an optional provider of complete tracks, which is `null` in this repository. To write one for your own use, put `source.js` (and `translations.txt`, which may be empty) in a folder outside the repository and build with `python3 tools/build.py --plugin FOLDER`. The script runs right after `music.js` and defines:
+`music.js` calls `FULL`, an optional provider of complete tracks, which is `null` in this repository. To write one for your own use, put `source.js` and `translations.txt` (which may be empty), and optionally `manual.html`, in a folder outside the repository and build with `python3 tools/build.py --plugin FOLDER`. The script runs right after `music.js` and defines:
 
 ```js
 SRC_INFO.mysource = { label: 'My source', cache: 'bt_cache_mysource' };

@@ -63,6 +63,7 @@ public class ServerService extends Service {
                 getApplicationInfo().nativeLibraryDir + "/libblindtest.so", "-no-open", "-with-parent");
             b.environment().put("BLINDTEST_ADDRS", addrs.getPath());
             b.environment().put("BLINDTEST_STATS", new File(getFilesDir(), "BlindTest/parties.json").getPath());
+            b.environment().put("BLINDTEST_APK", ApkProvider.apk(this).getPath());
             b.environment().put("HOME", getFilesDir().getPath());
             b.environment().put("TMPDIR", getCacheDir().getPath());
             b.directory(getFilesDir()).redirectErrorStream(true);

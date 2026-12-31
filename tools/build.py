@@ -7,7 +7,8 @@ Chaque page est un seul fichier HTML, sans dépendance : un marqueur /*__NOM__*/
 
     python3 tools/build.py [--plugin DOSSIER]
 
---plugin ajoute une source de musique personnelle : DOSSIER/source.js et DOSSIER/translations.txt
+--plugin ajoute une source de musique personnelle : DOSSIER/source.js, DOSSIER/translations.txt
+et, si on veut, DOSSIER/manual.html (un manuel de plus, visible seulement sur l'écran du jeu)
 (voir « Ajouter une source de musique » dans docs/ARCHITECTURE.md).
 """
 
@@ -17,12 +18,13 @@ import pathlib
 import re
 import subprocess
 
+from manual import common, fill as fill_manual, pages
 from translations import dictionary
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # Les scripts de la partie, dans l'ordre : ils partagent la même portée, le dernier branche les boutons et démarre.
-HOST_SCRIPTS = ["setup", "game", "touch", "effects", "lyrics-sync", "karaoke", "visuals-ui", "events"]
+HOST_SCRIPTS = ["setup", "game", "touch", "effects", "lyrics-sync", "karaoke", "visuals-ui", "share", "events"]
 
 
 def read(path):
@@ -41,9 +43,9 @@ def as_json(value):
 
 
 def fill(page, **parts):
-    """Remplace chaque marqueur /*__NOM__*/ (et la valeur vide « [] », « {} » ou « '' » qui le suit)."""
+    """Remplace chaque marqueur /*__NOM__*/ (et la valeur vide « [] », « {} », « '' » ou « false » qui le suit)."""
     for name, content in parts.items():
-        mark = re.compile(r"/\*__%s__\*/\s*(?:\[\]|\{\}|'')?" % name)
+        mark = re.compile(r"/\*__%s__\*/\s*(?:\[\]|\{\}|''|false)?" % name)
         assert len(mark.findall(page)) == 1, f"marqueur {name} absent ou en double"
         page = mark.sub(lambda _: content, page)
     return page
@@ -94,6 +96,7 @@ def main():
         COUNTRIES_RAW=as_json(read("data/countries.txt")),
     )
     version = re.search(r'version\s*= "(.+?)"', read("server/main.go")).group(1)
+    has_own_manual = "true" if plugin and (plugin / "manual.html").exists() else "false"
     host = fill(
         read("web/host.html"),
         VERSION=version,
@@ -109,6 +112,7 @@ def main():
         NET=script("net"),
         STATS=script("stats"),
         MAIN="\n".join(script(name) for name in HOST_SCRIPTS),
+        OWN_MANUAL=has_own_manual,
     )
     phone = fill(
         read("web/phone.html"),
@@ -122,6 +126,12 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     (out / "blindtest.html").write_text(host, encoding="utf8", newline="\n")
     (out / "phone.html").write_text(phone, encoding="utf8", newline="\n")
+    for lang, (_, html) in pages().items():
+        (out / f"manual_{lang}.html").write_text(html, encoding="utf8", newline="\n")
+    own = plugin and plugin / "manual.html"
+    (out / "manual_perso.html").write_text(
+        fill_manual(own.read_text(encoding="utf8"), common()) if own and own.exists() else "", encoding="utf8"
+    )
     print("pages prêtes :", len(host), len(phone), "(avec source personnelle)" if plugin else "")
 
 

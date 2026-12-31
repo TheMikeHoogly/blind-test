@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.18 (31.12.2026)
+
+- New one-page manual, also available inside the game, on the host screen and on each phone.
+- “Share the game”: QR code to the download page; on Android, send the app itself, or let a friend install it over the same Wi-Fi without internet.
+- Fixed: the picture of the phone was missing from the PDF manuals.
+
 ## 2.17 (31.12.2026)
 
 - First public version, as free software (GPL v3 or later). Source code split into documented files.

@@ -1,14 +1,18 @@
-"""Textes du mode d'emploi, une page A4 par langue. Clé : code de langue -> (nom du fichier PDF, textes du modèle)."""
+"""Textes du mode d'emploi, une page A4 par langue, aussi affichée dans le jeu. Clé : code de langue -> (nom du fichier PDF, textes du modèle)."""
 
 X = '<code>xattr -cr "/Applications/Blind Test.app"</code>'
 li = lambda *a: "".join(f"<li>{x}</li>" for x in a)
+cards = lambda *a: "".join(f"<li><div>{x}</div></li>" for x in a)
 p = lambda *a: "".join(f"<p>{x}</p>" for x in a)
 T = {
     "fr": (
         "Mode_d_emploi_FR.pdf",
         dict(
             slogan="Un appareil joue la musique, chacun répond sur son téléphone.",
-            need="1 PC, 1 Mac ou 1 téléphone Android<br>1 téléphone par joueur<br>le même Wi-Fi pour tous",
+            opt="propositions",
+            title="mode d'emploi",
+            get="<b>Téléchargez le jeu</b>, gratuit et libre, ou touchez <b>📤 Partager</b> dans celui d'un ami.",
+            need=li("1 PC, Mac ou Android", "1 téléphone par joueur", "le même Wi-Fi"),
             s1="Installer, une seule fois",
             andt="Android, sans ordinateur",
             pc=li(
@@ -31,7 +35,7 @@ T = {
                     "Pas de Wi-Fi ? Activez le <b>partage de connexion</b> : les autres s'y connectent.",
                 )
             },
-            warn="Ces avertissements sont normaux : le jeu n'a pas de signature payante. Un iPhone peut jouer, mais pas héberger la partie.",
+            warn="Ces avertissements sont normaux (pas de signature payante). Un iPhone peut jouer, mais pas héberger.",
             s2="Lancer une partie",
             go=li(
                 "Choisissez votre <b>langue</b> en haut. Musique : gardez <b>Deezer</b> (extraits de 30 s, sans compte), puis « Tester le son ».",
@@ -39,19 +43,16 @@ T = {
                 "Touchez <b>Commencer la partie</b>. Sur une télé : bouton « Plein écran ».",
             ),
             s3="Jouer",
-            play=li(
-                "Placez l'<b>année</b> dans votre frise, avant ou après vos cartes.",
-                "Choisissez l'<b>artiste</b> et le <b>titre</b>. Chaque bonne réponse vaut 1 point.",
-                "Sûr de vous ? Touchez <b>STOP</b>. Tout juste : +2. Une faute : −1. Plus de fautes : 0 point et −2 !",
+            play=cards(
+                "<b>L'année.</b> Placez la chanson dans votre frise, avant ou après vos cartes.",
+                "<b>L'artiste et le titre.</b> Touchez vos réponses. Chaque bonne réponse vaut 1 point.",
+                "<b>STOP, si vous osez !</b> Tout juste : <b>+2</b>. Une faute : <b>−1</b>. Plus de fautes : 0 point et <b>−2</b>.",
             ),
-            lv0="Niveau, choisi avant la partie",
-            lv1="Propositions",
             l1="Découverte",
             l2="Facile",
             l3="Moyen",
             l4="Mélomane",
-            l4n="8, qui se ressemblent",
-            tips="En <b>✨ Auto</b>, l'aide suit vos réussites. Après un stop, il vous reste 5 à 18 s. Pour chanter : <b>Sing</b>.",
+            tips="Chacun choisit son niveau avant la partie. En <b>✨ Auto</b>, l'aide suit vos réussites. Après un stop, il reste 5 à 18 s aux autres. Pour chanter : <b>Sing</b>.",
             s4="Un souci ?",
             help=p(
                 "<b>Un téléphone ne se connecte pas :</b> même Wi-Fi pour tous (ni 4G/5G, ni réseau invité), VPN coupé, pare-feu autorisé.",
@@ -64,7 +65,10 @@ T = {
         "Anleitung_DE.pdf",
         dict(
             slogan="Ein Gerät spielt die Musik, alle antworten auf dem eigenen Handy.",
-            need="1 PC, 1 Mac oder 1 Android-Handy<br>1 Handy pro Person<br>dasselbe WLAN für alle",
+            opt="Vorschläge",
+            title="Anleitung",
+            get="<b>Spiel herunterladen</b>, gratis und frei, oder im Spiel eines Freundes <b>📤 Teilen</b> antippen.",
+            need=li("1 PC, Mac oder Android", "1 Handy pro Person", "dasselbe WLAN"),
             s1="Einmal installieren",
             andt="Android, ohne Computer",
             pc=li(
@@ -87,7 +91,7 @@ T = {
                     "Kein WLAN? <b>Hotspot</b> einschalten, die anderen verbinden sich damit.",
                 )
             },
-            warn="Diese Warnungen sind normal: Das Spiel hat keine kostenpflichtige Signatur. Mit dem iPhone kann man mitspielen, aber kein Spiel hosten.",
+            warn="Diese Warnungen sind normal (keine bezahlte Signatur). Ein iPhone kann mitspielen, aber nicht hosten.",
             s2="Spiel starten",
             go=li(
                 "Oben die <b>Sprache</b> wählen. Musik: bei <b>Deezer</b> bleiben (Ausschnitte von 30 s, ohne Konto), dann «Ton testen».",
@@ -95,19 +99,16 @@ T = {
                 "<b>Spiel starten</b> antippen. Am Fernseher: «Vollbild».",
             ),
             s3="Spielen",
-            play=li(
-                "Das <b>Jahr</b> in die Zeitleiste einordnen, vor oder nach euren Karten.",
-                "<b>Interpret</b> und <b>Titel</b> wählen. Jede richtige Antwort gibt 1 Punkt.",
-                "Sicher? <b>STOPP</b> antippen. Alles richtig: +2. Ein Fehler: −1. Mehr Fehler: 0 Punkte und −2!",
+            play=cards(
+                "<b>Das Jahr.</b> Ordnet den Song in eure Zeitleiste ein, vor oder nach euren Karten.",
+                "<b>Interpret und Titel.</b> Tippt eure Antworten an. Jede richtige Antwort gibt 1 Punkt.",
+                "<b>STOPP, wenn ihr euch traut!</b> Alles richtig: <b>+2</b>. Ein Fehler: <b>−1</b>. Mehr Fehler: 0 Punkte und <b>−2</b>.",
             ),
-            lv0="Stufe, vor dem Spiel gewählt",
-            lv1="Vorschläge",
             l1="Entdecken",
             l2="Leicht",
             l3="Mittel",
             l4="Musikfan",
-            l4n="8, die sich ähneln",
-            tips="Mit <b>✨ Auto</b> passt sich die Hilfe eurem Erfolg an. Nach einem Stopp bleiben 5 bis 18 s. Zum Mitsingen: <b>Sing</b>.",
+            tips="Alle wählen ihre Stufe vor dem Spiel. Mit <b>✨ Auto</b> passt sich die Hilfe eurem Erfolg an. Nach einem Stopp bleiben den anderen 5 bis 18 s. Zum Mitsingen: <b>Sing</b>.",
             s4="Ein Problem?",
             help=p(
                 "<b>Ein Handy verbindet sich nicht:</b> dasselbe WLAN für alle (nicht 4G/5G, kein Gastnetz), VPN aus, Firewall erlaubt.",
@@ -120,7 +121,10 @@ T = {
         "Manual_EN.pdf",
         dict(
             slogan="One device plays the music, everyone answers on their phone.",
-            need="1 PC, 1 Mac or 1 Android phone<br>1 phone per player<br>the same Wi-Fi for all",
+            opt="options",
+            title="manual",
+            get="<b>Download the game</b>, free and open source, or tap <b>📤 Share</b> in a friend's game.",
+            need=li("1 PC, Mac or Android", "1 phone per player", "the same Wi-Fi"),
             s1="Install, just once",
             andt="Android, no computer",
             pc=li(
@@ -151,19 +155,16 @@ T = {
                 "Tap <b>Start the game</b>. On a TV: “Full screen” button.",
             ),
             s3="Play",
-            play=li(
-                "Place the <b>year</b> in your timeline, before or after your cards.",
-                "Choose the <b>artist</b> and the <b>title</b>. Each right answer is worth 1 point.",
-                "Are you sure? Tap <b>STOP</b>. All right: +2. One mistake: −1. More mistakes: 0 points and −2!",
+            play=cards(
+                "<b>The year.</b> Place the song in your timeline, before or after your cards.",
+                "<b>The artist and the title.</b> Tap your answers. Each right answer is worth 1 point.",
+                "<b>STOP, if you dare!</b> All right: <b>+2</b>. One mistake: <b>−1</b>. More mistakes: 0 points and <b>−2</b>.",
             ),
-            lv0="Level, chosen before the game",
-            lv1="Options",
             l1="Discovery",
             l2="Easy",
             l3="Medium",
             l4="Music buff",
-            l4n="8 look-alikes",
-            tips="With <b>✨ Auto</b>, the help follows your results. After a stop, you have 5 to 18 s left. To sing along: <b>Sing</b>.",
+            tips="Everyone chooses a level before the game. With <b>✨ Auto</b>, the help follows your results. After a stop, the others have 5 to 18 s left. To sing along: <b>Sing</b>.",
             s4="A problem?",
             help=p(
                 "<b>A phone cannot connect:</b> same Wi-Fi for all (not 4G/5G, not a guest network), VPN off, firewall allowed.",
@@ -176,7 +177,10 @@ T = {
         "Instrucciones_ES.pdf",
         dict(
             slogan="Un dispositivo pone la música y cada uno responde en su teléfono.",
-            need="1 PC, 1 Mac o 1 teléfono Android<br>1 teléfono por jugador<br>el mismo Wi-Fi para todos",
+            opt="opciones",
+            title="instrucciones",
+            get="<b>Descargad el juego</b>, gratis y libre, o tocad <b>📤 Compartir</b> en el de un amigo.",
+            need=li("1 PC, Mac o Android", "1 teléfono por jugador", "el mismo Wi-Fi"),
             s1="Instalar, una sola vez",
             andt="Android, sin ordenador",
             pc=li(
@@ -207,19 +211,16 @@ T = {
                 "Tocad <b>Empezar la partida</b>. En una tele: botón «Pantalla completa».",
             ),
             s3="Jugar",
-            play=li(
-                "Colocad el <b>año</b> en vuestra línea del tiempo, antes o después de vuestras cartas.",
-                "Elegid el <b>artista</b> y el <b>título</b>. Cada respuesta correcta vale 1 punto.",
-                "¿Seguros? Tocad <b>STOP</b>. Todo bien: +2. Un fallo: −1. Más fallos: 0 puntos y −2.",
+            play=cards(
+                "<b>El año.</b> Colocad la canción en vuestra línea del tiempo, antes o después de vuestras cartas.",
+                "<b>El artista y el título.</b> Tocad vuestras respuestas. Cada respuesta correcta vale 1 punto.",
+                "<b>¡STOP, si os atrevéis!</b> Todo bien: <b>+2</b>. Un fallo: <b>−1</b>. Más fallos: 0 puntos y <b>−2</b>.",
             ),
-            lv0="Nivel, elegido antes de la partida",
-            lv1="Opciones",
             l1="Descubrir",
             l2="Fácil",
             l3="Medio",
             l4="Melómano",
-            l4n="8, parecidas",
-            tips="Con <b>✨ Auto</b>, la ayuda sigue vuestros aciertos. Tras un stop quedan de 5 a 18 s. Para cantar: <b>Sing</b>.",
+            tips="Cada uno elige su nivel antes de la partida. Con <b>✨ Auto</b>, la ayuda sigue vuestros aciertos. Tras un stop, a los demás les quedan de 5 a 18 s. Para cantar: <b>Sing</b>.",
             s4="¿Algún problema?",
             help=p(
                 "<b>Un teléfono no se conecta:</b> el mismo Wi-Fi para todos (ni 4G/5G, ni red de invitados), VPN apagada, firewall permitido.",

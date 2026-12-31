@@ -35,12 +35,12 @@ import (
 
 const (
 	port       = "8777" // fixe : les réglages du navigateur sont liés à cette adresse
-	version    = "2.17"
+	version    = "2.18"
 	maxPlayers = 24
 	maxBody    = 16 << 10
 )
 
-//go:embed web/blindtest.html web/phone.html
+//go:embed web/*.html
 var embedded embed.FS
 
 type player struct {
@@ -588,6 +588,22 @@ func gameDel(w http.ResponseWriter, r *http.Request) {
 
 /* ---------- Démarrage ---------- */
 
+// apkFile est l'app Android à partager : indiquée par l'app elle-même (BLINDTEST_APK), ou posée à côté du programme
+// (ou dans un dossier « partager »). "" s'il n'y en a pas.
+func apkFile() string {
+	l := []string{os.Getenv("BLINDTEST_APK")}
+	if exe, err := os.Executable(); err == nil {
+		d := filepath.Dir(exe)
+		l = append(l, filepath.Join(d, "BlindTest_Android.apk"), filepath.Join(d, "partager", "BlindTest_Android.apk"))
+	}
+	for _, f := range l {
+		if s, err := os.Stat(f); f != "" && err == nil && s.Mode().IsRegular() {
+			return f
+		}
+	}
+	return ""
+}
+
 // openBrowser ouvre le jeu dans le navigateur.
 func openBrowser(u string) {
 	var err error
@@ -718,6 +734,29 @@ func main() {
 		}
 		http.Redirect(w, r, "/j", http.StatusFound)
 	})
+	// Modes d'emploi : manual_fr.html, manual_de.html… ; un manuel personnel éventuel reste sur l'appareil du jeu
+	mux.HandleFunc("/manual/", func(w http.ResponseWriter, r *http.Request) {
+		lang := strings.TrimPrefix(r.URL.Path, "/manual/")
+		b, err := fs.ReadFile(embedded, "web/manual_"+lang+".html")
+		if err != nil || len(b) == 0 || (lang == "perso" && !isLocal(r)) {
+			http.NotFound(w, r)
+			return
+		}
+		w.Header().Set("Content-Type", "text/html; charset=utf-8")
+		w.Header().Set("Cache-Control", "no-store")
+		w.Write(b)
+	})
+	// L'app Android, à installer sans Internet depuis le même Wi-Fi
+	mux.HandleFunc("/app.apk", func(w http.ResponseWriter, r *http.Request) {
+		f := apkFile()
+		if f == "" {
+			http.NotFound(w, r)
+			return
+		}
+		w.Header().Set("Content-Type", "application/vnd.android.package-archive")
+		w.Header().Set("Content-Disposition", `attachment; filename="BlindTest_Android.apk"`)
+		http.ServeFile(w, r, f)
+	})
 	mux.HandleFunc("/api/ping", func(w http.ResponseWriter, r *http.Request) {
 		reply(w, 200, map[string]string{"app": "blindtest", "v": stamp()})
 	})
@@ -727,7 +766,7 @@ func main() {
 	mux.HandleFunc("/api/leave", leave)
 	mux.HandleFunc("/api/events", phoneEvents)
 	mux.HandleFunc("/api/host/info", hostOnly(func(w http.ResponseWriter, r *http.Request) {
-		reply(w, 200, map[string]any{"app": "blindtest", "version": version, "os": runtime.GOOS, "addrs": localAddrs(), "max": maxPlayers})
+		reply(w, 200, map[string]any{"app": "blindtest", "version": version, "os": runtime.GOOS, "addrs": localAddrs(), "max": maxPlayers, "apk": apkFile() != ""})
 	}))
 	mux.HandleFunc("/api/host/events", hostOnly(hostEvents))
 	mux.HandleFunc("/api/host/push", hostOnly(push))

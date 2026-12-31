@@ -720,6 +720,27 @@ with sync_playwright() as p:
     H.click("#btn-next")
     H.wait_for_function("GAME.log.length===2&&GAME.cur.armed&&GAME.cur.state==='listen'")
     ok("absent de retour avec son score", H.evaluate("id=>GAME.scores[phoneIdx(id)]", lid) == 7)
+    # 7 bis. mode d'emploi et partage
+    ok(
+        "mode d'emploi en 4 langues, le manuel personnel reste sur l'ordinateur",
+        [http(base + "/manual/" + x) for x in ("fr", "de", "en", "es", "perso", "xx")] == [200] * 4 + [404] * 2,
+    )
+    H.evaluate("manualOpen('')")
+    time.sleep(0.8)
+    ok(
+        "mode d'emploi affiché dans le jeu, images comprises",
+        H.frames[-1].evaluate("document.images.length === 2 && [...document.images].every((i) => i.naturalWidth > 0)"),
+    )
+    H.evaluate("$('manual-ov').querySelector('[data-mclose]').click()")
+    H.evaluate("shareOpen()")
+    H.wait_for_selector("#share-ov .qr svg")
+    ok(
+        "partage : lien de téléchargement ; pas d'app Android annoncée si le programme n'en a pas",
+        "releases/latest" in H.inner_text("#share-ov")
+        and "app.apk" not in H.inner_text("#share-ov")
+        and http(base + "/app.apk") == 404,
+    )
+    H.evaluate("$('share-ov').querySelector('[data-mclose]').click()")
     # 8. sécurité et foule
     ok(
         "commandes réservées à l'ordinateur",

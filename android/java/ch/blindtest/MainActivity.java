@@ -148,6 +148,10 @@ public class MainActivity extends Activity {
         w.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, String u) {
+                if (u.startsWith("blindtest:")) {
+                    share(u.startsWith("blindtest:apk"), Uri.decode(u.substring(u.indexOf('?') + 1)));
+                    return true;
+                }
                 Uri x = Uri.parse(u);
                 String h = x.getHost() == null ? "" : x.getHost(), sc = x.getScheme() == null ? "" : x.getScheme();
                 if ((sc.equals("http") || sc.equals("https")) && (h.equals("127.0.0.1") || h.equals("localhost")))
@@ -163,6 +167,18 @@ public class MainActivity extends Activity {
         stage.addView(w, new FrameLayout.LayoutParams(-1, -1));
         w.loadUrl(url);
         return w;
+    }
+
+    /** Menu de partage du téléphone : le lien de téléchargement, avec ou sans l'app elle-même. */
+    private void share(boolean withApp, String text) {
+        Intent i = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text);
+        if (withApp) {
+            Uri apk = Uri.parse("content://" + ApkProvider.AUTHORITY + "/" + ApkProvider.NAME);
+            i.setType(ApkProvider.TYPE).putExtra(Intent.EXTRA_STREAM, apk);
+            i.setClipData(ClipData.newRawUri(ApkProvider.NAME, apk));
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        }
+        startActivity(Intent.createChooser(i, null).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
     }
 
     private void show(boolean me) {

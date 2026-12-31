@@ -4,8 +4,8 @@
 <key>CFBundleName</key><string>Blind Test</string>
 <key>CFBundleDisplayName</key><string>Blind Test</string>
 <key>CFBundleIdentifier</key><string>ch.huegli.blindtest</string>
-<key>CFBundleVersion</key><string>2.17</string>
-<key>CFBundleShortVersionString</key><string>2.17</string>
+<key>CFBundleVersion</key><string>2.18</string>
+<key>CFBundleShortVersionString</key><string>2.18</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleExecutable</key><string>BlindTest</string>
 <key>CFBundleIconFile</key><string>icon</string>
