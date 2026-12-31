@@ -1,0 +1,213 @@
+# Lieux de vie : code|nom|continent|profil musical (voir PROFILES dans web/js/data.js)
+CH-R|Suisse romande|Europe|CHR
+CH-D|Suisse alémanique|Europe|CHD
+CH-I|Suisse italienne (Tessin)|Europe|CHI
+AL|Albanie|Europe|BALK
+DE|Allemagne|Europe|DE
+AD|Andorre|Europe|AND
+AT|Autriche|Europe|AT
+BE|Belgique|Europe|BE
+BY|Biélorussie|Europe|EST
+BA|Bosnie-Herzégovine|Europe|BALK
+BG|Bulgarie|Europe|BALK
+CY|Chypre|Europe|BALK
+HR|Croatie|Europe|CEUR
+DK|Danemark|Europe|NORD
+ES|Espagne|Europe|ES
+EE|Estonie|Europe|EST
+FI|Finlande|Europe|NORD
+FR|France (métropole)|Europe|FR
+GR|Grèce|Europe|BALK
+HU|Hongrie|Europe|CEUR
+IE|Irlande|Europe|UK
+IS|Islande|Europe|NORD
+IT|Italie|Europe|IT
+XK|Kosovo|Europe|BALK
+LV|Lettonie|Europe|EST
+LI|Liechtenstein|Europe|LIE
+LT|Lituanie|Europe|EST
+LU|Luxembourg|Europe|LUX
+MK|Macédoine du Nord|Europe|BALK
+MT|Malte|Europe|MAL
+MD|Moldavie|Europe|EST
+MC|Monaco|Europe|MON
+ME|Monténégro|Europe|BALK
+NO|Norvège|Europe|NORD
+NL|Pays-Bas|Europe|NL
+PL|Pologne|Europe|CEUR
+PT|Portugal|Europe|PT
+RO|Roumanie|Europe|BALK
+UK|Royaume-Uni|Europe|UK
+RU|Russie|Europe|EST
+SM|Saint-Marin|Europe|IT
+RS|Serbie|Europe|BALK
+SK|Slovaquie|Europe|CEUR
+SI|Slovénie|Europe|CEUR
+SE|Suède|Europe|NORD
+CZ|Tchéquie|Europe|CEUR
+UA|Ukraine|Europe|EST
+VA|Vatican|Europe|IT
+ZA|Afrique du Sud|Afrique|AFREN
+DZ|Algérie|Afrique|MAGH
+AO|Angola|Afrique|AFRPT
+BJ|Bénin|Afrique|AFRFR
+BW|Botswana|Afrique|AFREN
+BF|Burkina Faso|Afrique|AFRFR
+BI|Burundi|Afrique|AFRFR
+CM|Cameroun|Afrique|AFRFR
+CV|Cap-Vert|Afrique|AFRPT
+CF|Centrafrique|Afrique|AFRFR
+KM|Comores|Afrique|AFRFR
+CG|Congo (Brazzaville)|Afrique|AFRFR
+CD|Congo (RDC)|Afrique|AFRFR
+CI|Côte d'Ivoire|Afrique|AFRFR
+DJ|Djibouti|Afrique|AFRFR
+EG|Égypte|Afrique|ARAB
+ER|Érythrée|Afrique|AFREN
+SZ|Eswatini|Afrique|AFREN
+ET|Éthiopie|Afrique|AFREN
+GA|Gabon|Afrique|AFRFR
+GM|Gambie|Afrique|AFREN
+GH|Ghana|Afrique|AFREN
+GN|Guinée|Afrique|AFRFR
+GW|Guinée-Bissau|Afrique|AFRPT
+GQ|Guinée équatoriale|Afrique|OTHER
+KE|Kenya|Afrique|AFREN
+LS|Lesotho|Afrique|AFREN
+LR|Liberia|Afrique|AFREN
+LY|Libye|Afrique|ARAB
+MG|Madagascar|Afrique|AFRFR
+MW|Malawi|Afrique|AFREN
+ML|Mali|Afrique|AFRFR
+MA|Maroc|Afrique|MAGH
+MU|Maurice|Afrique|AFRFR
+MR|Mauritanie|Afrique|MAGH
+YT|Mayotte|Afrique|DOM
+MZ|Mozambique|Afrique|AFRPT
+NA|Namibie|Afrique|AFREN
+NE|Niger|Afrique|AFRFR
+NG|Nigeria|Afrique|AFREN
+UG|Ouganda|Afrique|AFREN
+RE|La Réunion|Afrique|DOM
+RW|Rwanda|Afrique|AFRFR
+ST|São Tomé-et-Principe|Afrique|AFRPT
+SN|Sénégal|Afrique|AFRFR
+SC|Seychelles|Afrique|AFRFR
+SL|Sierra Leone|Afrique|AFREN
+SO|Somalie|Afrique|AFREN
+SD|Soudan|Afrique|ARAB
+SS|Soudan du Sud|Afrique|AFREN
+TZ|Tanzanie|Afrique|AFREN
+TD|Tchad|Afrique|AFRFR
+TG|Togo|Afrique|AFRFR
+TN|Tunisie|Afrique|MAGH
+ZM|Zambie|Afrique|AFREN
+ZW|Zimbabwe|Afrique|AFREN
+AG|Antigua-et-Barbuda|Amériques|CARIBEN
+GP|Antilles françaises (Guadeloupe, Martinique)|Amériques|DOM
+AR|Argentine|Amériques|LATAM
+BS|Bahamas|Amériques|CARIBEN
+BB|Barbade|Amériques|CARIBEN
+BZ|Belize|Amériques|CARIBEN
+BO|Bolivie|Amériques|BOL
+BR|Brésil|Amériques|BR
+CA|Canada (anglophone)|Amériques|CAEN
+QC|Canada (Québec / francophone)|Amériques|QC
+CL|Chili|Amériques|LATAM
+CO|Colombie|Amériques|LATAM
+CR|Costa Rica|Amériques|LATAM
+CU|Cuba|Amériques|LATAM
+DM|Dominique|Amériques|CARIBEN
+EC|Équateur|Amériques|LATAM
+US|États-Unis|Amériques|US
+GD|Grenade|Amériques|CARIBEN
+GT|Guatemala|Amériques|LATAM
+GF|Guyane française|Amériques|DOM
+GY|Guyana|Amériques|CARIBEN
+HT|Haïti|Amériques|CARIBFR
+HN|Honduras|Amériques|LATAM
+JM|Jamaïque|Amériques|CARIBEN
+MX|Mexique|Amériques|LATAM
+NI|Nicaragua|Amériques|LATAM
+PA|Panama|Amériques|LATAM
+PY|Paraguay|Amériques|LATAM
+PE|Pérou|Amériques|LATAM
+PR|Porto Rico|Amériques|LATAM
+DO|République dominicaine|Amériques|LATAM
+KN|Saint-Christophe-et-Niévès|Amériques|CARIBEN
+LC|Sainte-Lucie|Amériques|CARIBEN
+VC|Saint-Vincent-et-les-Grenadines|Amériques|CARIBEN
+SV|Salvador|Amériques|LATAM
+SR|Suriname|Amériques|CARIBEN
+TT|Trinité-et-Tobago|Amériques|CARIBEN
+UY|Uruguay|Amériques|LATAM
+VE|Venezuela|Amériques|LATAM
+AF|Afghanistan|Asie|SASIA
+SA|Arabie saoudite|Asie|ARAB
+AM|Arménie|Asie|EST
+AZ|Azerbaïdjan|Asie|EST
+BH|Bahreïn|Asie|ARAB
+BD|Bangladesh|Asie|SASIA
+BT|Bhoutan|Asie|SASIA
+MM|Birmanie (Myanmar)|Asie|SEA
+BN|Brunei|Asie|SEA
+KH|Cambodge|Asie|SEA
+CN|Chine|Asie|ASIEEST
+KP|Corée du Nord|Asie|ASIEEST
+KR|Corée du Sud|Asie|ASIEEST
+AE|Émirats arabes unis|Asie|ARAB
+GE|Géorgie|Asie|EST
+HK|Hong Kong|Asie|ASIEEST
+IN|Inde|Asie|SASIA
+ID|Indonésie|Asie|SEA
+IQ|Irak|Asie|ARAB
+IR|Iran|Asie|SASIA
+IL|Israël|Asie|ISR
+JP|Japon|Asie|ASIEEST
+JO|Jordanie|Asie|ARAB
+KZ|Kazakhstan|Asie|EST
+KG|Kirghizistan|Asie|EST
+KW|Koweït|Asie|ARAB
+LA|Laos|Asie|SEA
+LB|Liban|Asie|LEV
+MO|Macao|Asie|ASIEEST
+MY|Malaisie|Asie|SEA
+MV|Maldives|Asie|SASIA
+MN|Mongolie|Asie|ASIEEST
+NP|Népal|Asie|SASIA
+OM|Oman|Asie|ARAB
+UZ|Ouzbékistan|Asie|EST
+PK|Pakistan|Asie|SASIA
+PS|Palestine|Asie|ARAB
+PH|Philippines|Asie|PHIL
+QA|Qatar|Asie|ARAB
+SG|Singapour|Asie|SEA
+LK|Sri Lanka|Asie|SASIA
+SY|Syrie|Asie|ARAB
+TJ|Tadjikistan|Asie|EST
+TW|Taïwan|Asie|ASIEEST
+TH|Thaïlande|Asie|SEA
+TL|Timor oriental|Asie|SEA
+TM|Turkménistan|Asie|EST
+TR|Turquie|Asie|TURK
+VN|Viêt Nam|Asie|SEA
+YE|Yémen|Asie|ARAB
+AU|Australie|Océanie|OCE
+FJ|Fidji|Océanie|PACIF
+KI|Kiribati|Océanie|PACIF
+MH|Îles Marshall|Océanie|PACIF
+SB|Îles Salomon|Océanie|PACIF
+FM|Micronésie|Océanie|PACIF
+NR|Nauru|Océanie|PACIF
+NC|Nouvelle-Calédonie|Océanie|DOM
+NZ|Nouvelle-Zélande|Océanie|OCE
+PW|Palaos|Océanie|PACIF
+PG|Papouasie-Nouvelle-Guinée|Océanie|PACIF
+PF|Polynésie française|Océanie|DOM
+WS|Samoa|Océanie|PACIF
+TO|Tonga|Océanie|PACIF
+TV|Tuvalu|Océanie|PACIF
+VU|Vanuatu|Océanie|PACIF
+OTHER|Autre pays / territoire|Autre|OTHER
+LATAM|Amérique latine (sans précision)|Autre|LATAM
+AFR-FR|Afrique francophone (sans précision)|Autre|AFRFR

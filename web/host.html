@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="fr">
+  <!-- Blind Test. Copyright (C) 2026 TheMikeHoogly et les contributeurs.
+       SPDX-License-Identifier: GPL-3.0-or-later. Source : https://github.com/TheMikeHoogly/blind-test -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blind Test</title>
+    <style>
+      /*__CSS__*/
+    </style>
+  </head>
+  <body>
+    <main>
+      <!-- ===================== ÉCRAN 1 : CONFIGURATION ===================== -->
+      <section id="scr-setup" class="setup">
+        <div class="langs-host" id="langs"></div>
+        <h1>🎧 Blind Test</h1>
+        <p class="sub only-phone hidden">
+          Chacun joue sur son téléphone. Les chansons sont choisies selon l'âge, les pays et les goûts de tous, pour que
+          chacun ait la même chance. Le premier qui a mis <b>l'année, l'artiste et le titre</b> peut stopper la manche :
+          un pari qui rapporte si tout est juste, et qui coûte sinon !
+        </p>
+        <p class="sub not-phone">
+          Les chansons sont choisies selon l'âge et les pays de chacun, pour que tous aient la même chance. Pendant la
+          musique, chacun fait <b>TOP</b> avec son année, son artiste et son titre ; le premier TOP qui a au moins une
+          bonne réponse marque ses points et gagne la carte. Construisez votre frise !
+        </p>
+
+        <div class="panel" id="pnl-music">
+          <h2><span class="not-phone">1. </span>Musique</h2>
+          <div class="row">
+            <label for="set-src">Source :</label>
+            <select id="set-src">
+              <option value="deezer">Deezer — extraits de 30 s, sans compte</option>
+            </select>
+            <button class="btn-s" id="btn-test-preview">Tester le son</button>
+          </div>
+          <p class="small" id="src-note" style="margin-bottom:0"></p>
+          <div id="full-block"></div>
+        </div>
+
+        <div class="panel" id="pnl-players">
+          <h2><span class="not-phone">2. </span>Joueurs</h2>
+          <div class="row hidden" id="phone-tabs" style="margin-bottom:14px">
+            <button id="tab-phone">📱 Chacun sur son téléphone</button
+            ><button id="tab-local">🖥 Tous sur cet écran</button>
+          </div>
+          <div id="phone-lobby" class="hidden">
+            <div class="lobby">
+              <div>
+                <div class="qr-box"></div>
+                <div class="small" id="qr-net" style="margin-top:8px;text-align:center"></div>
+              </div>
+              <div>
+                <ol class="steps">
+                  <li>Connecte ton téléphone au même Wi-Fi que cet appareil.</li>
+                  <li>Scanne le QR code avec l'appareil photo.</li>
+                  <li>
+                    Écris ton prénom et ta date de naissance, puis ton parcours : où tu as vécu, quand, et tes goûts.
+                  </li>
+                </ol>
+                <div id="phone-count" style="font-weight:700">En attente des joueurs…</div>
+                <div id="phone-list"></div>
+                <details style="margin-top:14px">
+                  <summary class="small">Un téléphone n'arrive pas à se connecter ?</summary>
+                  <ul class="small" id="qr-help" style="padding-left:1.2em;line-height:1.55"></ul>
+                </details>
+              </div>
+            </div>
+          </div>
+          <div id="local-players">
+            <div class="row">
+              <label>Nombre de joueurs</label>
+              <input type="number" id="nb-players" min="1" max="8" value="2" />
+              <span class="small">Pour chacun : âge, puis chaque pays où il a vécu (de… à…).</span>
+            </div>
+            <div id="players"></div>
+          </div>
+        </div>
+
+        <div class="panel" id="pnl-set">
+          <h2><span class="not-phone">3. </span>Réglages</h2>
+          <div class="grid2" id="set-main"></div>
+          <details id="set-more">
+            <summary class="small">Tous les réglages</summary>
+            <div class="grid2" style="margin-top:10px">
+              <div data-main>
+                <label>Nombre de chansons (ou de cartes)</label><br /><input
+                  type="number"
+                  id="set-n"
+                  min="3"
+                  max="50"
+                  value="10"
+                />
+              </div>
+              <div>
+                <label>Année</label><br />
+                <select id="set-tol">
+                  <option value="1" selected>exacte = 1 point · à 1 an près = ½ point</option>
+                  <option value="0">exacte seulement</option>
+                  <option value="2">à ± 2 ans = 1 point</option>
+                </select>
+              </div>
+              <div>
+                <label>Démarrer la chanson à</label><br />
+                <select id="set-start">
+                  <option value="0">0:00 (début)</option>
+                  <option value="30" selected>0:30</option>
+                  <option value="rand">aléatoire (0:20–1:00)</option>
+                </select>
+              </div>
+              <div>
+                <label>Exigence d'équité</label><br />
+                <select id="set-fair">
+                  <option value="0.4">souple</option>
+                  <option value="0.55" selected>normale</option>
+                  <option value="0.7">stricte</option>
+                </select>
+              </div>
+              <div class="not-phone">
+                <label>Après le 1er TOP, les autres ont</label><br />
+                <select id="set-timer">
+                  <option value="15">15 s</option>
+                  <option value="30" selected>30 s</option>
+                  <option value="60">60 s</option>
+                  <option value="0">tout le temps (attendre tout le monde)</option>
+                </select>
+              </div>
+              <div>
+                <label>Façon de jouer</label><br />
+                <select id="set-play">
+                  <option value="auto" selected>automatique : 👆 tous en même temps si l'écran est tactile</option>
+                  <option value="phone">📱 chacun sur son téléphone (même Wi-Fi)</option>
+                  <option value="touch">👆 tous en même temps (une console par joueur)</option>
+                  <option value="classic">TOP + réponses écrites (chacun son tour)</option>
+                </select>
+              </div>
+              <div data-main>
+                <label>Façon de répondre (toute la table)</label><br />
+                <select id="set-input">
+                  <option value="tap" selected>👆 on choisit parmi des propositions</option>
+                  <option value="write">✍️ tout le monde écrit (plus difficile)</option>
+                </select>
+              </div>
+              <div class="only-phone hidden" data-main>
+                <label>Après le stop du premier</label><br />
+                <select id="set-stop">
+                  <option value="lv" selected>un délai adapté à chacun (5 à 18 s)</option>
+                  <option value="0">la manche s'arrête tout de suite</option>
+                  <option value="5">5 s de plus pour tous</option>
+                  <option value="10">10 s de plus pour tous</option>
+                </select>
+              </div>
+              <div class="only-phone hidden">
+                <label>Pari du stop</label><br />
+                <select id="set-malus">
+                  <option value="1" selected>une faute : −1 ; plus : 0 point et −2 (tout juste : +2)</option>
+                  <option value="0">sans conséquence (tout juste : +1)</option>
+                </select>
+              </div>
+              <div class="only-phone hidden" data-main>
+                <label>Dernière chanson</label><br />
+                <select id="set-last2">
+                  <option value="1" selected>points doublés</option>
+                  <option value="0">normale</option>
+                </select>
+              </div>
+              <div class="not-phone">
+                <label>Saisie des réponses</label><br />
+                <select id="set-entry">
+                  <option value="screen" selected>à l'écran, au moment du TOP</option>
+                  <option value="oral">sur papier / à voix haute, saisies à la fin</option>
+                </select>
+              </div>
+              <div data-main>
+                <label>Durée d'écoute</label><br />
+                <select id="set-listen">
+                  <option value="20">20 s</option>
+                  <option value="30" selected>30 s</option>
+                  <option value="45">45 s</option>
+                  <option value="60">60 s</option>
+                  <option value="0">chanson entière</option>
+                </select>
+              </div>
+              <div>
+                <label>Quand l'écoute se termine</label><br />
+                <select id="set-auto">
+                  <option value="10" selected>révéler, puis chanson suivante après 10 s</option>
+                  <option value="20">révéler, puis chanson suivante après 20 s</option>
+                  <option value="0">révéler et attendre</option>
+                </select>
+              </div>
+              <div>
+                <label>Fin de partie</label><br />
+                <select id="set-end">
+                  <option value="songs" selected>après N chansons</option>
+                  <option value="cards">le premier à N cartes</option>
+                </select>
+              </div>
+              <div>
+                <label>Chansons déjà jouées</label><br />
+                <select id="set-norepeat">
+                  <option value="1" selected>les éviter</option>
+                  <option value="0">autoriser</option>
+                </select>
+              </div>
+              <div>
+                <label>Visualisation pendant la musique</label><br />
+                <select id="set-visu">
+                  <option value="alt" selected>🔀 alterner : un mode différent à chaque chanson</option>
+                  <option value="orb">🔮 boule à plasma (fumée + éclairs)</option>
+                  <option value="storm">⚡ orage dans le globe</option>
+                  <option value="smoke">💨 fumée musicale</option>
+                  <option value="galaxy">🌌 galaxie</option>
+                  <option value="paint">🎨 peinture liquide</option>
+                  <option value="none">aucune</option>
+                </select>
+                <button class="btn-s" id="btn-visu-demo" style="margin-top:6px">▶ Démo des visualisations</button>
+              </div>
+              <div>
+                <label>Son pour la visualisation</label><br />
+                <select id="set-visusrc">
+                  <option value="auto" selected>automatique : musique + micro</option>
+                  <option value="mix">🎵+🎤 musique + micro</option>
+                  <option value="player">🎵 musique du jeu seule</option>
+                  <option value="mic">🎤 micro de cet appareil</option>
+                  <option value="display">🔊 son de cet appareil (partage)</option>
+                  <option value="sim">simulation (sans capter le son)</option>
+                </select>
+              </div>
+              <div data-main>
+                <label>Langue des chansons</label><br />
+                <select id="set-lang">
+                  <option value="0.7" selected>selon les joueurs (≈ 70 % dans leur langue)</option>
+                  <option value="0.9">surtout dans leur langue (≈ 90 %)</option>
+                  <option value="0.4">plus international (≈ 40 % dans leur langue)</option>
+                  <option value="0">indifférent</option>
+                </select>
+              </div>
+              <div>
+                <label>Goûts musicaux des joueurs</label><br />
+                <select id="set-taste">
+                  <option value="1" selected>en tenir compte</option>
+                  <option value="2">en tenir beaucoup compte</option>
+                  <option value="0">ignorer</option>
+                </select>
+              </div>
+              <div>
+                <label>Effets « feel-good »</label><br />
+                <select id="set-fx">
+                  <option value="all" selected>✨ jingles + effets visuels</option>
+                  <option value="visual">effets visuels seulement</option>
+                  <option value="sound">jingles seulement</option>
+                  <option value="0">aucun</option>
+                </select>
+              </div>
+              <div data-main>
+                <label>Karaoké après la révélation</label><br />
+                <select id="set-kara">
+                  <option value="kara" selected>🎤 oui, paroles synchronisées</option>
+                  <option value="0">non</option>
+                </select>
+              </div>
+              <div data-main>
+                <label>Défi « N'oubliez pas les paroles »</label><br />
+                <select id="set-defi">
+                  <option value="0" selected>non, karaoké seul</option>
+                  <option value="1">🎯 oui : compléter une ligne du karaoké (+1 point)</option>
+                </select>
+              </div>
+              <div>
+                <label>Culture générale (classiques d'avant les joueurs)</label><br />
+                <select id="set-herit">
+                  <option value="0">aucune</option>
+                  <option value="0.1" selected>un peu (≈ 10 %)</option>
+                  <option value="0.2">un peu plus (≈ 20 %)</option>
+                </select>
+              </div>
+              <div>
+                <label>Stratégie d'équilibrage</label><br />
+                <select id="set-mode">
+                  <option value="auto" selected>automatique</option>
+                  <option value="commun">chansons communes à tous</option>
+                  <option value="tournant">chacun son tour (compensé)</option>
+                </select>
+              </div>
+              <div>
+                <label>Rattrapage en cours de partie</label><br />
+                <select id="set-catchup">
+                  <option value="0">aucun</option>
+                  <option value="0.5" selected>léger</option>
+                  <option value="1.2">fort</option>
+                </select>
+              </div>
+              <div>
+                <label>Points</label><br />
+                <select id="set-bonus">
+                  <option value="0">1 point par bonne réponse</option>
+                  <option value="1">1 à 3 points selon la difficulté de la chanson pour chacun</option>
+                  <option value="2" selected>handicap par joueur si nécessaire (multiplicateur calculé)</option>
+                </select>
+              </div>
+            </div>
+          </details>
+          <details style="margin-top:12px">
+            <summary class="small">Ajouter vos propres chansons (CSV)</summary>
+            <p class="small">
+              Une ligne par chanson : <code>année;artiste;titre;zones</code> — zones parmi INT, FR, CH (Suisse, toutes
+              langues), CHD (Suisse alémanique), BE, QC, DE, IT, ES, PT, LATAM, BO (Bolivie), UK, US, NL (séparées par
+              des virgules). Ex. : <code>1998;Gölä;Schwan;CH</code>. Facultatif : <code>;e</code> pour un grand
+              classique, puis le genre (pop, rock, hard, chanson, rap, dance, disco, soul, jazz, reggae, latino, retro,
+              folk, monde), ex. <code>1998;Gölä;Schwan;CH;;rock</code>.
+            </p>
+            <textarea id="custom-csv" rows="4" style="width:100%" placeholder="1998;Gölä;Schwan;CH"></textarea>
+          </details>
+        </div>
+
+        <div class="panel" id="pnl-analysis">
+          <details id="an-det" open>
+            <summary>
+              <h2 style="display:inline"><span class="not-phone">4. </span>Équité</h2>
+              <span id="an-sum" class="small"></span>
+            </summary>
+            <div id="analysis" class="small" style="min-height:175px">Complétez les joueurs pour voir l'analyse.</div>
+          </details>
+        </div>
+
+        <div class="row" id="start-row">
+          <button class="btn-p" id="btn-start" style="font-size:1.15rem;padding:12px 26px">
+            ▶ Commencer la partie
+          </button>
+          <input type="checkbox" id="chk-demo" /><label for="chk-demo">mode test (pas de son)</label>
+          <span class="grow"></span><button class="btn-s" data-sopen>📊 Statistiques</button
+          ><button class="btn-s hidden" id="btn-quit-srv">⏻ Arrêter Blind Test</button>
+        </div>
+      </section>
+
+      <!-- ===================== ÉCRAN 2 : JEU ===================== -->
+      <section id="scr-game" class="hidden">
+        <div class="top">
+          <div>
+            <span class="pill" id="g-round">Chanson 1</span> <span class="pill" id="g-goal"></span>
+            <span class="pill dbl hidden" id="g-dbl">✨ Points doublés</span>
+          </div>
+          <span
+            ><button
+              class="btn-s sing on"
+              id="btn-sing"
+              title="Sing ON : après la révélation, la chanson continue jusqu'au bout avec le karaoké. OFF : on enchaîne directement après le temps d'écoute."
+            >
+              🎤 Sing
+            </button>
+            <button
+              class="btn-s sing"
+              id="btn-defi"
+              title="Défi « N'oubliez pas les paroles » pendant le karaoké : compléter une ligne avant qu'elle soit chantée, pour 1 point."
+            >
+              🎯 Défi OFF
+            </button>
+            <button class="btn-s" id="btn-lang" title="Langue des chansons, pour la suite de la partie">
+              🗣️ Langue
+            </button>
+            <button class="btn-s only-phone hidden" id="btn-join">📱 Rejoindre</button>
+            <button class="btn-s" id="btn-full" title="Plein écran (idéal sur une télé)">⛶ Plein écran</button>
+            <button class="btn-s" id="btn-quit">Terminer</button></span
+          >
+        </div>
+
+        <div class="visu-wrap hidden" id="visu-wrap">
+          <canvas id="visu-gl"></canvas><canvas id="visu-2d"></canvas>
+          <div class="visu-bar">
+            <span id="visu-status"></span><span class="grow"></span>
+            <button id="visu-src" title="Changer la source du son">🎤 source</button
+            ><button id="visu-fs" title="Plein écran">⛶</button>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:14px;text-align:center" id="pnl-listen">
+          <div class="disc" id="disc"></div>
+          <div class="ring only-phone hidden" id="g-ring">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="52" />
+              <circle cx="60" cy="60" r="52" id="ring-c" /></svg
+            ><b id="ring-t"></b>
+          </div>
+          <div id="g-msg" class="small">Chargement…</div>
+          <div class="countdown" id="g-count"></div>
+          <div class="small" id="g-left" style="min-height:1.2em"></div>
+          <div class="row" style="justify-content:center;margin-top:6px">
+            <button id="btn-play">⏸ Pause</button>
+            <button id="btn-replay">⟲ Rejouer</button>
+            <button id="btn-fwd">+15 s</button>
+            <input type="range" id="vol" min="0" max="100" value="80" title="Volume" />
+            <button class="btn-v" id="btn-reveal">Révéler maintenant</button>
+          </div>
+          <p class="small rules" style="margin:10px 0 0">
+            Quand vous avez votre <b>année</b>, votre <b>artiste</b> et votre <b>titre</b> : <b>TOP</b> (votre bouton ou
+            votre touche 1, 2, 3…). On vérifie ensuite les réponses dans l'ordre des TOP : le premier qui a au moins une
+            bonne réponse marque ses points et gagne la carte.
+          </p>
+        </div>
+
+        <div class="panel hidden" id="pnl-reveal">
+          <div class="reveal2">
+            <div class="flip" id="rv-flip">
+              <div class="flip-in">
+                <div class="face back">?</div>
+                <div class="face front" id="rv-card"></div>
+              </div>
+            </div>
+            <div class="ans-table">
+              <div class="verdict" id="rv-verdict"></div>
+              <div id="rv-rows"></div>
+              <div class="small" id="rv-hint" style="margin-top:6px">
+                Cliquez sur une réponse pour corriger le jugement automatique (✔ ↔ ✘).
+              </div>
+              <div class="only-phone hidden small" id="rv-ready"></div>
+              <div class="row" style="justify-content:flex-end;margin-top:12px">
+                <button
+                  class="btn-s hidden"
+                  id="btn-badver"
+                  title="Remix, live, reprise… : une autre version sera cherchée la prochaine fois"
+                >
+                  ⚠ Pas la version originale
+                </button>
+                <button class="btn-v hidden" id="btn-do-reveal">Révéler la chanson</button>
+                <button class="btn-s hidden" id="btn-stay" title="Annuler le passage automatique">⏸ Rester ici</button>
+                <button class="btn-p hidden" id="btn-next">Chanson suivante →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="players" id="g-players"></div>
+      </section>
+
+      <div class="join-ov hidden" id="stats-ov"></div>
+      <div class="join-ov hidden" id="join-ov">
+        <div class="panel">
+          <h2>📱 Rejoindre la partie</h2>
+          <div class="qr-box"></div>
+          <p class="small">On entre dès la chanson suivante.</p>
+          <button data-close>Fermer</button>
+        </div>
+      </div>
+
+      <div class="splash hidden" id="splash" aria-live="assertive"></div>
+      <div id="emos" aria-hidden="true"></div>
+
+      <div class="modal hidden" id="modal">
+        <div class="mbox">
+          <h3 id="m-who"></h3>
+          <div class="countdown" id="m-time" style="font-size:1.5rem;min-height:1.9rem;margin:2px 0 4px"></div>
+          <div class="small">
+            Les autres regardent ailleurs 🙈 — vos réponses resteront cachées jusqu'à la révélation. À la fin du temps,
+            ce qui est écrit est validé.
+          </div>
+          <label>Année<input id="m-year" inputmode="numeric" autocomplete="off" placeholder="ex. 1986" /></label>
+          <label>Artiste<input id="m-artist" autocomplete="off" /></label>
+          <label>Titre<input id="m-title" autocomplete="off" /></label>
+          <div class="row" style="justify-content:flex-end;margin-top:16px">
+            <button id="m-cancel">Retirer mon TOP</button>
+            <button class="btn-p" id="m-ok">TOP ✔</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== ÉCRAN 3 : RÉSULTATS ===================== -->
+      <section id="scr-end" class="hidden">
+        <h1>🏆 Résultats</h1>
+        <div id="podium" class="hidden"></div>
+        <div id="awards" class="hidden"></div>
+        <div class="panel hidden" id="end-stats"></div>
+        <div class="panel"><table class="podium" id="tbl-end"></table></div>
+        <div class="panel">
+          <h2>Les frises</h2>
+          <div id="end-tl"></div>
+        </div>
+        <div class="panel">
+          <h2>Chansons jouées</h2>
+          <table id="tbl-songs"></table>
+        </div>
+        <div class="row">
+          <button class="btn-p" id="btn-again">Nouvelle partie (mêmes joueurs)</button
+          ><button id="btn-setup">Modifier les joueurs</button>
+        </div>
+      </section>
+      <p class="about small">
+        Blind Test <span class="nt">/*__VERSION__*/</span> ·
+        <a href="https://github.com/TheMikeHoogly/blind-test" target="_blank" rel="noopener"
+          >logiciel libre (GPL v3), code source</a
+        >
+      </p>
+    </main>
+    <div class="toast hidden" id="toast"></div>
+
+    <!-- ===================== DONNÉES ===================== -->
+    <script>
+      /*__I18NJS__*/setLang(langGet()||'fr');
+    </script>
+    <script id="data">
+      /*__DATA__*/
+    </script>
+
+    <!-- ===================== LOGIQUE PURE (testable) ===================== -->
+    <script id="core">
+      /*__CORE__*/
+    </script>
+
+    <!-- ===================== MUSIQUE ===================== -->
+    <script id="music">
+      /*__MUSIC__*/
+      /*__PLUGIN__*/
+    </script>
+
+    <!-- ===================== VISUALISATION (fumée + éclairs) ===================== -->
+    <script id="visu">
+      /*__VISU__*/
+    </script>
+
+    <!-- ===================== INTERFACE ===================== -->
+    <script>
+      /*__QRCODE__*/
+    </script>
+    <script id="net">
+      /*__LEVELS__*/
+      /*__NET__*/
+      /*__STATS__*/
+    </script>
+    <script>
+      /*__MAIN__*/
+    </script>
+  </body>
+</html>

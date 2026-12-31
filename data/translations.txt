@@ -1,0 +1,603 @@
+# Traductions de l'interface : français ¦ Deutsch ¦ English ¦ español (voir tools/translations.py)
+# français ¦ allemand (Suisse : ss) ¦ anglais ¦ espagnol — {0} : partie variable ; {t0} : partie variable à traduire
+(jusqu'à {0} joueurs sur cet écran). ¦ (bis zu {0} Personen an diesem Bildschirm). ¦ (up to {0} players on this screen). ¦ (hasta {0} jugadores en esta pantalla).
+(classez vos genres préférés dans les fiches joueurs) ¦ (ordnet eure Lieblingsgenres bei den Personen) ¦ (rank your favourite genres on the player cards) ¦ (ordenad vuestros géneros favoritos en las fichas)
+(mode test : pas de son) — année, artiste, titre ? ¦ (Testmodus: kein Ton) — Jahr, Interpret, Titel? ¦ (test mode: no sound) — year, artist, title? ¦ (modo de prueba: sin sonido) — ¿año, artista, título?
+(qui termine devant) ¦ (wer vorne liegt) ¦ (who finishes ahead) ¦ (quién queda por delante)
+(votre bouton ou votre touche 1, 2, 3…). On vérifie ensuite les réponses dans l'ordre des TOP : le premier qui a au moins une bonne réponse marque ses points et gagne la carte. ¦ (eure Schaltfläche oder Taste 1, 2, 3 …). Danach werden die Antworten in der Reihenfolge der TOPs geprüft: Wer als Erstes mindestens eine richtige Antwort hat, bekommt die Punkte und die Karte. ¦ (your button or key 1, 2, 3…). Answers are then checked in the order of the TOPs: the first player with at least one right answer scores and wins the card. ¦ (vuestro botón o la tecla 1, 2, 3…). Luego se comprueban las respuestas en el orden de los TOP: el primero con al menos una respuesta correcta suma sus puntos y gana la carta.
+(écran non tactile détecté). ¦ (kein Touchscreen erkannt). ¦ (no touch screen detected). ¦ (no se detecta pantalla táctil).
++ Ajouter un pays ¦ + Land hinzufügen ¦ + Add a country ¦ + Añadir un país
++ Ensuite, j'ai vécu ailleurs ¦ + Danach habe ich woanders gelebt ¦ + Then I lived elsewhere ¦ + Después viví en otro lugar
+, votre ¦ , euren ¦ , your ¦ , vuestro
+{0} pt ¦ {0} Pkt. ¦ {0} pt ¦ {0} pt
+{0} pts ¦ {0} Pkt. ¦ {0} pts ¦ {0} pts
+{0} pt ⚡ ¦ {0} Pkt. ⚡ ¦ {0} pt ⚡ ¦ {0} pt ⚡
+{0} pts ⚡ ¦ {0} Pkt. ⚡ ¦ {0} pts ⚡ ¦ {0} pts ⚡
+{0} ans ¦ {0} Jahre ¦ {0} years old ¦ {0} años
+{0} ({1} ans) ¦ {0} ({1} Jahre) ¦ {0} (age {1}) ¦ {0} ({1} años)
+{0} ({1} ans) ×{2} ¦ {0} ({1} Jahre) ×{2} ¦ {0} (age {1}) ×{2} ¦ {0} ({1} años) ×{2}
+{0} carte ¦ {0} Karte ¦ {0} card ¦ {0} carta
+{0} cartes ¦ {0} Karten ¦ {0} cards ¦ {0} cartas
+{0} chansons ¦ {0} Lieder ¦ {0} songs ¦ {0} canciones
+{0} chansons {1} sur {2} ¦ {0} Lieder, {1} von {2} ¦ {0} songs, {1} of {2} ¦ {0} canciones, {1} de {2}
+{0} joueur : ¦ {0} Person: ¦ {0} player: ¦ {0} jugador:
+{0} joueurs : ¦ {0} Personen: ¦ {0} players: ¦ {0} jugadores:
+{0} partie ¦ {0} Spiel ¦ {0} game ¦ {0} partida
+{0} parties ¦ {0} Spiele ¦ {0} games ¦ {0} partidas
+{0} victoire ¦ {0} Sieg ¦ {0} win ¦ {0} victoria
+{0} victoires ¦ {0} Siege ¦ {0} wins ¦ {0} victorias
+{0} défi réussi ¦ {0} Aufgabe geschafft ¦ {0} challenge won ¦ {0} reto superado
+{0} défis réussis ¦ {0} Aufgaben geschafft ¦ {0} challenges won ¦ {0} retos superados
+{0} stop réussi ¦ {0} gelungener Stopp ¦ {0} good stop ¦ {0} stop acertado
+{0} stops réussis ¦ {0} gelungene Stopps ¦ {0} good stops ¦ {0} stops acertados
+{0} stop raté ¦ {0} missglückter Stopp ¦ {0} failed stop ¦ {0} stop fallido
+{0} stops ratés ¦ {0} missglückte Stopps ¦ {0} failed stops ¦ {0} stops fallidos
+{0} année bien placée ¦ {0} Jahr richtig eingeordnet ¦ {0} year placed right ¦ {0} año bien colocado
+{0} années bien placées ¦ {0} Jahre richtig eingeordnet ¦ {0} years placed right ¦ {0} años bien colocados
+{0} artiste trouvé ¦ {0} Interpret erkannt ¦ {0} artist found ¦ {0} artista acertado
+{0} artistes trouvés ¦ {0} Interpreten erkannt ¦ {0} artists found ¦ {0} artistas acertados
+{0} titre trouvé ¦ {0} Titel erkannt ¦ {0} title found ¦ {0} título acertado
+{0} titres trouvés ¦ {0} Titel erkannt ¦ {0} titles found ¦ {0} títulos acertados
+{0} chansons réussies à la suite ¦ {0} Lieder in Folge geschafft ¦ {0} good songs in a row ¦ {0} canciones acertadas seguidas
+{0} point par bonne réponse ¦ {0} Punkt pro richtige Antwort ¦ {0} point per right answer ¦ {0} punto por respuesta correcta
+{0} sur {1} ¦ {0} von {1} ¦ {0} of {1} ¦ {0} de {1}
+{0} à {1} points selon la difficulté de la chanson pour chacun ¦ {0} bis {1} Punkte, je nachdem wie schwer das Lied für jede Person ist ¦ {0} to {1} points depending on how hard the song is for each player ¦ {0} a {1} puntos según la dificultad de la canción para cada uno
+{0} s de plus pour tous ¦ {0} s mehr für alle ¦ {0} more seconds for everyone ¦ {0} s más para todos
+{0} propositions ¦ {0} Vorschläge ¦ {0} options ¦ {0} opciones
+{0} propositions. ¦ {0} Vorschläge. ¦ {0} options. ¦ {0} opciones.
+{0} propositions qui se ressemblent ¦ {0} ähnliche Vorschläge ¦ {0} look-alike options ¦ {0} opciones parecidas
+{0} propositions qui se ressemblent. ¦ {0} ähnliche Vorschläge. ¦ {0} look-alike options. ¦ {0} opciones parecidas.
+{0} à {1} ¦ {0} bis {1} ¦ {0} to {1} ¦ {0} a {1}
+: {0} sur {1}, 0 point et −{2} ¦ : {0} von {1}, 0 Punkte und −{2} ¦ : {0} of {1}, 0 points and −{2} ¦ : {0} de {1}, 0 puntos y −{2}
+: {0} sur {1}, −{2} ¦ : {0} von {1}, −{2} ¦ : {0} of {1}, −{2} ¦ : {0} de {1}, −{2}
+: {0} sur {1} ¦ : {0} von {1} ¦ : {0} of {1} ¦ : {0} de {1}
+JJ ¦ TT ¦ DD ¦ DD
+MM ¦ MM ¦ MM ¦ MM
+AAAA ¦ JJJJ ¦ YYYY ¦ AAAA
+Afrique ¦ Afrika ¦ Africa ¦ África
+Amériques ¦ Amerika ¦ Americas ¦ América
+Asie ¦ Asien ¦ Asia ¦ Asia
+Europe ¦ Europa ¦ Europe ¦ Europa
+Océanie ¦ Ozeanien ¦ Oceania ¦ Oceanía
+Autre ¦ Andere ¦ Other ¦ Otros
+Ajouter vos propres chansons (CSV) ¦ Eigene Lieder hinzufügen (CSV) ¦ Add your own songs (CSV) ¦ Añadir vuestras canciones (CSV)
+Annuler ¦ Abbrechen ¦ Cancel ¦ Cancelar
+Annuler le passage automatique ¦ Automatisches Weitergehen abbrechen ¦ Cancel auto-advance ¦ Cancelar el paso automático
+Année ¦ Jahr ¦ Year ¦ Año
+Année d'arrivée ¦ Ankunftsjahr ¦ Year of arrival ¦ Año de llegada
+Années ¦ Jahre ¦ Years ¦ Años
+Années {0} ¦ {0}er-Jahre ¦ {0}s ¦ Años {0}
+Deezer — extraits de 30 s, sans compte ¦ Deezer — Ausschnitte von 30 s, ohne Konto ¦ Deezer — 30 s clips, no account ¦ Deezer — extractos de 30 s, sin cuenta
+Après le 1er TOP, les autres ont ¦ Nach dem 1. TOP haben die anderen ¦ After the 1st TOP, the others have ¦ Tras el primer TOP, los demás tienen
+Après le stop du premier ¦ Nach dem ersten Stopp ¦ After the first stop ¦ Después del primer stop
+Artiste ¦ Interpret ¦ Artist ¦ Artista
+Artistes ¦ Interpreten ¦ Artists ¦ Artistas
+Attends que la partie soit lancée sur l'écran du jeu. ¦ Warte, bis das Spiel am Hauptgerät gestartet wird. ¦ Wait for the game to start on the main device. ¦ Espera a que empiece la partida en el dispositivo principal.
+Aucun joueur : scannez le QR code avec un téléphone. ¦ Noch niemand da: Scannt den QR-Code mit einem Handy. ¦ No players yet: scan the QR code with a phone. ¦ Sin jugadores: escanead el código QR con un teléfono.
+Aussi 3 sur 3 : {0} ¦ Auch 3 von 3: {0} ¦ Also 3 out of 3: {0} ¦ También 3 de 3: {0}
+C'est moi, je joue ! ¦ Das bin ich, ich spiele mit! ¦ That's me, let's play! ¦ ¡Soy yo, juego!
+Ce n'est pas moi ¦ Das bin ich nicht ¦ That's not me ¦ No soy yo
+Carte gagnée par ¦ Karte gewonnen von ¦ Card won by ¦ Carta ganada por
+Cartes ¦ Karten ¦ Cards ¦ Cartas
+Ce groupe ({0}) ¦ Diese Gruppe ({0}) ¦ This group ({0}) ¦ Este grupo ({0})
+Chacun joue sur son téléphone. Les chansons sont choisies selon l'âge, les pays et les goûts de tous, pour que chacun ait la même chance. Le premier qui a mis ¦ Alle spielen auf dem eigenen Handy. Die Lieder werden nach Alter, Ländern und Geschmack aller ausgewählt, damit alle die gleiche Chance haben. Wer als Erstes ¦ Everyone plays on their own phone. Songs are picked by everyone's age, countries and tastes, so that all have the same chance. The first to enter ¦ Cada uno juega en su teléfono. Las canciones se eligen según la edad, los países y los gustos de todos, para que haya igualdad de oportunidades. El primero que ponga
+l'année, l'artiste et le titre ¦ Jahr, Interpret und Titel ¦ the year, the artist and the title ¦ el año, el artista y el título
+peut stopper la manche : un pari qui rapporte si tout est juste, et qui coûte sinon ! ¦ eingegeben hat, kann die Runde stoppen: eine Wette, die sich lohnt, wenn alles stimmt, und sonst Punkte kostet! ¦ can stop the round: a bet that pays off if everything is right, and costs points if not! ¦ puede parar la ronda: una apuesta que suma si todo es correcto y resta si no.
+Les chansons sont choisies selon l'âge et les pays de chacun, pour que tous aient la même chance. Pendant la musique, chacun fait ¦ Die Lieder werden nach Alter und Ländern ausgewählt, damit alle die gleiche Chance haben. Während der Musik drückt jede Person ¦ Songs are picked by each player's age and countries, so that all have the same chance. During the music, everyone hits ¦ Las canciones se eligen según la edad y los países de cada uno, para que haya igualdad de oportunidades. Durante la música, cada uno pulsa
+avec son année, son artiste et son titre ; le premier TOP qui a au moins une bonne réponse marque ses points et gagne la carte. Construisez votre frise ! ¦ mit Jahr, Interpret und Titel; der erste TOP mit mindestens einer richtigen Antwort bekommt die Punkte und die Karte. Baut eure Zeitleiste! ¦ with a year, an artist and a title; the first TOP with at least one right answer scores and wins the card. Build your timeline! ¦ con su año, su artista y su título; el primer TOP con al menos una respuesta correcta suma y gana la carta. ¡Construid vuestra línea del tiempo!
+Changer la source du son ¦ Tonquelle wechseln ¦ Change the sound source ¦ Cambiar la fuente de sonido
+Chanson / Variété ¦ Chanson ¦ French chanson ¦ Chanson francesa
+Électro / Dance ¦ Electro / Dance ¦ Electro / Dance ¦ Electrónica / Dance
+Classique ¦ Klassik ¦ Classical ¦ Clásica
+Hard rock / Métal ¦ Hardrock / Metal ¦ Hard rock / Metal ¦ Hard rock / Metal
+Musiques du monde ¦ Weltmusik ¦ World music ¦ Músicas del mundo
+Rap / Hip-hop ¦ Rap / Hip-Hop ¦ Rap / Hip-hop ¦ Rap / Hip-hop
+Latino ¦ Latin ¦ Latin ¦ Latina
+Chanson {0} ¦ Lied {0} ¦ Song {0} ¦ Canción {0}
+Chanson {0} sur {1} ¦ Lied {0} von {1} ¦ Song {0} of {1} ¦ Canción {0} de {1}
+Chanson suivante dans {0} s ¦ Nächstes Lied in {0} s ¦ Next song in {0} s ¦ Siguiente canción en {0} s
+Chanson suivante → ¦ Nächstes Lied → ¦ Next song → ¦ Siguiente canción →
+Chanson suivante → ({0} s) ¦ Nächstes Lied → ({0} s) ¦ Next song → ({0} s) ¦ Siguiente canción → ({0} s)
+Voir le podium → ¦ Zum Podest → ¦ See the podium → ¦ Ver el podio →
+Voir le podium → ({0} s) ¦ Zum Podest → ({0} s) ¦ See the podium → ({0} s) ¦ Ver el podio → ({0} s)
+Le podium dans {0} s ¦ Podest in {0} s ¦ Podium in {0} s ¦ Podio en {0} s
+Chansons connues de tous : ¦ Allen bekannte Lieder: ¦ Songs known to all: ¦ Canciones que todos conocen:
+Chansons déjà jouées ¦ Bereits gespielte Lieder ¦ Songs already played ¦ Canciones ya jugadas
+Chansons jouées ¦ Gespielte Lieder ¦ Songs played ¦ Canciones jugadas
+Chargement… ¦ Lädt … ¦ Loading… ¦ Cargando…
+Cliquez sur une réponse pour corriger le jugement automatique (✔ ↔ ✘). ¦ Auf eine Antwort klicken, um die automatische Bewertung zu ändern (✔ ↔ ✘). ¦ Click an answer to correct the automatic verdict (✔ ↔ ✘). ¦ Haced clic en una respuesta para corregir la valoración automática (✔ ↔ ✘).
+Compléter : lieux, années, goûts ¦ Ergänzen: Orte, Jahre, Geschmack ¦ Fill in: places, years, tastes ¦ Completar: lugares, años, gustos
+Complétez les joueurs pour voir l'analyse. ¦ Ergänzt die Personen, um die Analyse zu sehen. ¦ Fill in the players to see the analysis. ¦ Completad los jugadores para ver el análisis.
+Connecte ton téléphone au même Wi-Fi que cet appareil. ¦ Verbinde dein Handy mit demselben WLAN wie dieses Gerät. ¦ Connect your phone to the same Wi-Fi as this device. ¦ Conecta tu teléfono al mismo Wi-Fi que este dispositivo.
+Scanne le QR code avec l'appareil photo. ¦ Scanne den QR-Code mit der Kamera. ¦ Scan the QR code with your camera. ¦ Escanea el código QR con la cámara.
+Écris ton prénom et ta date de naissance, puis ton parcours : où tu as vécu, quand, et tes goûts. ¦ Gib Vorname und Geburtsdatum ein, dann deinen Weg: wo du wann gelebt hast und was du gerne hörst. ¦ Enter your first name and date of birth, then your story: where you lived, when, and your tastes. ¦ Escribe tu nombre y tu fecha de nacimiento, y luego tu recorrido: dónde has vivido, cuándo, y tus gustos.
+Connexion perdue, on réessaie… ¦ Verbindung verloren, neuer Versuch … ¦ Connection lost, retrying… ¦ Conexión perdida, reintentando…
+Connexion… ¦ Verbinden … ¦ Connecting… ¦ Conectando…
+Culture générale (classiques d'avant les joueurs) ¦ Allgemeinwissen (Klassiker von früher) ¦ General knowledge (classics from before the players' time) ¦ Cultura general (clásicos anteriores a los jugadores)
+Culture générale : ¦ Allgemeinwissen: ¦ General knowledge: ¦ Cultura general:
+Date de naissance ¦ Geburtsdatum ¦ Date of birth ¦ Fecha de nacimiento
+Jour ¦ Tag ¦ Day ¦ Día
+Mois ¦ Monat ¦ Month ¦ Mes
+Dernier recours : activez le partage de connexion d'un téléphone et connectez-y cet appareil et les autres téléphones. ¦ Letzte Möglichkeit: Aktiviert an einem Handy den Hotspot und verbindet das Hauptgerät und die anderen Handys damit. ¦ Last resort: turn on a phone's hotspot and connect the main device and the other phones to it. ¦ Último recurso: activad el punto de acceso de un teléfono y conectad a él el dispositivo principal y los demás teléfonos.
+Dernière chanson ¦ Letztes Lied ¦ Last song ¦ Última canción
+Dernière chanson : points doublés ! ¦ Letztes Lied: doppelte Punkte! ¦ Last song: double points! ¦ Última canción: ¡puntos dobles!
+Durée d'écoute ¦ Hördauer ¦ Listening time ¦ Tiempo de escucha
+Dès ma naissance ({0}) ¦ Seit meiner Geburt ({0}) ¦ Since I was born ({0}) ¦ Desde que nací ({0})
+Décennies de la partie simulée : ¦ Jahrzehnte im simulierten Spiel: ¦ Decades in the simulated game: ¦ Décadas de la partida simulada:
+Genres de la partie simulée : ¦ Genres im simulierten Spiel: ¦ Genres in the simulated game: ¦ Géneros de la partida simulada:
+Langues de la partie simulée : ¦ Sprachen im simulierten Spiel: ¦ Languages in the simulated game: ¦ Idiomas de la partida simulada:
+français ¦ Französisch ¦ French ¦ francés
+anglais ¦ Englisch ¦ English ¦ inglés
+allemand ¦ Deutsch ¦ German ¦ alemán
+espagnol ¦ Spanisch ¦ Spanish ¦ español
+italien ¦ Italienisch ¦ Italian ¦ italiano
+portugais ¦ Portugiesisch ¦ Portuguese ¦ portugués
+classique ¦ Klassik ¦ classical ¦ clásica
+autre ¦ andere ¦ other ¦ otro
+Défi « N'oubliez pas les paroles » ¦ Aufgabe «Vergesst den Text nicht» ¦ “Finish the lyrics” challenge ¦ Reto «No olvidéis la letra»
+Défi « N'oubliez pas les paroles » pendant le karaoké : compléter une ligne avant qu'elle soit chantée, pour 1 point. ¦ Aufgabe während des Karaokes: eine Zeile ergänzen, bevor sie gesungen wird, für 1 Punkt. ¦ Challenge during karaoke: complete a line before it is sung, for 1 point. ¦ Reto durante el karaoke: completar una línea antes de que se cante, por 1 punto.
+Démarrer la chanson à ¦ Lied starten bei ¦ Start the song at ¦ Empezar la canción en
+0:00 (début) ¦ 0:00 (Anfang) ¦ 0:00 (start) ¦ 0:00 (principio)
+aléatoire (0:20–1:00) ¦ zufällig (0:20–1:00) ¦ random (0:20–1:00) ¦ aleatorio (0:20–1:00)
+Déséquilibre résiduel : le vécu musical est trop différent pour être compensé par le seul choix des chansons. Le rattrapage aidera en cours de partie. ¦ Restliches Ungleichgewicht: Die musikalischen Erfahrungen sind zu verschieden, um sie allein durch die Liedauswahl auszugleichen. Der Ausgleich im Spiel hilft. ¦ Remaining imbalance: your musical backgrounds are too different to be evened out by song choice alone. The catch-up will help during the game. ¦ Desequilibrio residual: las vivencias musicales son demasiado distintas para compensarlas solo con las canciones. La recuperación ayudará durante la partida.
+Effets « feel-good » ¦ Effekte ¦ “Feel-good” effects ¦ Efectos «feel-good»
+En attente des joueurs… ¦ Warten auf Mitspielende … ¦ Waiting for players… ¦ Esperando jugadores…
+Encore {0} s pour {1} ¦ Noch {0} s für {1} ¦ {0} s left for {1} ¦ Quedan {0} s para {1}
+Encore : {t0}, {t1}, {t2} ¦ Noch: {t0}, {t1}, {t2} ¦ Still to do: {t0}, {t1}, {t2} ¦ Falta: {t0}, {t1}, {t2}
+Encore : {t0}, {t1} ¦ Noch: {t0}, {t1} ¦ Still to do: {t0}, {t1} ¦ Falta: {t0}, {t1}
+Encore : {t0} ¦ Noch: {t0} ¦ Still to do: {t0} ¦ Falta: {t0}
+l'année ¦ das Jahr ¦ year ¦ el año
+l'artiste ¦ den Interpreten ¦ artist ¦ el artista
+le titre ¦ den Titel ¦ title ¦ el título
+Enregistrer ¦ Speichern ¦ Save ¦ Guardar
+Enregistrer mon parcours ¦ Meinen Weg speichern ¦ Save my story ¦ Guardar mi recorrido
+Enregistré sur cet appareil : {0} ¦ Auf diesem Gerät gespeichert: {0} ¦ Saved on this device: {0} ¦ Guardado en este dispositivo: {0}
+Exigence d'équité ¦ Fairness-Anspruch ¦ Fairness level ¦ Exigencia de equidad
+Face à face ¦ Direktvergleich ¦ Head to head ¦ Cara a cara
+Face à face : qui termine devant ¦ Direktvergleich: wer vorne liegt ¦ Head to head: who finishes ahead ¦ Cara a cara: quién queda por delante
+Façon de jouer ¦ Spielweise ¦ Way of playing ¦ Forma de jugar
+Façon de jouer : ¦ Spielweise: ¦ Way of playing: ¦ Forma de jugar:
+Façon de répondre (toute la table) ¦ Antwortart (für alle) ¦ Way of answering (everyone) ¦ Forma de responder (para todos)
+Fermer ¦ Schliessen ¦ Close ¦ Cerrar
+Fin de partie ¦ Spielende ¦ End of the game ¦ Fin de la partida
+Fin la plus serrée ¦ Knappstes Ende ¦ Closest finish ¦ Final más ajustado
+{0} a quitté la partie ¦ {0} hat das Spiel verlassen ¦ {0} left the game ¦ {0} ha dejado la partida
+{0} a rejoint la partie ¦ {0} spielt mit ¦ {0} joined the game ¦ {0} se ha unido a la partida
+Genres préférés — cliquez dans l'ordre (1 = préféré), recliquez pour retirer ; facultatif : ¦ Lieblingsgenres — der Reihe nach anklicken (1 = Favorit), nochmals klicken zum Entfernen; freiwillig: ¦ Favourite genres — click in order (1 = favourite), click again to remove; optional: ¦ Géneros favoritos — clic en orden (1 = favorito), otro clic para quitar; opcional:
+Goûts musicaux des joueurs ¦ Musikgeschmack der Personen ¦ Players' musical tastes ¦ Gustos musicales de los jugadores
+Gâchette ¦ Schnellster Finger ¦ Quick draw ¦ Gatillo
+Machine à remonter le temps ¦ Zeitmaschine ¦ Time machine ¦ Máquina del tiempo
+Oreille d'or ¦ Goldenes Ohr ¦ Golden ear ¦ Oído de oro
+Roi des titres ¦ Titelprofi ¦ Title champion ¦ As de los títulos
+Mémoire des paroles ¦ Textgedächtnis ¦ Lyrics memory ¦ Memoria de letras
+En feu ¦ In Topform ¦ On fire ¦ En racha
+Trop pressé ¦ Zu hastig ¦ Too hasty ¦ Demasiada prisa
+Joueur ¦ Person ¦ Player ¦ Jugador
+Joueur {0} ¦ Person {0} ¦ Player {0} ¦ Jugador {0}
+Joueurs ¦ Personen ¦ Players ¦ Jugadores
+{0} : âge manquant. ¦ {0}: Alter fehlt. ¦ {0}: age missing. ¦ {0}: falta la edad.
+Karaoké après la révélation ¦ Karaoke nach der Auflösung ¦ Karaoke after the reveal ¦ Karaoke tras la solución
+L'écran du jeu n'est pas ouvert. ¦ Der Spielbildschirm ist am Hauptgerät nicht geöffnet. ¦ The game screen is not open on the main device. ¦ La pantalla del juego no está abierta en el dispositivo principal.
+La manche en cours se termine. ¦ Die laufende Runde wird beendet. ¦ The current round is finishing. ¦ La ronda en curso está terminando.
+La partie reprend bientôt, tes choix sont gardés. ¦ Es geht gleich weiter, deine Auswahl bleibt erhalten. ¦ The game resumes soon, your choices are kept. ¦ La partida continúa pronto, tus elecciones se conservan.
+Langue des chansons ¦ Sprache der Lieder ¦ Song language ¦ Idioma de las canciones
+Langue des chansons, pour la suite de la partie ¦ Sprache der Lieder für den Rest des Spiels ¦ Song language for the rest of the game ¦ Idioma de las canciones para el resto de la partida
+Langue ¦ Sprache ¦ Language ¦ Idioma
+Le niveau règle le nombre de propositions ¦ Die Stufe bestimmt die Anzahl Vorschläge ¦ The level sets the number of options ¦ El nivel define el número de opciones
+Le niveau se choisit avant la partie ¦ Die Stufe wird vor dem Spiel gewählt ¦ The level is chosen before the game ¦ El nivel se elige antes de la partida
+Le premier qui a tout rempli stoppe la manche. ¦ Wer zuerst alles ausgefüllt hat, stoppt die Runde. ¦ The first to fill in everything stops the round. ¦ El primero que lo rellena todo para la ronda.
+Le téléphone doit être sur le ¦ Das Handy muss im ¦ The phone must be on the ¦ El teléfono debe estar en el
+même Wi-Fi ¦ gleichen WLAN ¦ same Wi-Fi ¦ mismo Wi-Fi
+que cet appareil (pas en 4G/5G, pas sur un réseau « invité »). ¦ sein wie dieses Gerät (nicht 4G/5G, kein Gastnetz). ¦ as this device (not 4G/5G, not a “guest” network). ¦ que este dispositivo (ni 4G/5G, ni una red de invitados).
+Les autres regardent ailleurs 🙈 — vos réponses resteront cachées jusqu'à la révélation. À la fin du temps, ce qui est écrit est validé. ¦ Die anderen schauen weg 🙈 — eure Antworten bleiben bis zur Auflösung verborgen. Nach Ablauf der Zeit zählt, was geschrieben ist. ¦ Others look away 🙈 — your answers stay hidden until the reveal. When time is up, what is written counts. ¦ Los demás miran a otro lado 🙈 — vuestras respuestas quedan ocultas hasta la solución. Al acabar el tiempo vale lo escrito.
+Les frises ¦ Zeitleisten ¦ Timelines ¦ Líneas del tiempo
+Lieu ¦ Ort ¦ Place ¦ Lugar
+{0} a stoppé ! ¦ {0} hat gestoppt! ¦ {0} stopped! ¦ ¡{0} ha parado!
+Meilleure partie ¦ Bestes Spiel ¦ Best game ¦ Mejor partida
+Meilleure période des joueurs ({0} ans) : ¦ Beste Zeit der Personen ({0} Jahre): ¦ Players' prime years (age {0}): ¦ Mejor época de los jugadores ({0} años):
+Meilleure série ¦ Beste Serie ¦ Best streak ¦ Mejor racha
+{0}, de {1} pt ¦ {0}, mit {1} Pkt. ¦ {0}, by {1} pt ¦ {0}, por {1} pt
+{0}, de {1} pts ¦ {0}, mit {1} Pkt. ¦ {0}, by {1} pts ¦ {0}, por {1} pts
+{0}, {1} pts ¦ {0}, {1} Pkt. ¦ {0}, {1} pts ¦ {0}, {1} pts
+Modifier ¦ Ändern ¦ Edit ¦ Modificar
+Modifier les joueurs ¦ Personen ändern ¦ Change players ¦ Modificar jugadores
+Moi – {0} ¦ Ich – {0} ¦ Me – {0} ¦ Yo – {0}
+Mon niveau ¦ Meine Stufe ¦ My level ¦ Mi nivel
+Mon niveau pour la prochaine partie ¦ Meine Stufe für das nächste Spiel ¦ My level for the next game ¦ Mi nivel para la próxima partida
+Mon profil ¦ Mein Profil ¦ My profile ¦ Mi perfil
+Mon parcours musical ¦ Mein musikalischer Weg ¦ My musical story ¦ Mi recorrido musical
+Ton parcours musical ¦ Dein musikalischer Weg ¦ Your musical story ¦ Tu recorrido musical
+Ton niveau ¦ Deine Stufe ¦ Your level ¦ Tu nivel
+Musique ¦ Musik ¦ Music ¦ Música
+Naissance de {0} ({1}) ¦ Geburt von {0} ({1}) ¦ {0} was born ({1}) ¦ Nacimiento de {0} ({1})
+Niveau ¦ Stufe ¦ Level ¦ Nivel
+Nom ¦ Name ¦ Name ¦ Nombre
+Nombre de chansons (ou de cartes) ¦ Anzahl Lieder (oder Karten) ¦ Number of songs (or cards) ¦ Número de canciones (o de cartas)
+Nombre de joueurs ¦ Anzahl Personen ¦ Number of players ¦ Número de jugadores
+Nouvelle partie (mêmes joueurs) ¦ Neues Spiel (gleiche Personen) ¦ New game (same players) ¦ Nueva partida (mismos jugadores)
+On compte les points… ¦ Punkte werden gezählt … ¦ Counting the points… ¦ Contando los puntos…
+On laisse quelques secondes aux autres… ¦ Die anderen haben noch ein paar Sekunden … ¦ Giving the others a few seconds… ¦ Unos segundos más para los demás…
+On connaît surtout les tubes des endroits où l'on vivait à l'époque. Plus ton parcours est juste, plus le choix des chansons est équitable. ¦ Man kennt vor allem die Hits von dort, wo man damals gelebt hat. Je genauer dein Weg, desto fairer die Liedauswahl. ¦ We mostly know the hits from where we lived at the time. The more accurate your story, the fairer the song choice. ¦ Conocemos sobre todo los éxitos de donde vivíamos entonces. Cuanto más exacto sea tu recorrido, más justa será la elección.
+On entre dès la chanson suivante. ¦ Einstieg ab dem nächsten Lied. ¦ You join from the next song. ¦ Se entra a partir de la siguiente canción.
+Pari du stop ¦ Stopp-Wette ¦ Stop bet ¦ Apuesta del stop
+Paroles ¦ Liedtext ¦ Lyrics ¦ Letra
+Part des points attendue sur une partie simulée de {0} chansons (avec handicaps), avant rattrapage : ¦ Erwarteter Punkteanteil in einem simulierten Spiel mit {0} Liedern (mit Handicaps), vor Ausgleich: ¦ Expected share of points in a simulated game of {0} songs (with handicaps), before catch-up: ¦ Parte de puntos esperada en una partida simulada de {0} canciones (con hándicaps), antes de la recuperación:
+Part des points attendue sur une partie simulée de {0} chansons, avant rattrapage : ¦ Erwarteter Punkteanteil in einem simulierten Spiel mit {0} Liedern, vor Ausgleich: ¦ Expected share of points in a simulated game of {0} songs, before catch-up: ¦ Parte de puntos esperada en una partida simulada de {0} canciones, antes de la recuperación:
+Parties ¦ Spiele ¦ Games ¦ Partidas
+Pause ¦ Pause ¦ Pause ¦ Pausa
+Pays où il/elle a vécu : ¦ Länder, in denen er/sie gelebt hat: ¦ Countries lived in: ¦ Países donde ha vivido:
+Personne n'a bien placé la carte. ¦ Niemand hat die Karte richtig eingeordnet. ¦ Nobody placed the card correctly. ¦ Nadie ha colocado bien la carta.
+Plein écran ¦ Vollbild ¦ Full screen ¦ Pantalla completa
+Plein écran (idéal sur une télé) ¦ Vollbild (ideal am Fernseher) ¦ Full screen (great on a TV) ¦ Pantalla completa (ideal en la tele)
+Plus grand écart ¦ Grösster Abstand ¦ Biggest gap ¦ Mayor diferencia
+Plus tard ¦ Später ¦ Later ¦ Más tarde
+Points ¦ Punkte ¦ Points ¦ Puntos
+Points comptés : {0} ¦ Gezählte Punkte: {0} ¦ Points scored: {0} ¦ Puntos contados: {0}
+Points par chanson ¦ Punkte pro Lied ¦ Points per song ¦ Puntos por canción
+Points doublés ¦ Doppelte Punkte ¦ Double points ¦ Puntos dobles
+Pour chacun : âge, puis chaque pays où il a vécu (de… à…). ¦ Für jede Person: Alter, dann jedes Land, in dem sie gelebt hat (von … bis …). ¦ For each player: age, then each country lived in (from… to…). ¦ Para cada uno: edad y luego cada país donde ha vivido (de… a…).
+Prénom ¦ Vorname ¦ First name ¦ Nombre
+Prépare-toi, la musique arrive… ¦ Mach dich bereit, gleich kommt die Musik … ¦ Get ready, the music is coming… ¦ Prepárate, ya viene la música…
+Période où tous avaient {0} ans : ¦ Zeit, in der alle {0} Jahre alt waren: ¦ Period when everyone was aged {0}: ¦ Época en que todos tenían {0} años:
+QR code vers {0} ¦ QR-Code zu {0} ¦ QR code to {0} ¦ Código QR a {0}
+Quand l'écoute se termine ¦ Wenn die Hörzeit endet ¦ When listening ends ¦ Cuando termina la escucha
+Quand vous avez votre ¦ Sobald ihr das ¦ Once you have your ¦ Cuando tengáis vuestro
+Quitter la partie ¦ Spiel verlassen ¦ Leave the game ¦ Salir de la partida
+Rattrapage en cours de partie ¦ Ausgleich während des Spiels ¦ Catch-up during the game ¦ Recuperación durante la partida
+Re-bonjour {0} ! ¦ Hallo wieder, {0}! ¦ Welcome back, {0}! ¦ ¡Hola de nuevo, {0}!
+Recherche de la chanson… ¦ Lied wird gesucht … ¦ Finding the song… ¦ Buscando la canción…
+Rejoindre ¦ Mitspielen ¦ Join ¦ Unirse
+Rejoindre la partie ¦ Mitspielen ¦ Join the game ¦ Unirse a la partida
+Rejouez avec les mêmes joueurs : vos victoires, duels et points forts s'ajouteront ici. ¦ Spielt nochmals in derselben Gruppe: Siege, Duelle und Stärken erscheinen dann hier. ¦ Play again with the same players: your wins, duels and strengths will add up here. ¦ Jugad otra vez con los mismos jugadores: vuestras victorias, duelos y puntos fuertes se sumarán aquí.
+Rejouer ¦ Nochmals ¦ Replay ¦ Repetir
+Remix, live, reprise… : une autre version sera cherchée la prochaine fois ¦ Remix, live, Cover …: Beim nächsten Mal wird eine andere Version gesucht ¦ Remix, live, cover…: another version will be searched next time ¦ Remix, directo, versión…: la próxima vez se buscará otra versión
+Reste ici pour la prochaine partie. ¦ Bleib hier für das nächste Spiel. ¦ Stay here for the next game. ¦ Quédate aquí para la próxima partida.
+Rester ici ¦ Hier bleiben ¦ Stay here ¦ Quedarse aquí
+Retirer {0} de la partie ? ¦ {0} aus dem Spiel entfernen? ¦ Remove {0} from the game? ¦ ¿Quitar a {0} de la partida?
+Retirer ce joueur ¦ Diese Person entfernen ¦ Remove this player ¦ Quitar a este jugador
+Retirer cette étape ¦ Diesen Abschnitt entfernen ¦ Remove this step ¦ Quitar esta etapa
+Retirer mon TOP ¦ Meinen TOP zurückziehen ¦ Withdraw my TOP ¦ Retirar mi TOP
+Retirer {0} ¦ {0} entfernen ¦ Remove {0} ¦ Quitar a {0}
+Réagir sur le grand écran ¦ Auf dem grossen Bildschirm reagieren ¦ React on the big screen ¦ Reaccionar en la pantalla grande
+Réglages ¦ Einstellungen ¦ Settings ¦ Ajustes
+Tous les réglages ¦ Alle Einstellungen ¦ All settings ¦ Todos los ajustes
+Réussite : année, artiste et titre trouvés, en moyenne. Une égalité en tête compte comme victoire pour chacun. « · » : moins de 3 chansons. ¦ Erfolg: Jahr, Interpret und Titel im Durchschnitt. Gleichstand an der Spitze zählt für alle als Sieg. «·»: weniger als 3 Lieder. ¦ Success: year, artist and title found, on average. A tie at the top counts as a win for each. “·”: fewer than 3 songs. ¦ Acierto: año, artista y título, de media. Un empate en cabeza cuenta como victoria para cada uno. «·»: menos de 3 canciones.
+Réussite par genre ¦ Erfolg nach Genre ¦ Success by genre ¦ Acierto por género
+Réussite par époque ¦ Erfolg nach Jahrzehnt ¦ Success by decade ¦ Acierto por época
+Résultats ¦ Ergebnis ¦ Results ¦ Resultados
+Révéler la chanson ¦ Lied auflösen ¦ Reveal the song ¦ Mostrar la canción
+Révéler maintenant ¦ Jetzt auflösen ¦ Reveal now ¦ Mostrar ahora
+Révéler et compter les points ¦ Auflösen und Punkte zählen ¦ Reveal and count the points ¦ Mostrar y contar los puntos
+S'adapte à tes réponses et au classement. ¦ Passt sich deinen Antworten und der Rangliste an. ¦ Adapts to your answers and the ranking. ¦ Se adapta a tus respuestas y a la clasificación.
+S'adapte à tes réponses et au classement. En ce moment : {t0}, {t1}. ¦ Passt sich deinen Antworten und der Rangliste an. Zurzeit: {t0}, {t1}. ¦ Adapts to your answers and the ranking. Right now: {t0}, {t1}. ¦ Se adapta a tus respuestas y a la clasificación. Ahora mismo: {t0}, {t1}.
+la 1re lettre de chaque mot ¦ erster Buchstabe jedes Wortes ¦ first letter of each word ¦ la 1.ª letra de cada palabra
+la 1re lettre ¦ erster Buchstabe ¦ first letter ¦ la 1.ª letra
+la longueur des mots ¦ Länge der Wörter ¦ length of the words ¦ la longitud de las palabras
+aucun indice ¦ kein Hinweis ¦ no hint ¦ sin pistas
+La 1re lettre de chaque mot. ¦ Erster Buchstabe jedes Wortes. ¦ First letter of each word. ¦ La 1.ª letra de cada palabra.
+La 1re lettre. ¦ Erster Buchstabe. ¦ First letter. ¦ La 1.ª letra.
+La longueur des mots. ¦ Länge der Wörter. ¦ Length of the words. ¦ La longitud de las palabras.
+Aucun indice. ¦ Kein Hinweis. ¦ No hint. ¦ Sin pistas.
+Saisie des réponses ¦ Eingabe der Antworten ¦ Entering answers ¦ Introducción de respuestas
+Sans objet avec les extraits de 30 s ¦ Bei Ausschnitten von 30 s nicht relevant ¦ Not applicable with 30 s clips ¦ No se aplica con extractos de 30 s
+Sans stopper, ta réponse compte aussi. ¦ Auch ohne Stopp zählt deine Antwort. ¦ Without stopping, your answer still counts. ¦ Sin parar, tu respuesta también cuenta.
+Sans-faute ¦ Fehlerlos ¦ Perfect ¦ Sin fallos
+Sing ON : après la révélation, la chanson continue jusqu'au bout avec le karaoké. OFF : on enchaîne directement après le temps d'écoute. ¦ Sing ON: Nach der Auflösung läuft das Lied mit Karaoke bis zum Ende. OFF: Nach der Hörzeit geht es direkt weiter. ¦ Sing ON: after the reveal the song plays to the end with karaoke. OFF: we move on right after the listening time. ¦ Sing ON: tras la solución, la canción sigue hasta el final con karaoke. OFF: se continúa justo después de la escucha.
+Son pour la visualisation ¦ Ton für die Visualisierung ¦ Sound for the visuals ¦ Sonido para la visualización
+Source : ¦ Quelle: ¦ Source: ¦ Fuente:
+Stops réussis ¦ Gelungene Stopps ¦ Good stops ¦ Stops acertados
+Stratégie d'équilibrage ¦ Ausgleichsstrategie ¦ Balancing strategy ¦ Estrategia de equilibrio
+{0} genre ¦ {0} Genre ¦ {0} genre ¦ {0} género
+{0} genres ¦ {0} Genres ¦ {0} genres ¦ {0} géneros
+aucun genre choisi ¦ kein Genre gewählt ¦ no genre chosen ¦ ningún género elegido
+parcours à compléter ¦ Weg noch ergänzen ¦ story to fill in ¦ recorrido por completar
+déconnecté ¦ nicht verbunden ¦ offline ¦ desconectado
+Supprimer ¦ Löschen ¦ Delete ¦ Eliminar
+Supprimer cette partie ¦ Dieses Spiel löschen ¦ Delete this game ¦ Eliminar esta partida
+Supprimer cette partie des statistiques ? C'est définitif. ¦ Dieses Spiel aus der Statistik löschen? Das ist endgültig. ¦ Delete this game from the statistics? This is permanent. ¦ ¿Eliminar esta partida de las estadísticas? Es definitivo.
+Terminer la partie maintenant ? ¦ Spiel jetzt beenden? ¦ End the game now? ¦ ¿Terminar la partida ahora?
+Arrêter le Blind Test ? Les téléphones seront déconnectés. ¦ Blind Test beenden? Die Handys werden getrennt. ¦ Stop Blind Test? The phones will be disconnected. ¦ ¿Cerrar Blind Test? Los teléfonos se desconectarán.
+Arrêter Blind Test ¦ Blind Test beenden ¦ Stop Blind Test ¦ Cerrar Blind Test
+TOP + réponses écrites ¦ TOP + schriftliche Antworten ¦ TOP + written answers ¦ TOP + respuestas escritas
+TOP + réponses écrites (chacun son tour) ¦ TOP + schriftliche Antworten (nacheinander) ¦ TOP + written answers (in turn) ¦ TOP + respuestas escritas (por turnos)
+Ta naissance ¦ Deine Geburt ¦ Your birth ¦ Tu nacimiento
+Terminer ¦ Beenden ¦ End ¦ Terminar
+Tester le son ¦ Ton testen ¦ Test the sound ¦ Probar el sonido
+Titre ¦ Titel ¦ Title ¦ Título
+Titres ¦ Titel ¦ Titles ¦ Títulos
+Ton personnage ¦ Deine Figur ¦ Your character ¦ Tu personaje
+Ton profil ¦ Dein Profil ¦ Your profile ¦ Tu perfil
+Ton prénom, ta date de naissance, et c'est parti ! ¦ Vorname, Geburtsdatum, und los geht's! ¦ Your first name, your date of birth, and off we go! ¦ Tu nombre, tu fecha de nacimiento, ¡y a jugar!
+Touche de buzz : ¦ Buzzer-Taste: ¦ Buzzer key: ¦ Tecla de pulsador:
+Touche-les dans l'ordre, le préféré d'abord. Laisse vide si tu aimes de tout. ¦ Tippe sie der Reihe nach an, das liebste zuerst. Leer lassen, wenn du alles magst. ¦ Tap them in order, favourite first. Leave empty if you like everything. ¦ Tócalos en orden, primero el favorito. Déjalo vacío si te gusta todo.
+Toutes les parties ({0}) ¦ Alle Spiele ({0}) ¦ All games ({0}) ¦ Todas las partidas ({0})
+Toutes les statistiques ¦ Alle Statistiken ¦ All statistics ¦ Todas las estadísticas
+Statistiques ¦ Statistik ¦ Statistics ¦ Estadísticas
+Mes stats ¦ Meine Statistik ¦ My stats ¦ Mis estadísticas
+{0} parties ensemble ¦ {0} gemeinsame Spiele ¦ {0} games together ¦ {0} partidas juntos
+Première partie de ce groupe ¦ Erstes Spiel dieser Gruppe ¦ First game of this group ¦ Primera partida de este grupo
+Tu as gagné ! ¦ Du hast gewonnen! ¦ You won! ¦ ¡Has ganado!
+Tu as quitté la partie. ¦ Du hast das Spiel verlassen. ¦ You left the game. ¦ Has salido de la partida.
+Tu connais sans doute ¦ Du kennst vermutlich ¦ You probably know ¦ Seguramente conoces
+chansons sur {0}, surtout de ¦ von {0} Liedern, vor allem von ¦ songs out of {0}, mostly from ¦ canciones de {0}, sobre todo de
+Tu entres à la prochaine chanson ¦ Du steigst beim nächsten Lied ein ¦ You join at the next song ¦ Entras en la próxima canción
+Tu es dans la partie ! ¦ Du bist dabei! ¦ You're in! ¦ ¡Estás dentro!
+Tu termines {0}ᵉ ¦ Du wirst {0}. ¦ You finish #{0} ¦ Terminas {0}.º
+Un téléphone n'arrive pas à se connecter ? ¦ Ein Handy kann sich nicht verbinden? ¦ A phone cannot connect? ¦ ¿Un teléfono no consigue conectarse?
+Une ligne par chanson : ¦ Eine Zeile pro Lied: ¦ One line per song: ¦ Una línea por canción:
+Valider et continuer → ¦ Bestätigen und weiter → ¦ Confirm and continue → ¦ Validar y continuar →
+Version {0} ¦ Version {0} ¦ Version {0} ¦ Versión {0}
+Victoires ¦ Siege ¦ Wins ¦ Victorias
+Victoires d'affilée ¦ Siege in Folge ¦ Wins in a row ¦ Victorias seguidas
+Visualisation pendant la musique ¦ Visualisierung während der Musik ¦ Visuals during the music ¦ Visualización durante la música
+Volume ¦ Lautstärke ¦ Volume ¦ Volumen
+a répondu à tout ! ¦ hat alles beantwortet! ¦ has answered everything! ¦ ¡lo ha respondido todo!
+a stoppé la manche ! ¦ hat die Runde gestoppt! ¦ stopped the round! ¦ ¡ha parado la ronda!
+a stoppé, mais tu as encore le temps de finir ! ¦ hat gestoppt, aber du hast noch Zeit! ¦ stopped, but you still have time to finish! ¦ ha parado, ¡pero aún tienes tiempo de terminar!
+a stoppé ! ¦ hat gestoppt! ¦ stopped! ¦ ¡ha parado!
+année ¦ Jahr ¦ year ¦ año
+années {0} ({1} %) ¦ {0}er-Jahre ({1} %) ¦ {0}s ({1}%) ¦ años {0} ({1} %)
+artiste ¦ Interpreten ¦ artist ¦ artista
+titre ¦ Titel ¦ title ¦ título
+et votre ¦ und euren ¦ and your ¦ y vuestro
+et ¦ und ¦ and ¦ y
+ans ¦ Jahre ¦ years ¦ años
+après {0} ¦ nach {0} ¦ after {0} ¦ después de {0}
+avant {0} ¦ vor {0} ¦ before {0} ¦ antes de {0}
+entre {0} et {1} ¦ zwischen {0} und {1} ¦ between {0} and {1} ¦ entre {0} y {1}
+en {0} ¦ im Jahr {0} ¦ in {0} ¦ en {0}
+n'importe où ¦ irgendwo ¦ anywhere ¦ en cualquier lugar
+après N chansons ¦ nach N Liedern ¦ after N songs ¦ tras N canciones
+le premier à N cartes ¦ wer zuerst N Karten hat ¦ first to N cards ¦ el primero con N cartas
+aucun ¦ keine ¦ none ¦ ninguno
+aucune ¦ keine ¦ none ¦ ninguna
+automatique ¦ automatisch ¦ automatic ¦ automático
+automatique : musique + micro ¦ automatisch: Musik + Mikrofon ¦ automatic: music + microphone ¦ automático: música + micrófono
+automatique : 👆 tous en même temps si l'écran est tactile ¦ automatisch: 👆 alle gleichzeitig bei Touchscreen ¦ automatic: 👆 all at once on a touch screen ¦ automático: 👆 todos a la vez si la pantalla es táctil
+autoriser ¦ erlauben ¦ allow ¦ permitir
+les éviter ¦ vermeiden ¦ avoid them ¦ evitarlas
+chacun son tour ¦ abwechselnd ¦ taking turns ¦ por turnos
+chacun son tour (compensé) ¦ abwechselnd (ausgeglichen) ¦ taking turns (balanced) ¦ por turnos (compensado)
+chanson entière ¦ ganzes Lied ¦ full song ¦ canción entera
+chansons communes ¦ gemeinsame Lieder ¦ shared songs ¦ canciones comunes
+chansons communes à tous ¦ Lieder, die alle kennen ¦ songs shared by all ¦ canciones comunes a todos
+chansons. ¦ Lieder. ¦ songs. ¦ canciones.
+chansons (dont {0} dans celle de tous). ¦ Lieder (davon {0} in der Zeit von allen). ¦ songs (including {0} in everyone's period). ¦ canciones ({0} de ellas en la época de todos).
+chanson sur {0} sortie avant {1} (avant que le plus âgé ait {2} ans) — des classiques que chacun a entendus par ses parents, la radio, les films ou la pub. ¦ Lied von {0} erschien vor {1} (bevor die älteste Person {2} war) — Klassiker, die alle durch Eltern, Radio, Filme oder Werbung kennen. ¦ song out of {0} came out before {1} (before the oldest player was {2}) — classics everyone has heard from parents, radio, films or ads. ¦ canción de {0} salió antes de {1} (antes de que el mayor tuviera {2} años): clásicos que todos han oído por sus padres, la radio, el cine o la publicidad.
+chansons sur {0} sorties avant {1} (avant que le plus âgé ait {2} ans) — des classiques que chacun a entendus par ses parents, la radio, les films ou la pub. ¦ Lieder von {0} erschienen vor {1} (bevor die älteste Person {2} war) — Klassiker, die alle durch Eltern, Radio, Filme oder Werbung kennen. ¦ songs out of {0} came out before {1} (before the oldest player was {2}) — classics everyone has heard from parents, radio, films or ads. ¦ canciones de {0} salieron antes de {1} (antes de que el mayor tuviera {2} años): clásicos que todos han oído por sus padres, la radio, el cine o la publicidad.
+conseillé, s'adapte à tes réponses ¦ empfohlen, passt sich deinen Antworten an ¦ recommended, adapts to your answers ¦ recomendado, se adapta a tus respuestas
+dès naissance ¦ seit Geburt ¦ since birth ¦ desde que nació
+naissance ¦ Geburt ¦ birth ¦ nacimiento
+effets visuels seulement ¦ nur visuelle Effekte ¦ visual effects only ¦ solo efectos visuales
+jingles seulement ¦ nur Jingles ¦ jingles only ¦ solo jingles
+jingles + effets visuels ¦ Jingles + visuelle Effekte ¦ jingles + visual effects ¦ jingles + efectos visuales
+en tenir compte ¦ berücksichtigen ¦ take into account ¦ tenerlos en cuenta
+en tenir beaucoup compte ¦ stark berücksichtigen ¦ weigh them heavily ¦ tenerlos muy en cuenta
+ignorer ¦ ignorieren ¦ ignore ¦ ignorar
+exacte = 1 point · à 1 an près = ½ point ¦ genau = 1 Punkt · 1 Jahr daneben = ½ Punkt ¦ exact = 1 point · 1 year off = ½ point ¦ exacto = 1 punto · a 1 año = ½ punto
+exacte seulement ¦ nur genau ¦ exact only ¦ solo exacto
+à ± 2 ans = 1 point ¦ ± 2 Jahre = 1 Punkt ¦ within 2 years = 1 point ¦ a ± 2 años = 1 punto
+fort ¦ stark ¦ strong ¦ fuerte
+léger ¦ leicht ¦ light ¦ ligero
+souple ¦ locker ¦ relaxed ¦ flexible
+normale ¦ normal ¦ normal ¦ normal
+stricte ¦ streng ¦ strict ¦ estricta
+handicap par joueur si nécessaire (multiplicateur calculé) ¦ Handicap pro Person, falls nötig (berechneter Faktor) ¦ handicap per player if needed (calculated multiplier) ¦ hándicap por jugador si hace falta (multiplicador calculado)
+indifférent ¦ egal ¦ any ¦ indiferente
+la manche s'arrête tout de suite ¦ die Runde endet sofort ¦ the round ends at once ¦ la ronda se detiene enseguida
+un délai adapté à chacun (5 à 18 s) ¦ eine angepasste Zeit pro Person (5 bis 18 s) ¦ a delay adapted to each player (5 to 18 s) ¦ un tiempo adaptado a cada uno (5 a 18 s)
+mode test (pas de son) ¦ Testmodus (kein Ton) ¦ test mode (no sound) ¦ modo de prueba (sin sonido)
+non ¦ nein ¦ no ¦ no
+non, karaoké seul ¦ nein, nur Karaoke ¦ no, karaoke only ¦ no, solo karaoke
+oui, paroles synchronisées ¦ ja, synchronisierter Text ¦ yes, synced lyrics ¦ sí, letra sincronizada
+oui : compléter une ligne du karaoké (+1 point) ¦ ja: eine Karaokezeile ergänzen (+1 Punkt) ¦ yes: complete a karaoke line (+1 point) ¦ sí: completar una línea del karaoke (+1 punto)
+points doublés ¦ doppelte Punkte ¦ double points ¦ puntos dobles
+plus international (≈ 40 % dans leur langue) ¦ internationaler (≈ 40 % in ihrer Sprache) ¦ more international (≈ 40% in their language) ¦ más internacional (≈ 40 % en su idioma)
+selon les joueurs (≈ 70 % dans leur langue) ¦ nach Personen (≈ 70 % in ihrer Sprache) ¦ by player (≈ 70% in their language) ¦ según los jugadores (≈ 70 % en su idioma)
+surtout dans leur langue (≈ 90 %) ¦ vor allem in ihrer Sprache (≈ 90 %) ¦ mostly in their language (≈ 90%) ¦ sobre todo en su idioma (≈ 90 %)
+révéler et attendre ¦ auflösen und warten ¦ reveal and wait ¦ mostrar y esperar
+révéler, puis chanson suivante après {0} s ¦ auflösen, nächstes Lied nach {0} s ¦ reveal, then next song after {0} s ¦ mostrar y pasar a la siguiente tras {0} s
+sans conséquence (tout juste : +1) ¦ ohne Folgen (alles richtig: +1) ¦ no penalty (all right: +1) ¦ sin consecuencias (todo correcto: +1)
+une faute : −1 ; plus : 0 point et −2 (tout juste : +2) ¦ ein Fehler: −1; mehr: 0 Punkte und −2 (alles richtig: +2) ¦ one mistake: −1; more: 0 points and −2 (all right: +2) ¦ un fallo: −1; más: 0 puntos y −2 (todo correcto: +2)
+tout juste +2 · une faute −1 · sinon 0 et −2 ¦ alles richtig +2 · ein Fehler −1 · sonst 0 und −2 ¦ all right +2 · one mistake −1 · else 0 and −2 ¦ todo bien +2 · un fallo −1 · si no, 0 y −2
+simulation (sans capter le son) ¦ Simulation (ohne Tonaufnahme) ¦ simulation (no sound capture) ¦ simulación (sin captar sonido)
+simulation ¦ Simulation ¦ simulation ¦ simulación
+sur papier / à voix haute, saisies à la fin ¦ auf Papier / laut, am Schluss eingeben ¦ on paper / out loud, entered at the end ¦ en papel / en voz alta, se introducen al final
+à l'écran, au moment du TOP ¦ am Bildschirm, beim TOP ¦ on screen, at the TOP ¦ en pantalla, en el momento del TOP
+tout le temps (attendre tout le monde) ¦ unbegrenzt (auf alle warten) ¦ as long as needed (wait for everyone) ¦ todo el tiempo (esperar a todos)
+très équilibrée ¦ sehr ausgeglichen ¦ very balanced ¦ muy equilibrada
+équilibrée ¦ ausgeglichen ¦ balanced ¦ equilibrada
+écart important entre joueurs ¦ grosser Abstand zwischen den Personen ¦ large gap between players ¦ gran diferencia entre jugadores
+un peu (≈ 10 %) ¦ ein wenig (≈ 10 %) ¦ a little (≈ 10%) ¦ un poco (≈ 10 %)
+un peu plus (≈ 20 %) ¦ etwas mehr (≈ 20 %) ¦ a bit more (≈ 20%) ¦ un poco más (≈ 20 %)
+Pays en commun : ¦ Gemeinsame Länder: ¦ Countries in common: ¦ Países en común:
+Écart d'âge : ¦ Altersunterschied: ¦ Age gap: ¦ Diferencia de edad:
+À compléter : ¦ Noch ergänzen: ¦ To fill in: ¦ Por completar:
+À partir de ¦ Ab ¦ From ¦ A partir de
+Âge ¦ Alter ¦ Age ¦ Edad
+Égalité : {0} et {1} ¦ Gleichstand: {0} und {1} ¦ Tie: {0} and {1} ¦ Empate: {0} y {1}
+Équité ¦ Fairness ¦ Fairness ¦ Equidad
+Étape {0} : écris une année entre {1} et {2}. ¦ Abschnitt {0}: Gib ein Jahr zwischen {1} und {2} ein. ¦ Step {0}: enter a year between {1} and {2}. ¦ Etapa {0}: escribe un año entre {1} y {2}.
+à (vide = auj.) ¦ bis (leer = heute) ¦ to (empty = today) ¦ a (vacío = hoy)
+— chaque chanson est équitable à elle seule. ¦ — jedes Lied ist für sich fair. ¦ — each song is fair on its own. ¦ — cada canción es justa por sí sola.
+— peu de vécu commun, donc chaque chanson peut avantager quelqu'un, mais la partie alterne pour que chacun ait autant de « ses » chansons. ¦ — wenig Gemeinsames: Ein Lied kann jemanden bevorzugen, aber das Spiel wechselt ab, damit alle gleich viele «eigene» Lieder bekommen. ¦ — little in common, so a song may favour someone, but the game alternates so that everyone gets as many of “their” songs. ¦ — pocas vivencias comunes: una canción puede favorecer a alguien, pero la partida alterna para que cada uno tenga tantas canciones «suyas».
+sur {0}. Stratégie : ¦ von {0}. Strategie: ¦ out of {0}. Strategy: ¦ de {0}. Estrategia:
+fais glisser ¦ schieben ¦ swipe ¦ desliza
+Sing OFF : on enchaîne après le temps d'écoute. ¦ Sing OFF: Nach der Hörzeit geht es weiter. ¦ Sing OFF: we move on after the listening time. ¦ Sing OFF: se continúa tras la escucha.
+Sing : les chansons continuent jusqu'au bout avec les paroles. ¦ Sing: Die Lieder laufen mit Text bis zum Ende. ¦ Sing: songs play to the end with the lyrics. ¦ Sing: las canciones siguen hasta el final con la letra.
+{0} s d'écoute ¦ {0} s Hörzeit ¦ {0} s of listening ¦ {0} s de escucha
+{0} s écoulées. ¦ {0} s vergangen. ¦ {0} s elapsed. ¦ han pasado {0} s.
+Personne n'a stoppé ¦ Niemand hat gestoppt ¦ Nobody stopped ¦ Nadie ha parado
+Tout le monde a répondu, personne n'a osé le stop ¦ Alle haben geantwortet, niemand hat den Stopp gewagt ¦ Everyone answered, nobody dared to stop ¦ Todos han respondido, nadie se ha atrevido a parar
+Temps écoulé ¦ Zeit abgelaufen ¦ Time's up ¦ Se acabó el tiempo
+En pause sur l'écran du jeu ¦ Am Hauptgerät pausiert ¦ Paused on the main device ¦ En pausa en el dispositivo principal
+Commencer la partie ¦ Spiel starten ¦ Start the game ¦ Empezar la partida
+Démo des visualisations ¦ Demo der Visualisierungen ¦ Visuals demo ¦ Demo de visualizaciones
+Lecture ¦ Abspielen ¦ Play ¦ Reproducir
+Reprendre ¦ Weiter ¦ Resume ¦ Continuar
+Pas la version originale ¦ Nicht die Originalversion ¦ Not the original version ¦ No es la versión original
+Stop parfait ! ¦ Perfekter Stopp! ¦ Perfect stop! ¦ ¡Stop perfecto!
+Stop parfait de ¦ Perfekter Stopp von ¦ Perfect stop by ¦ Stop perfecto de
+Stop de {0} ¦ Stopp von {0} ¦ Stop by {0} ¦ Stop de {0}
+Stop de ¦ Stopp von ¦ Stop by ¦ Stop de
+Bon stop ! ¦ Guter Stopp! ¦ Good stop! ¦ ¡Buen stop!
+Stop raté pour ¦ Missglückter Stopp von ¦ Failed stop by ¦ Stop fallido de
+Stop raté : 0 point pour la chanson, et −2 ¦ Missglückter Stopp: 0 Punkte für das Lied und −2 ¦ Failed stop: 0 points for the song, and −2 ¦ Stop fallido: 0 puntos por la canción y −2
+Stop raté : une faute, −1 ¦ Missglückter Stopp: ein Fehler, −1 ¦ Failed stop: one mistake, −1 ¦ Stop fallido: un fallo, −1
+STOP ¦ STOPP ¦ STOP ¦ STOP
+STOP ! ¦ STOPP! ¦ STOP! ¦ ¡STOP!
+STOP ! Je suis sûr ¦ STOPP! Ich bin sicher ¦ STOP! I'm sure ¦ ¡STOP! Estoy seguro
+Réponse envoyée ! ¦ Antwort gesendet! ¦ Answer sent! ¦ ¡Respuesta enviada!
+Je valide ¦ Bestätigen ¦ Confirm ¦ Confirmar
+J'ai fini ¦ Fertig ¦ I'm done ¦ He terminado
+Je m'arrête là ¦ Mehr weiss ich nicht ¦ That's all I know ¦ Me quedo aquí
+Prêt pour la suite ¦ Bereit für das nächste ¦ Ready for the next one ¦ Listo para seguir
+Prêt pour le podium ¦ Bereit für das Podest ¦ Ready for the podium ¦ Listo para el podio
+Prêt ¦ Bereit ¦ Ready ¦ Listo
+Prêts : {0} sur {1} téléphones nécessaires ¦ Bereit: {0} von {1} nötigen Handys ¦ Ready: {0} of {1} phones needed ¦ Listos: {0} de {1} teléfonos necesarios
+tout le monde écrit (plus difficile) ¦ alle schreiben (schwieriger) ¦ everyone types (harder) ¦ todos escriben (más difícil)
+on choisit parmi des propositions ¦ man wählt aus Vorschlägen ¦ pick from options ¦ se elige entre opciones
+tous en même temps (une console par joueur) ¦ alle gleichzeitig (ein Feld pro Person) ¦ all at once (one console per player) ¦ todos a la vez (una consola por jugador)
+tous en même temps, une console par joueur ¦ alle gleichzeitig, ein Feld pro Person ¦ all at once, one console per player ¦ todos a la vez, una consola por jugador
+Touchez un ＋ pour placer la chanson dans votre frise ¦ Tippt auf ein ＋, um das Lied in eure Zeitleiste einzuordnen ¦ Tap a ＋ to place the song in your timeline ¦ Tocad un ＋ para colocar la canción en vuestra línea del tiempo
+bien placée ¦ richtig eingeordnet ¦ well placed ¦ bien colocada
+pas placée ¦ nicht eingeordnet ¦ not placed ¦ sin colocar
+pas répondu ¦ keine Antwort ¦ no answer ¦ sin respuesta
+trouvé ¦ erkannt ¦ found ¦ acertado
+artiste ? ¦ Interpret? ¦ artist? ¦ ¿artista?
+titre ? ¦ Titel? ¦ title? ¦ ¿título?
+Auto ¦ Auto ¦ Auto ¦ Auto
+Auto (s'adapte) ¦ Auto (passt sich an) ¦ Auto (adapts) ¦ Auto (se adapta)
+Découverte ¦ Entdecken ¦ Discovery ¦ Descubrir
+Facile ¦ Leicht ¦ Easy ¦ Fácil
+Moyen ¦ Mittel ¦ Medium ¦ Medio
+Mélomane ¦ Musikfan ¦ Music buff ¦ Melómano
+Découverte : {0} propositions ¦ Entdecken: {0} Vorschläge ¦ Discovery: {0} options ¦ Descubrir: {0} opciones
+Facile : {0} propositions ¦ Leicht: {0} Vorschläge ¦ Easy: {0} options ¦ Fácil: {0} opciones
+Moyen : {0} propositions ¦ Mittel: {0} Vorschläge ¦ Medium: {0} options ¦ Medio: {0} opciones
+Mélomane : {0} propositions ¦ Musikfan: {0} Vorschläge ¦ Music buff: {0} options ¦ Melómano: {0} opciones
+Encore des choix plus bas ¦ Weiter unten gibt es mehr ¦ More choices below ¦ Más opciones abajo
+Artistes trouvés ¦ Interpreten erkannt ¦ Artists found ¦ Artistas acertados
+Titres trouvés ¦ Titel erkannt ¦ Titles found ¦ Títulos acertados
+Années placées ¦ Jahre eingeordnet ¦ Years placed ¦ Años colocados
+Pas de paroles trouvées pour cette chanson — on écoute la suite. ¦ Kein Text für dieses Lied gefunden — wir hören weiter. ¦ No lyrics found for this song — let's keep listening. ¦ No hay letra para esta canción — seguimos escuchando.
+Qui chante ? ¦ Wer singt? ¦ Who's singing? ¦ ¿Quién canta?
+Quel titre ? ¦ Welcher Titel? ¦ Which title? ¦ ¿Qué título?
+micro de cet appareil ¦ Mikrofon des Geräts ¦ device microphone ¦ micrófono del dispositivo
+son de cet appareil (partage) ¦ Ton des Geräts (Freigabe) ¦ device sound (sharing) ¦ sonido del dispositivo (compartir)
+musique du jeu seule ¦ nur Spielmusik ¦ game music only ¦ solo la música del juego
+musique + micro ¦ Musik + Mikrofon ¦ music + microphone ¦ música + micrófono
+source ¦ Quelle ¦ source ¦ fuente
+peinture liquide ¦ flüssige Farben ¦ liquid paint ¦ pintura líquida
+Peinture liquide ¦ Flüssige Farben ¦ Liquid paint ¦ Pintura líquida
+fumée musicale ¦ musikalischer Rauch ¦ musical smoke ¦ humo musical
+Fumée musicale ¦ Musikalischer Rauch ¦ Musical smoke ¦ Humo musical
+galaxie ¦ Galaxie ¦ galaxy ¦ galaxia
+Galaxie ¦ Galaxie ¦ Galaxy ¦ Galaxia
+orage dans le globe ¦ Gewitter in der Kugel ¦ storm in the globe ¦ tormenta en el globo
+Orage dans le globe ¦ Gewitter in der Kugel ¦ Storm in the globe ¦ Tormenta en el globo
+boule à plasma (fumée + éclairs) ¦ Plasmakugel (Rauch + Blitze) ¦ plasma ball (smoke + lightning) ¦ bola de plasma (humo + rayos)
+Boule à plasma ¦ Plasmakugel ¦ Plasma ball ¦ Bola de plasma
+alterner : un mode différent à chaque chanson ¦ abwechseln: jedes Lied ein anderer Modus ¦ alternate: a different mode for each song ¦ alternar: un modo distinto en cada canción
+Défi ¦ Aufgabe ¦ Challenge ¦ Reto
+Défi OFF ¦ Aufgabe OFF ¦ Challenge OFF ¦ Reto OFF
+Défi activé : complétez les paroles pendant le karaoké. ¦ Aufgabe aktiviert: Ergänzt den Text während des Karaokes. ¦ Challenge on: complete the lyrics during karaoke. ¦ Reto activado: completad la letra durante el karaoke.
+Défi désactivé : karaoké seul. ¦ Aufgabe deaktiviert: nur Karaoke. ¦ Challenge off: karaoke only. ¦ Reto desactivado: solo karaoke.
+Une chanson est en cours ! ¦ Es läuft gerade ein Lied! ¦ A song is playing! ¦ ¡Hay una canción en curso!
+Écoutez… année, artiste, titre ? ¦ Hört zu … Jahr, Interpret, Titel? ¦ Listen… year, artist, title? ¦ Escuchad… ¿año, artista, título?
+karaoké à la révélation ¦ Karaoke bei der Auflösung ¦ karaoke at the reveal ¦ karaoke en la solución
+Tes genres préférés ¦ Deine Lieblingsgenres ¦ Your favourite genres ¦ Tus géneros favoritos
+absent ¦ abwesend ¦ away ¦ ausente
+parti ¦ weg ¦ left ¦ se fue
+{0} de suite ¦ {0} in Folge ¦ {0} in a row ¦ {0} seguidas
+Meilleur genre ¦ Bestes Genre ¦ Best genre ¦ Mejor género
+Meilleure époque ¦ Bestes Jahrzehnt ¦ Best decade ¦ Mejor época
+L'année, dans ta frise ¦ Das Jahr in deiner Zeitleiste ¦ The year, in your timeline ¦ El año, en tu línea del tiempo
+Place dans la frise ¦ Platz in der Zeitleiste ¦ Place in the timeline ¦ Lugar en la línea del tiempo
+Où as-tu vécu ? ¦ Wo hast du gelebt? ¦ Where have you lived? ¦ ¿Dónde has vivido?
+Chacun sur son téléphone ¦ Alle am eigenen Handy ¦ Everyone on their phone ¦ Cada uno en su teléfono
+chacun sur son téléphone (même Wi-Fi) ¦ alle am eigenen Handy (gleiches WLAN) ¦ everyone on their phone (same Wi-Fi) ¦ cada uno en su teléfono (mismo Wi-Fi)
+Tous sur cet écran ¦ Alle an diesem Bildschirm ¦ All on this screen ¦ Todos en esta pantalla
+Bloqué pendant la partie : tu pourras le changer à la fin. ¦ Während des Spiels gesperrt: Du kannst sie am Ende ändern. ¦ Locked during the game: you can change it at the end. ¦ Bloqueado durante la partida: podrás cambiarlo al final.
+fixé une fois la partie lancée ¦ ab Spielstart fest ¦ fixed once the game starts ¦ fijo una vez empezada la partida
+Langue des chansons : {0} % dans vos langues, dès la prochaine chanson. ¦ Sprache der Lieder: {0} % in euren Sprachen, ab dem nächsten Lied. ¦ Song language: {0}% in your languages, from the next song. ¦ Idioma de las canciones: {0} % en vuestros idiomas, desde la próxima canción.
+Langue des chansons : plus international, dès la prochaine chanson. ¦ Sprache der Lieder: internationaler, ab dem nächsten Lied. ¦ Song language: more international, from the next song. ¦ Idioma de las canciones: más internacional, desde la próxima canción.
+Langue des chansons : toutes langues, dès la prochaine chanson. ¦ Sprache der Lieder: alle Sprachen, ab dem nächsten Lied. ¦ Song language: all languages, from the next song. ¦ Idioma de las canciones: todos los idiomas, desde la próxima canción.
+tout ¦ alle ¦ all ¦ todo
+. Facultatif : ¦ . Freiwillig: ¦ . Optional: ¦ . Opcional:
+pour un grand classique, puis le genre (pop, rock, hard, chanson, rap, dance, disco, soul, jazz, reggae, latino, retro, folk, monde), ex. ¦ für einen grossen Klassiker, dann das Genre (pop, rock, hard, chanson, rap, dance, disco, soul, jazz, reggae, latino, retro, folk, monde), z. B. ¦ for a great classic, then the genre (pop, rock, hard, chanson, rap, dance, disco, soul, jazz, reggae, latino, retro, folk, monde), e.g. ¦ para un gran clásico, luego el género (pop, rock, hard, chanson, rap, dance, disco, soul, jazz, reggae, latino, retro, folk, monde), p. ej.
+— zones parmi INT, FR, CH (Suisse, toutes langues), CHD (Suisse alémanique), BE, QC, DE, IT, ES, PT, LATAM, BO (Bolivie), UK, US, NL (séparées par des virgules). Ex. : ¦ — Zonen: INT, FR, CH (Schweiz, alle Sprachen), CHD (Deutschschweiz), BE, QC, DE, IT, ES, PT, LATAM, BO (Bolivien), UK, US, NL (mit Komma getrennt). Z. B.: ¦ — zones among INT, FR, CH (Switzerland, all languages), CHD (German-speaking Switzerland), BE, QC, DE, IT, ES, PT, LATAM, BO (Bolivia), UK, US, NL (comma-separated). E.g.: ¦ — zonas entre INT, FR, CH (Suiza, todos los idiomas), CHD (Suiza alemana), BE, QC, DE, IT, ES, PT, LATAM, BO (Bolivia), UK, US, NL (separadas por comas). Ej.:
+# lieux qui n'ont pas de code de pays ISO
+Suisse romande ¦ Westschweiz ¦ French-speaking Switzerland ¦ Suiza francófona
+Suisse alémanique ¦ Deutschschweiz ¦ German-speaking Switzerland ¦ Suiza alemana
+Suisse italienne (Tessin) ¦ Italienische Schweiz (Tessin) ¦ Italian-speaking Switzerland (Ticino) ¦ Suiza italiana (Tesino)
+Afrique francophone (sans précision) ¦ Französischsprachiges Afrika (allgemein) ¦ French-speaking Africa (general) ¦ África francófona (en general)
+Amérique latine (sans précision) ¦ Lateinamerika (allgemein) ¦ Latin America (general) ¦ América Latina (en general)
+Antilles françaises (Guadeloupe, Martinique) ¦ Französische Antillen (Guadeloupe, Martinique) ¦ French West Indies (Guadeloupe, Martinique) ¦ Antillas Francesas (Guadalupe, Martinica)
+Autre pays / territoire ¦ Anderes Land / Gebiet ¦ Other country / territory ¦ Otro país / territorio
+Canada (Québec / francophone) ¦ Kanada (Québec / französischsprachig) ¦ Canada (Quebec / French-speaking) ¦ Canadá (Quebec / francófono)
+Canada (anglophone) ¦ Kanada (englischsprachig) ¦ Canada (English-speaking) ¦ Canadá (anglófono)
+France (métropole) ¦ Frankreich ¦ France ¦ Francia
+pt ¦ Pkt. ¦ pt ¦ pt
+pts ¦ Pkt. ¦ pts ¦ pts
+ex. {0} ¦ z. B. {0} ¦ e.g. {0} ¦ p. ej. {0}
+# messages plus rares
+Connecté — lecteur « Blind Test » prêt dans ce navigateur. ¦ Verbunden — Player «Blind Test» in diesem Browser bereit. ¦ Connected — “Blind Test” player ready in this browser. ¦ Conectado — reproductor «Blind Test» listo en este navegador.
+Connecté — démarrage du lecteur… ¦ Verbunden — Player startet … ¦ Connected — starting the player… ¦ Conectado — iniciando el reproductor…
+Aucune chanson adaptée trouvée. Vérifiez les pays et âges. ¦ Keine passenden Lieder gefunden. Prüft Länder und Alter. ¦ No suitable songs found. Check countries and ages. ¦ No se han encontrado canciones adecuadas. Revisad países y edades.
+Trop de joueurs pour une console chacun sur cet écran (max {0}) : mode TOP classique. ¦ Zu viele Personen für je ein Feld an diesem Bildschirm (max. {0}): klassischer TOP-Modus. ¦ Too many players for one console each on this screen (max {0}): classic TOP mode. ¦ Demasiados jugadores para una consola cada uno en esta pantalla (máx. {0}): modo TOP clásico.
+Introuvable sur {0}, on passe : {1} ¦ Auf {0} nicht gefunden, weiter: {1} ¦ Not found on {0}, skipping: {1} ¦ No está en {0}, pasamos: {1}
+🔇 Le son est bloqué ({0}). ¦ 🔇 Der Ton ist blockiert ({0}). ¦ 🔇 Sound is blocked ({0}). ¦ 🔇 El sonido está bloqueado ({0}).
+Réactivation du son… ¦ Ton wird wieder aktiviert … ¦ Turning the sound back on… ¦ Reactivando el sonido…
+Pas d'extrait Deezer pour cette chanson. ¦ Kein Deezer-Ausschnitt für dieses Lied. ¦ No Deezer clip for this song. ¦ No hay extracto de Deezer para esta canción.
+Jouer l'extrait Deezer à la place ¦ Stattdessen den Deezer-Ausschnitt abspielen ¦ Play the Deezer clip instead ¦ Reproducir el extracto de Deezer
+prenez votre temps ¦ nehmt euch Zeit ¦ take your time ¦ tomaos vuestro tiempo
+Chanson suivante… ¦ Nächstes Lied … ¦ Next song… ¦ Siguiente canción…
+Validation… ¦ Bestätigung … ¦ Confirming… ¦ Validando…
+On écoute la suite. ¦ Wir hören weiter. ¦ Let's keep listening. ¦ Seguimos escuchando.
+Paroles (cliquez sur la ligne entendue pour les faire défiler) ¦ Liedtext (auf die gehörte Zeile klicken, damit er läuft) ¦ Lyrics (click the line you hear to make them scroll) ¦ Letra (haced clic en la línea que suena para que avance)
+Paroles : touche la ligne que tu entends pour les faire défiler ¦ Liedtext: Tippe auf die gehörte Zeile, damit er läuft ¦ Lyrics: tap the line you hear to make them scroll ¦ Letra: toca la línea que suena para que avance
++1 point pour {0} ! ¦ +1 Punkt für {0}! ¦ +1 point for {0}! ¦ ¡+1 punto para {0}!
+Son pour la visualisation indisponible ({0}) : visualisation simulée. ¦ Ton für die Visualisierung nicht verfügbar ({0}): simulierte Visualisierung. ¦ Sound for the visuals unavailable ({0}): simulated visuals. ¦ Sonido para la visualización no disponible ({0}): visualización simulada.
+Visualisation impossible sur ce navigateur : {0} ¦ Visualisierung in diesem Browser nicht möglich: {0} ¦ Visuals not possible in this browser: {0} ¦ Visualización imposible en este navegador: {0}
+← → changer de mode ¦ ← → Modus wechseln ¦ ← → change mode ¦ ← → cambiar de modo
+Échap pour quitter ¦ Esc zum Beenden ¦ Esc to quit ¦ Esc para salir
+Quitter ¦ Beenden ¦ Quit ¦ Salir
+Le jeu a été ouvert dans une autre fenêtre : c'est elle qui commande maintenant. ¦ Das Spiel wurde in einem anderen Fenster geöffnet: Dieses steuert jetzt. ¦ The game was opened in another window, which is now in charge. ¦ El juego se ha abierto en otra ventana, que ahora lo controla.
+En pause ¦ Pausiert ¦ Paused ¦ En pausa
+Prêts : {0} sur {1} téléphone nécessaire ¦ Bereit: {0} von {1} nötigen Handy ¦ Ready: {0} of {1} phone needed ¦ Listos: {0} de {1} teléfono necesario
+Écrivez la suite sur vos téléphones : +1 point ¦ Schreibt auf euren Handys weiter: +1 Punkt ¦ Type what comes next on your phones: +1 point ¦ Escribid cómo sigue en vuestros teléfonos: +1 punto
+N'oubliez pas les paroles ! ¦ Vergesst den Text nicht! ¦ Finish the lyrics! ¦ ¡No olvidéis la letra!
+N'oublie pas les paroles ! ¦ Vergiss den Text nicht! ¦ Finish the lyrics! ¦ ¡No olvides la letra!
+Préparez-vous… ¦ Macht euch bereit … ¦ Get ready… ¦ Preparaos…
+Prépare-toi… ¦ Mach dich bereit … ¦ Get ready… ¦ Prepárate…
+Écris-la avant que la chanson ne la chante : +1 point. ¦ Schreib sie, bevor sie gesungen wird: +1 Punkt. ¦ Type it before it is sung: +1 point. ¦ Escríbela antes de que se cante: +1 punto.
+Envoyé au fur et à mesure, tu peux encore corriger. ¦ Wird laufend gesendet, du kannst noch korrigieren. ¦ Sent as you type, you can still correct it. ¦ Se envía mientras escribes, aún puedes corregir.
+Bravo, c'est ça ! ¦ Bravo, richtig! ¦ Well done, that's it! ¦ ¡Bravo, eso es!
+Raté ¦ Daneben ¦ Missed ¦ Fallado
+Karaoké ¦ Karaoke ¦ Karaoke ¦ Karaoke
+Masquer les paroles ¦ Liedtext ausblenden ¦ Hide the lyrics ¦ Ocultar la letra
+Cette partie n'a pas pu être enregistrée dans les statistiques. ¦ Dieses Spiel konnte nicht in der Statistik gespeichert werden. ¦ This game could not be saved in the statistics. ¦ No se ha podido guardar esta partida en las estadísticas.
+Suppression impossible. ¦ Löschen nicht möglich. ¦ Could not delete. ¦ No se ha podido eliminar.
+La partie est complète ({0} joueurs). ¦ Das Spiel ist voll ({0} Personen). ¦ The game is full ({0} players). ¦ La partida está completa ({0} jugadores).
+Aucun réseau trouvé. Connectez cet appareil au Wi-Fi : le QR code apparaîtra tout seul. ¦ Kein Netzwerk gefunden. Verbindet dieses Gerät mit dem WLAN: Der QR-Code erscheint von selbst. ¦ No network found. Connect this device to Wi-Fi: the QR code will appear by itself. ¦ No se ha encontrado ninguna red. Conectad este dispositivo al Wi-Fi: el código QR aparecerá solo.
+Cet appareil a plusieurs réseaux : essayez-en un autre dans la liste ci-dessus. ¦ Dieses Gerät hat mehrere Netzwerke: Probiert ein anderes aus der Liste oben. ¦ This device has several networks: try another one in the list above. ¦ Este dispositivo tiene varias redes: probad otra de la lista de arriba.
+Réseau : ¦ Netzwerk: ¦ Network: ¦ Red:
+Windows a demandé d'autoriser l'accès au réseau ? Il faut cliquer ¦ Hat Windows nach dem Netzwerkzugriff gefragt? Klickt auf ¦ Did Windows ask to allow network access? Click ¦ ¿Windows ha pedido permitir el acceso a la red? Haced clic en
+Autoriser ¦ Zulassen ¦ Allow ¦ Permitir
+. Si vous avez refusé : Sécurité Windows → Pare-feu → « Autoriser une application » → cochez BlindTest, en privé et en public. ¦ . Falls ihr abgelehnt habt: Windows-Sicherheit → Firewall → «App zulassen» → BlindTest anhaken, privat und öffentlich. ¦ . If you refused: Windows Security → Firewall → “Allow an app” → tick BlindTest, private and public. ¦ . Si lo rechazasteis: Seguridad de Windows → Firewall → «Permitir una aplicación» → marcad BlindTest, privada y pública.
+Blind Test est arrêté. ¦ Blind Test ist beendet. ¦ Blind Test has stopped. ¦ Blind Test está cerrado.
+Vous pouvez fermer cette page. ¦ Ihr könnt diese Seite schliessen. ¦ You can close this page. ¦ Podéis cerrar esta página.
+Cette date n'existe pas. ¦ Dieses Datum gibt es nicht. ¦ This date does not exist. ¦ Esta fecha no existe.
+Vérifie le jour de naissance. ¦ Prüfe den Geburtstag. ¦ Check the day of birth. ¦ Comprueba el día de nacimiento.
+Vérifie le mois de naissance. ¦ Prüfe den Geburtsmonat. ¦ Check the month of birth. ¦ Comprueba el mes de nacimiento.
+Écris l'année de naissance en 4 chiffres. ¦ Gib das Geburtsjahr mit 4 Ziffern ein. ¦ Enter the year of birth with 4 digits. ¦ Escribe el año de nacimiento con 4 cifras.
+Écris ton prénom. ¦ Gib deinen Vornamen ein. ¦ Enter your first name. ¦ Escribe tu nombre.
+Le jeu ne répond pas. Réessaie. ¦ Das Hauptgerät antwortet nicht. Versuch es nochmals. ¦ The main device is not responding. Try again. ¦ El dispositivo principal no responde. Inténtalo de nuevo.
+Le jeu ne répond pas. Vérifie que tu es sur le même Wi-Fi. ¦ Das Hauptgerät antwortet nicht. Prüfe, ob du im gleichen WLAN bist. ¦ The main device is not responding. Check you are on the same Wi-Fi. ¦ El dispositivo principal no responde. Comprueba que estás en el mismo Wi-Fi.
+Tu as été retiré de la partie. Tu peux la rejoindre à nouveau. ¦ Du wurdest aus dem Spiel entfernt. Du kannst wieder mitspielen. ¦ You were removed from the game. You can join again. ¦ Te han quitado de la partida. Puedes volver a unirte.
+Effacer le classement ¦ Rangliste löschen ¦ Clear the ranking ¦ Borrar la clasificación
+— cliquer pour corriger ¦ — klicken zum Korrigieren ¦ — click to correct ¦ — clic para corregir
+cliquez dans la page pour activer l'écoute ¦ klickt auf die Seite, um den Ton zu aktivieren ¦ click the page to enable listening ¦ haced clic en la página para activar la escucha
+Extraits de 30 s choisis par Deezer (en général le refrain) : aucun compte, aucun abonnement, rien à installer. La visualisation analyse directement la musique. ¦ Von Deezer gewählte Ausschnitte von 30 s (meist der Refrain): kein Konto, kein Abo, nichts zu installieren. Die Visualisierung reagiert direkt auf die Musik. ¦ 30 s clips chosen by Deezer (usually the chorus): no account, no subscription, nothing to install. The visuals react directly to the music. ¦ Extractos de 30 s elegidos por Deezer (normalmente el estribillo): sin cuenta, sin suscripción, nada que instalar. La visualización analiza directamente la música.
+logiciel libre (GPL v3), code source ¦ freie Software (GPL v3), Quellcode ¦ free software (GPL v3), source code ¦ software libre (GPL v3), código fuente

@@ -1,0 +1,16 @@
+# Produits par tools/build.py et tools/release.sh
+/server/web/
+/dist/
+/captures/
+/server/blindtest
+/server/blindtest.exe
+manual/_page.html
+__pycache__/
+node_modules/
+
+# Jamais dans le dépôt : clés de signature, données de jeu
+*.keystore
+*.jks
+motdepasse*.txt
+parties*.json
+profils*.json

@@ -1,0 +1,3494 @@
+# Base de chansons : année du single original|artiste|titre|zones|e|genre|langue
+# zones : là où ce fut un tube (INT, FR, CH, CHD, BE, QC, DE, IT, ES, PT, LATAM, BO, UK, US, NL, JA) ; e : grand classique encore très diffusé
+# genre et langue : facultatifs, seulement s'ils diffèrent de ceux déduits de l'artiste et des zones
+1947|Édith Piaf|La Vie en rose|FR,INT|e
+1958|Domenico Modugno|Nel blu dipinto di blu|IT,INT|e
+1959|Jacques Brel|Ne me quitte pas|FR,BE|e
+1960|Édith Piaf|Non, je ne regrette rien|FR|e
+1962|Françoise Hardy|Tous les garçons et les filles|FR|e
+1964|The Animals|The House of the Rising Sun|INT|e
+1965|The Beatles|Yesterday|INT|e
+1965|The Rolling Stones|(I Can't Get No) Satisfaction|INT|e
+1965|Bob Dylan|Like a Rolling Stone|US,UK|e
+1965|Charles Aznavour|La Bohème|FR|e
+1966|Nancy Sinatra|These Boots Are Made for Walkin'|INT|
+1966|The Beach Boys|Good Vibrations|INT|e
+1966|Jacques Dutronc|Et moi, et moi, et moi|FR|
+1967|Procol Harum|A Whiter Shade of Pale|INT|e
+1967|The Doors|Light My Fire|US|e
+1967|Claude François|Comme d'habitude|FR|
+1968|The Beatles|Hey Jude|INT|e
+1968|Simon & Garfunkel|Mrs. Robinson|INT|
+1968|Robert Charlebois|Lindberg|QC|
+1969|Jane Birkin & Serge Gainsbourg|Je t'aime... moi non plus|FR,INT|
+1969|The Beatles|Come Together|INT|e
+1969|The Archies|Sugar, Sugar|INT|
+1969|Joe Dassin|Les Champs-Élysées|FR|e
+1969|Johnny Hallyday|Que je t'aime|FR|e
+1970|Simon & Garfunkel|Bridge over Troubled Water|INT|e
+1970|Simon & Garfunkel|El Condor Pasa (If I Could)|INT,LATAM|
+1970|Mani Matter|Hemmige|CHD|e
+1971|John Lennon|Imagine|INT|e
+1971|Led Zeppelin|Stairway to Heaven|INT|e
+1971|Don McLean|American Pie|US,UK|e
+1972|Elton John|Rocket Man|INT|e
+1972|Michel Polnareff|On ira tous au paradis|FR|
+1973|Pink Floyd|Money|INT|e
+1973|Elton John|Goodbye Yellow Brick Road|INT|
+1973|Dalida & Alain Delon|Paroles, paroles|FR,IT|
+1973|Golden Earring|Radar Love|NL,INT|
+1974|ABBA|Waterloo|INT|e
+1974|Carl Douglas|Kung Fu Fighting|INT|
+1974|Kraftwerk|Autobahn|DE|
+1975|Queen|Bohemian Rhapsody|INT|e
+1975|10cc|I'm Not in Love|UK|
+1975|Joe Dassin|L'Été indien|FR|e
+1976|ABBA|Dancing Queen|INT|e
+1976|Boney M.|Daddy Cool|DE,INT|
+1977|Eagles|Hotel California|INT|e
+1977|Bee Gees|Stayin' Alive|INT|e
+1977|Queen|We Will Rock You|INT|e
+1977|Fleetwood Mac|Dreams|US,UK|e
+1977|Umberto Tozzi|Ti amo|IT,INT|
+1977|Claude François|Alexandrie Alexandra|FR|e
+1977|Plastic Bertrand|Ça plane pour moi|BE,FR,INT|
+1978|Gloria Gaynor|I Will Survive|INT|e
+1978|Boney M.|Rivers of Babylon|INT|
+1978|Village People|Y.M.C.A.|INT|e
+1978|Patrick Hernandez|Born to Be Alive|INT,FR|
+1979|Pink Floyd|Another Brick in the Wall, Pt. 2|INT|e
+1979|The Buggles|Video Killed the Radio Star|INT|
+1979|Michael Jackson|Don't Stop 'Til You Get Enough|INT|
+1979|Umberto Tozzi|Gloria|IT|
+1979|Francis Cabrel|Je l'aime à mourir|FR|e
+1979|Lio|Banana Split|FR,BE|
+1980|AC/DC|Back in Black|INT|e
+1980|Queen|Another One Bites the Dust|INT|e
+1980|Blondie|Call Me|INT|
+1980|Julio Iglesias|Hey|ES,LATAM|
+1981|Kim Wilde|Kids in America|UK,INT|
+1981|Queen & David Bowie|Under Pressure|INT|e
+1981|Michel Sardou|Les Lacs du Connemara|FR|e
+1981|Los Kjarkas|Llorando se fue|BO,LATAM|e
+1982|Survivor|Eye of the Tiger|INT|e
+1982|Toto|Africa|INT|e
+1982|Nicole|Ein bißchen Frieden|DE,INT|
+1982|Trio|Da Da Da|DE|
+1982|Indochine|L'Aventurier|FR|e
+1983|Michael Jackson|Billie Jean|INT|e
+1983|Eurythmics|Sweet Dreams (Are Made of This)|INT|e
+1983|Irene Cara|Flashdance... What a Feeling|INT|
+1983|Cyndi Lauper|Girls Just Want to Have Fun|INT|e
+1983|The Police|Every Breath You Take|INT|e
+1983|Nena|99 Luftballons|DE,INT|
+1983|Peter Schilling|Major Tom (Völlig losgelöst)|DE|
+1983|Toto Cutugno|L'italiano|IT,INT|
+1983|Righeira|Vamos a la playa|IT,DE|
+1983|Gilbert Montagné|On va s'aimer|FR|
+1984|Wham!|Last Christmas|INT|e
+1984|Prince|Purple Rain|INT|
+1984|Madonna|Like a Virgin|INT|
+1984|Ray Parker Jr.|Ghostbusters|INT|
+1984|Modern Talking|You're My Heart, You're My Soul|DE,INT|
+1984|Herbert Grönemeyer|Männer|DE|
+1984|Jean-Jacques Goldman|Envole-moi|FR|e
+1984|Jeanne Mas|Toute première fois|FR|
+1984|Téléphone|Un autre monde|FR|e
+1984|Cookie Dingler|Femme libérée|FR|
+1984|Peter & Sloane|Besoin de rien, envie de toi|FR|
+1985|a-ha|Take On Me|INT|e
+1985|USA for Africa|We Are the World|INT|
+1985|Dire Straits|Money for Nothing|INT|
+1985|Falco|Rock Me Amadeus|DE,INT|
+1985|Gold|Capitaine abandonné|FR|
+1985|Daniel Balavoine|L'Aziza|FR|
+1985|Yello|Oh Yeah|CH,US|
+1985|Polo Hofer|Alperose|CHD|e
+1986|Europe|The Final Countdown|INT|e
+1986|Bon Jovi|Livin' on a Prayer|INT|e
+1986|Desireless|Voyage, voyage|FR,INT|e
+1986|Les Rita Mitsouko|C'est comme ça|FR|
+1986|Mylène Farmer|Libertine|FR|
+1986|Images|Les Démons de minuit|FR|e
+1986|Eros Ramazzotti|Adesso tu|IT|
+1986|Mecano|Hijo de la Luna|ES|
+1987|Rick Astley|Never Gonna Give You Up|INT|e
+1987|U2|With or Without You|INT|e
+1987|Whitney Houston|I Wanna Dance with Somebody (Who Loves Me)|INT|e
+1987|Gipsy Kings|Bamboléo|INT,FR,ES|
+1987|Patricia Kaas|Mademoiselle chante le blues|FR|
+1987|Vanessa Paradis|Joe le taxi|FR,INT|
+1987|France Gall|Ella, elle l'a|FR,DE|e
+1987|Stephan Eicher|Combien de temps|CH,FR|
+1988|Bobby McFerrin|Don't Worry, Be Happy|INT|e|jazz
+1988|Guns N' Roses|Sweet Child O' Mine|INT|e
+1988|Tracy Chapman|Fast Car|INT|
+1988|Yello|The Race|CH,DE,UK|
+1988|Céline Dion|Ne partez pas sans moi|CH,FR|
+1988|David Hasselhoff|Looking for Freedom|DE,CH|
+1988|Début de Soirée|Nuit de folie|FR|e
+1989|Kaoma|Lambada|INT,LATAM,PT|e
+1989|Madonna|Like a Prayer|INT|e
+1989|Roxette|The Look|INT|
+1989|Technotronic|Pump Up the Jam|INT,BE|
+1989|Patrick Bruel|Casser la voix|FR|
+1990|MC Hammer|U Can't Touch This|INT|e
+1990|Sinéad O'Connor|Nothing Compares 2 U|INT|
+1990|Vanilla Ice|Ice Ice Baby|INT|
+1990|MC Solaar|Bouge de là|FR|
+1990|Soda Stereo|De música ligera|LATAM|e
+1991|Nirvana|Smells Like Teen Spirit|INT|e
+1991|R.E.M.|Losing My Religion|INT|e
+1991|Bryan Adams|(Everything I Do) I Do It for You|INT|
+1991|Queen|The Show Must Go On|INT|e
+1991|Scorpions|Wind of Change|INT,DE|e
+1991|Mylène Farmer|Désenchantée|FR|e
+1991|Stephan Eicher|Déjeuner en paix|CH,FR|
+1992|Whitney Houston|I Will Always Love You|INT|e
+1992|Snap!|Rhythm Is a Dancer|INT|
+1992|Dr. Alban|It's My Life|INT|
+1992|Ace of Base|All That She Wants|INT|
+1992|DJ BoBo|Somebody Dance with Me|CH,DE|
+1992|Die Fantastischen Vier|Die da!?!|DE|
+1992|Selena|Como la flor|LATAM|
+1993|Haddaway|What Is Love|INT|e
+1993|4 Non Blondes|What's Up?|INT|e
+1993|2 Unlimited|No Limit|INT,NL,BE|
+1993|Corona|The Rhythm of the Night|INT,IT|
+1993|Laura Pausini|La solitudine|IT,FR|
+1993|Alain Souchon|Foule sentimentale|FR|e
+1993|Axelle Red|Sensualité|BE,FR|
+1994|The Cranberries|Zombie|INT|e
+1994|Wet Wet Wet|Love Is All Around|INT|
+1994|Scatman John|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|INT|
+1994|DJ BoBo|Everybody|CH,DE|
+1994|IAM|Je danse le Mia|FR|e
+1994|Züri West|I schänke dir mis Härz|CHD|
+1995|Coolio|Gangsta's Paradise|INT|e
+1995|Oasis|Wonderwall|INT|e
+1995|Robert Miles|Children|INT|
+1995|Céline Dion|Pour que tu m'aimes encore|FR,QC,BE,CH|e
+1995|Alliance Ethnik|Respect|FR|
+1995|Shakira|Estoy aquí|LATAM|
+1996|Los del Río|Macarena|INT,ES,LATAM|e
+1996|Spice Girls|Wannabe|INT|e
+1996|Fugees|Killing Me Softly|INT|
+1996|Alanis Morissette|Ironic|INT|
+1996|Gala|Freed from Desire|INT,FR,IT|e
+1996|Eros Ramazzotti|Più bella cosa|IT|
+1996|Andrea Bocelli & Sarah Brightman|Time to Say Goodbye|INT,IT,DE|e
+1997|Aqua|Barbie Girl|INT|e
+1997|Hanson|MMMBop|INT|
+1997|The Verve|Bitter Sweet Symphony|INT|e
+1997|Céline Dion|My Heart Will Go On|INT|e
+1997|Rammstein|Du hast|DE|e
+1997|Louise Attaque|J't'emmène au vent|FR|e
+1997|Patent Ochsner|Scharlachrot|CHD|
+1997|Maná|Clavado en un bar|LATAM|
+1998|Cher|Believe|INT|e
+1998|Britney Spears|...Baby One More Time|INT|e
+1998|Ricky Martin|La copa de la vida|INT,LATAM,ES|
+1998|Vengaboys|Boom, Boom, Boom, Boom!!|INT,NL|
+1998|Manau|La Tribu de Dana|FR|
+1998|Garou, Daniel Lavoie & Patrick Fiori|Belle|FR,QC|
+1998|Larusso|Tu m'oublieras|FR|
+1998|Johnny Hallyday|Allumer le feu|FR|
+1999|Eiffel 65|Blue (Da Ba Dee)|INT,IT|e
+1999|Lou Bega|Mambo No. 5 (A Little Bit Of...)|INT|
+1999|Ricky Martin|Livin' la Vida Loca|INT,LATAM|
+1999|Santana|Smooth|INT|
+1999|Backstreet Boys|I Want It That Way|INT|e
+1999|Zebda|Tomber la chemise|FR|
+1999|113|Tonton du bled|FR|
+2000|Modjo|Lady (Hear Me Tonight)|INT,FR|
+2000|Eminem|The Real Slim Shady|INT|
+2000|Britney Spears|Oops!...I Did It Again|INT|
+2000|Daft Punk|One More Time|INT,FR|e
+2000|Garou|Seul|FR,QC|
+2001|Shakira|Whenever, Wherever|INT,LATAM|
+2001|Kylie Minogue|Can't Get You out of My Head|INT|e
+2001|Gorillaz|Clint Eastwood|INT|
+2001|Enrique Iglesias|Hero|INT|
+2001|Noir Désir|Le vent nous portera|FR|e
+2002|Las Ketchup|Aserejé|INT,ES,LATAM|
+2002|Eminem|Without Me|INT|
+2002|Avril Lavigne|Complicated|INT|
+2002|Indochine|J'ai demandé à la lune|FR|e
+2002|Calogero|En apesanteur|FR|
+2003|Beyoncé|Crazy in Love|INT|e
+2003|The Black Eyed Peas|Where Is the Love?|INT|
+2003|Outkast|Hey Ya!|INT|e
+2003|Evanescence|Bring Me to Life|INT|
+2003|Kyo|Le Chemin|FR|
+2003|Tragédie|Hey Oh|FR|
+2004|O-Zone|Dragostea din tei|INT|
+2004|Green Day|Boulevard of Broken Dreams|INT|
+2004|Maroon 5|This Love|INT|
+2004|Daddy Yankee|Gasolina|LATAM,INT|
+2004|Juli|Perfekte Welle|DE|
+2004|K-Maro|Femme Like U|FR,QC|
+2004|Amel Bent|Ma philosophie|FR|
+2004|Les Cowboys Fringants|Les étoiles filantes|QC|
+2005|James Blunt|You're Beautiful|INT|
+2005|Gorillaz|Feel Good Inc.|INT|e
+2005|Shakira|La Tortura|LATAM,ES,INT|
+2005|Juanes|La camisa negra|LATAM,ES,DE|
+2005|Tokio Hotel|Durch den Monsun|DE|
+2005|Bob Sinclar|Love Generation|INT,FR|
+2006|Gnarls Barkley|Crazy|INT|
+2006|Shakira|Hips Don't Lie|INT,LATAM|e
+2006|Nelly Furtado|Maneater|INT|
+2006|Diam's|La Boulette|FR|
+2006|Baschi|Bring en hei|CHD|
+2007|Rihanna|Umbrella|INT|e
+2007|Leona Lewis|Bleeding Love|INT|
+2007|Mika|Grace Kelly|INT,FR|
+2007|Christophe Maé|On s'attache|FR|
+2008|Katy Perry|I Kissed a Girl|INT|
+2008|Lady Gaga|Poker Face|INT|e
+2008|Coldplay|Viva la Vida|INT|e
+2008|Duffy|Mercy|INT|
+2008|Peter Fox|Haus am See|DE,CH|
+2008|Stefanie Heinzmann|My Man Is a Mean Man|CH,DE|
+2009|The Black Eyed Peas|I Gotta Feeling|INT|e
+2009|David Guetta|When Love Takes Over|INT,FR|
+2010|Shakira|Waka Waka (This Time for Africa)|INT,LATAM|e
+2010|Stromae|Alors on danse|INT,FR,BE|e
+2010|Lena|Satellite|DE,INT|
+2010|Zaz|Je veux|FR|e
+2011|Adele|Someone Like You|INT|e
+2011|LMFAO|Party Rock Anthem|INT|
+2011|Gotye|Somebody That I Used to Know|INT|
+2011|David Guetta|Titanium|INT|e
+2011|Michel Teló|Ai Se Eu Te Pego|INT,LATAM,PT|
+2011|Bastian Baker|Lucky|CH|
+2012|PSY|Gangnam Style|INT|e
+2012|Carly Rae Jepsen|Call Me Maybe|INT|
+2012|Die Toten Hosen|Tage wie diese|DE|
+2013|Daft Punk|Get Lucky|INT,FR|e
+2013|Pharrell Williams|Happy|INT|e
+2013|Avicii|Wake Me Up|INT|e
+2013|Martin Garrix|Animals|INT,NL|
+2013|Stromae|Papaoutai|INT,FR,BE|e
+2013|Indila|Dernière danse|FR,INT|e
+2013|Maître Gims|Bella|FR|
+2013|Helene Fischer|Atemlos durch die Nacht|DE|e
+2014|Mark Ronson|Uptown Funk|INT|e
+2014|Taylor Swift|Shake It Off|INT|
+2014|Robin Schulz|Prayer in C|INT,DE|
+2014|Lost Frequencies|Are You With Me|INT,BE|
+2014|Enrique Iglesias|Bailando|INT,LATAM,ES|
+2014|Kendji Girac|Andalouse|FR|
+2014|Black M|Sur ma route|FR|
+2014|Andreas Bourani|Auf uns|DE|
+2015|Adele|Hello|INT|
+2015|Major Lazer & DJ Snake|Lean On|INT|
+2015|Maître Gims|Est-ce que tu m'aimes ?|FR|
+2015|Louane|Jour 1|FR|
+2016|Justin Timberlake|CAN'T STOP THE FEELING!|INT|
+2016|Drake|One Dance|INT|
+2016|Amir|J'ai cherché|FR|
+2016|Vianney|Je m'en vais|FR|
+2017|Luis Fonsi|Despacito|INT,LATAM,ES|e
+2017|Ed Sheeran|Shape of You|INT|e
+2017|Dua Lipa|New Rules|INT|
+2017|J Balvin|Mi Gente|INT,LATAM|
+2017|Orelsan|Basique|FR|
+2018|Lady Gaga & Bradley Cooper|Shallow|INT|
+2018|Aya Nakamura|Djadja|FR,INT|
+2018|Angèle|La Thune|FR,BE|
+2018|Clara Luciani|La grenade|FR|
+2018|Rosalía|Malamente|ES|
+2019|Billie Eilish|bad guy|INT|
+2019|Lil Nas X|Old Town Road|INT|
+2019|The Weeknd|Blinding Lights|INT|e
+2019|Tones And I|Dance Monkey|INT|
+2019|Angèle|Balance ton quoi|FR,BE|
+2019|Aya Nakamura|Pookie|FR|
+2019|PNL|Au DD|FR|
+2019|Apache 207|Roller|DE|
+2019|Duncan Laurence|Arcade|NL,INT|
+2019|Luca Hänni|She Got Me|CH|
+2019|Master KG|Jerusalema|INT|
+2020|Dua Lipa|Levitating|INT|
+2021|Olivia Rodrigo|drivers license|INT|
+2021|Lil Nas X|MONTERO (Call Me By Your Name)|INT|
+2021|Måneskin|Zitti e buoni|IT,INT|
+2021|Stromae|Santé|FR,BE|
+2021|Gjon's Tears|Tout l'univers|CH,FR|
+2022|Harry Styles|As It Was|INT|
+2022|Bad Bunny|Tití Me Preguntó|LATAM|
+2022|Nina Chuba|Wildberry Lillet|DE|
+2023|Miley Cyrus|Flowers|INT|
+2023|Loreen|Tattoo|INT|
+2023|Bizarrap & Shakira|Shakira: Bzrp Music Sessions, Vol. 53|LATAM,ES|
+2023|Zaho de Sagazan|La symphonie des éclairs|FR|
+2024|Sabrina Carpenter|Espresso|INT|
+2024|Lady Gaga & Bruno Mars|Die With A Smile|INT|
+2024|ROSÉ & Bruno Mars|APT.|INT|
+2024|Nemo|The Code|CH,INT|
+2014|Ed Sheeran|Thinking Out Loud|INT|
+2015|The Weeknd|Can't Feel My Face|INT|
+2015|Wiz Khalifa|See You Again|INT|
+2015|Justin Bieber|Sorry|INT|
+2015|Alan Walker|Faded|INT|
+2016|Sia|Cheap Thrills|INT|
+2016|The Chainsmokers|Closer|INT|
+2016|Max Giesinger|80 Millionen|DE|
+2016|Mark Forster|Chöre|DE|
+2017|Imagine Dragons|Believer|INT|
+2017|Bigflo & Oli|Dommage|FR|
+2018|Ava Max|Sweet but Psycho|INT|
+2018|Calvin Harris & Dua Lipa|One Kiss|INT|
+2018|Lewis Capaldi|Someone You Loved|INT|
+2018|Soolking|Liberté|FR|
+2018|Gims & Vianney|La même|FR|
+2019|Shawn Mendes & Camila Cabello|Señorita|INT|
+2019|Daddy Yankee|Con Calma|LATAM,INT|
+2020|BTS|Dynamite|INT|
+2020|Glass Animals|Heat Waves|INT|
+2020|Bad Bunny & Jhay Cortez|Dákiti|LATAM|
+2021|The Kid LAROI & Justin Bieber|STAY|INT|
+2021|Ed Sheeran|Bad Habits|INT|
+2022|Rema & Selena Gomez|Calm Down|INT|
+2022|Taylor Swift|Anti-Hero|INT|
+2022|SZA|Kill Bill|INT|
+2022|Stromae|L'enfer|FR,BE|
+2023|Dua Lipa|Dance The Night|INT|
+2023|Tate McRae|greedy|INT|
+2023|Calvin Harris & Ellie Goulding|Miracle|INT|
+2023|Karol G & Shakira|TQG|LATAM|
+2023|Ski Aggu|Friesenjung|DE|
+2023|Annalisa|Mon amour|IT|
+2024|Benson Boone|Beautiful Things|INT|
+2024|Billie Eilish|BIRDS OF A FEATHER|INT|
+2024|Chappell Roan|Good Luck, Babe!|INT|
+2025|Lady Gaga|Abracadabra|INT|
+2025|Alex Warren|Ordinary|INT|
+1942|Bing Crosby|White Christmas|US,INT|e
+1946|Charles Trenet|La Mer|FR,INT|e
+1953|Dean Martin|That's Amore|US,IT,INT|e
+1955|Amália Rodrigues|Barco Negro|PT|e
+1956|Harry Belafonte|Day-O (The Banana Boat Song)|INT|e
+1956|Renato Carosone|Tu vuò fà l'americano|IT,INT|e
+1956|Dalida|Bambino|FR|e
+1958|Ritchie Valens|La Bamba|INT,LATAM|e
+1960|Lolita|Seemann (Deine Heimat ist das Meer)|DE|e
+1961|Ben E. King|Stand by Me|INT|e
+1961|Ray Charles|Hit the Road Jack|INT|e
+1961|Elvis Presley|Can't Help Falling in Love|INT|e
+1963|The Beatles|I Want to Hold Your Hand|INT|e
+1963|Sheila|L'école est finie|FR|e
+1963|Cliff Richard|Summer Holiday|UK|e
+1964|Roy Orbison|Oh, Pretty Woman|INT|e
+1964|The Kinks|You Really Got Me|UK,INT|e
+1964|Gigliola Cinquetti|Non ho l'età|IT|e
+1964|Georges Brassens|Les copains d'abord|FR|e
+1965|The Righteous Brothers|Unchained Melody|INT|e
+1965|The Mamas & The Papas|California Dreamin'|INT|e
+1965|Tom Jones|It's Not Unusual|UK,INT|e
+1965|France Gall|Poupée de cire, poupée de son|FR,INT|e
+1965|Henri Salvador|Le travail c'est la santé|FR|e
+1966|Frank Sinatra|Strangers in the Night|INT|e
+1966|Michel Polnareff|La poupée qui fait non|FR|e
+1966|Nino Ferrer|Les cornichons|FR|e
+1966|Mina|Se telefonando|IT|e
+1967|Louis Armstrong|What a Wonderful World|INT|e|jazz
+1967|Scott McKenzie|San Francisco (Be Sure to Wear Flowers in Your Hair)|INT|e
+1968|Otis Redding|(Sittin' On) The Dock of the Bay|US,INT|e
+1968|Adriano Celentano|Azzurro|IT,INT|e
+1968|Serge Gainsbourg & Brigitte Bardot|Bonnie and Clyde|FR|e
+1968|Massiel|La, la, la|ES|e
+1969|Frank Sinatra|My Way|INT|e
+1972|Bill Withers|Lean on Me|US,INT|e
+1972|Stevie Wonder|Superstition|INT|e
+1972|Michel Fugain & Le Big Bazar|Une belle histoire|FR|e
+1974|Udo Jürgens|Griechischer Wein|DE|e
+1976|Udo Jürgens|Aber bitte mit Sahne|DE,CH|e
+1953|Amália Rodrigues|Uma Casa Portuguesa|PT|e
+1971|José Afonso|Grândola, Vila Morena|PT|e
+1974|Paulo de Carvalho|E Depois do Adeus|PT|e
+1980|UHF|Cavalos de Corrida|PT|
+1980|Rui Veloso|Chico Fininho|PT|e
+1987|Xutos & Pontapés|Contentores|PT|e
+1997|Madredeus|Haja o Que Houver|PT|
+2008|Buraka Som Sistema|Kalemba (Wegue Wegue)|PT|
+2011|Deolinda|Parva Que Sou|PT|
+2017|Salvador Sobral|Amar Pelos Dois|PT,INT||jazz
+2023|Mimicat|Ai Coração|PT|
+1994|Enanitos Verdes|Lamento Boliviano|BO,LATAM|e
+2000|Azul Azul|La Bomba|BO,LATAM|
+1989|Luis Miguel|La Incondicional|LATAM|
+1990|Los Prisioneros|Tren al sur|LATAM|
+1990|Maná|Rayando el sol|LATAM|
+1993|Gloria Estefan|Mi Tierra|LATAM,ES|
+1993|Los Fabulosos Cadillacs|Matador|LATAM|
+1993|Carlos Vives|La gota fría|LATAM|
+1994|Proyecto Uno|El Tiburón|LATAM|
+1998|Elvis Crespo|Suavemente|LATAM,INT|
+2002|Chayanne|Torero|LATAM,ES|
+2002|Juanes|A Dios le pido|LATAM|
+2002|Aventura|Obsesión|LATAM,INT|
+2010|Don Omar|Danza Kuduro|LATAM,INT,FR,PT|
+1956|Lys Assia|Refrain|CH|
+1977|Patrick Juvet|Où sont les femmes ?|FR,CH|
+1998|Gölä|Schwan|CHD|
+2003|DJ BoBo|Chihuahua|CH,DE,FR|
+2011|77 Bombay Street|Up in the Sky|CH|
+2018|Lo & Leduc|079|CHD|
+1963|Adamo|Tombe la neige|FR,BE|e
+1964|Jacques Brel|Amsterdam|FR,BE|e
+1990|Vaya Con Dios|Nah Neh Nah|BE,FR,INT|
+1995|K's Choice|Not an Addict|BE,INT|
+2000|Hooverphonic|Mad About You|BE|
+2000|Milk Inc.|Walk on Water|BE,NL|
+2001|Lasgo|Something|BE,INT|
+2011|Selah Sue|Raggamuffin|BE|
+2015|Loïc Nottet|Rhythm Inside|BE|
+2018|Angèle|Tout oublier|BE,FR|
+1966|Los Bravos|Black Is Black|ES,INT|
+1969|Miguel Ríos|Himno de la alegría|ES|
+1972|Nino Bravo|Libre|ES,LATAM|e
+1973|Mocedades|Eres tú|ES,LATAM|
+1978|Camilo Sesto|Vivir así es morir de amor|ES,LATAM|
+1984|Radio Futura|Escuela de calor|ES|
+1985|Hombres G|Devuélveme a mi chica|ES,LATAM|e
+1986|Alaska y Dinarama|A quién le importa|ES|e
+1986|Duncan Dhu|En algún lugar|ES|
+1990|Héroes del Silencio|Entre dos tierras|ES,LATAM|
+1997|Alejandro Sanz|Corazón partío|ES,LATAM|e
+1999|Estopa|La raja de tu falda|ES|
+2002|David Bisbal|Ave María|ES,LATAM|
+2002|Amaral|Sin ti no soy nada|ES|
+2003|La Oreja de Van Gogh|Rosas|ES,LATAM|
+2005|El Canto del Loco|Zapatillas|ES|
+2011|Pablo Alborán|Solamente tú|ES|
+2022|Rosalía|DESPECHÁ|ES,LATAM|
+2022|Chanel|SloMo|ES|
+1967|The Kinks|Waterloo Sunset|UK|
+1969|David Bowie|Space Oddity|UK,INT|e
+1973|Slade|Merry Xmas Everybody|UK|e
+1975|Rod Stewart|Sailing|UK|
+1977|David Bowie|"Heroes"|UK,INT|e
+1977|Status Quo|Rockin' All Over the World|UK|
+1978|Kate Bush|Wuthering Heights|UK|
+1980|The Jam|Going Underground|UK|
+1980|Joy Division|Love Will Tear Us Apart|UK|e
+1982|Madness|Our House|UK|
+1982|Dexys Midnight Runners|Come On Eileen|UK,INT|
+1983|The Smiths|This Charming Man|UK|
+1983|Frankie Goes to Hollywood|Relax|UK,INT|
+1984|Band Aid|Do They Know It's Christmas?|UK,INT|e
+1985|Pet Shop Boys|West End Girls|UK,INT|
+1985|Tears for Fears|Everybody Wants to Rule the World|INT|e
+1989|The Stone Roses|I Wanna Be Adored|UK|
+1994|Blur|Parklife|UK|
+1995|Pulp|Common People|UK|
+1996|Oasis|Don't Look Back in Anger|UK|e
+1997|Robbie Williams|Angels|UK,INT|e
+1998|Steps|Tragedy|UK|
+2000|Craig David|7 Days|UK|
+2004|The Killers|Mr. Brightside|UK,US|e
+2005|Arctic Monkeys|I Bet You Look Good on the Dancefloor|UK|
+2006|Amy Winehouse|Rehab|UK,INT|
+2006|Take That|Patience|UK|
+2008|Florence + The Machine|Dog Days Are Over|UK|
+2015|Stormzy|Shut Up|UK|
+2023|Dave & Central Cee|Sprinter|UK|
+1954|Bill Haley & His Comets|Rock Around the Clock|US,INT|e
+1956|Elvis Presley|Hound Dog|US,INT|e
+1957|Elvis Presley|Jailhouse Rock|US,INT|e
+1958|Chuck Berry|Johnny B. Goode|US|e
+1963|The Ronettes|Be My Baby|US|
+1967|Aretha Franklin|Respect|US,INT|e
+1968|Marvin Gaye|I Heard It Through the Grapevine|US|e
+1969|The Jackson 5|I Want You Back|US|
+1975|Bruce Springsteen|Born to Run|US|
+1981|Journey|Don't Stop Believin'|US|e
+1984|Van Halen|Jump|US,INT|
+1984|Bruce Springsteen|Born in the U.S.A.|US,INT|
+1986|Run-DMC|Walk This Way|US|
+1994|Mariah Carey|All I Want for Christmas Is You|US,INT|e
+1995|TLC|Waterfalls|US|
+2000|Destiny's Child|Say My Name|US|
+2004|Usher|Yeah!|US,INT|
+2004|Kelly Clarkson|Since U Been Gone|US|
+2005|Kanye West|Gold Digger|US|
+2008|Taylor Swift|Love Story|US,INT|
+2010|Bruno Mars|Just the Way You Are|US,INT|
+2012|Macklemore & Ryan Lewis|Thrift Shop|US,INT|
+2019|Post Malone|Circles|US|
+2023|Morgan Wallen|Last Night|US|
+2024|Beyoncé|TEXAS HOLD 'EM|US|
+2024|Kendrick Lamar|Not Like Us|US|
+1965|Christophe|Aline|FR|e
+1971|Michel Delpech|Pour un flirt|FR|
+1975|Gérard Lenorman|La ballade des gens heureux|FR|
+1983|Renaud|Morgane de toi|FR|
+1983|Axel Bauer|Cargo de nuit|FR|
+1985|Jean-Jacques Goldman|Je te donne|FR,BE|
+1986|Johnny Hallyday|Je te promets|FR|e
+2016|Jul|Tchikita|FR|
+2024|Santa|Popcorn salé|FR|
+# --- Ajout 02.12.2026 : chansons francophones (France, Suisse romande, Belgique, Québec) ---
+1961|Johnny Hallyday|Retiens la nuit|FR|e
+1961|Gilbert Bécaud|Et maintenant|FR|e
+1961|Hugues Aufray|Santiano|FR|e
+1962|Claude François|Belles! Belles! Belles!|FR|e
+1964|Sylvie Vartan|La plus belle pour aller danser|FR|e
+1964|Charles Aznavour|Hier encore|FR|e
+1966|Jacques Dutronc|Les Play-boys|FR
+1967|Joe Dassin|Les Dalton|FR
+1968|Joe Dassin|Siffler sur la colline|FR|e
+1970|Mike Brant|Laisse-moi t'aimer|FR|e
+1972|Claude François|Le Lundi au soleil|FR|e
+1973|Michel Sardou|La Maladie d'amour|FR|e
+1974|Dalida|Gigi l'amoroso|FR,BE|e
+1974|Daniel Guichard|Mon vieux|FR|e
+1974|Alain Souchon|J'ai dix ans|FR
+1975|Joe Dassin|Et si tu n'existais pas|FR|e
+1975|Nino Ferrer|Le Sud|FR|e
+1975|Il était une fois|J'ai encore rêvé d'elle|FR|e
+1977|Michel Delpech|Le Loir-et-Cher|FR
+1977|Laurent Voulzy|Rockollection|FR
+1979|Dalida|Laissez-moi danser|FR|e
+1980|Francis Cabrel|L'encre de tes yeux|FR|e
+1980|Trust|Antisocial|FR
+1981|Alain Bashung|Vertige de l'amour|FR
+1981|France Gall|Résiste|FR|e
+1982|Jean-Jacques Goldman|Quand la musique est bonne|FR|e
+1982|Pierre Bachelet|Les Corons|FR|e
+1982|Les Forbans|Chante|FR
+1982|Téléphone|Ça (c'est vraiment toi)|FR
+1983|Renaud|Dès que le vent soufflera|FR
+1984|Étienne Daho|Week-end à Rome|FR
+1985|Jean-Jacques Goldman|Je marche seul|FR|e
+1985|Daniel Balavoine|Sauver l'amour|FR|e
+1985|Renaud|Mistral gagnant|FR|e
+1985|Indochine|Trois nuits par semaine|FR
+1985|Partenaire Particulier|Partenaire particulier|FR
+1986|Elsa|T'en va pas|FR
+1986|Niagara|L'Amour à la plage|FR
+1986|Johnny Hallyday|L'Envie|FR|e
+1987|Licence IV|Viens boire un p'tit coup à la maison|FR|e
+1987|Mylène Farmer|Sans contrefaçon|FR|e
+1988|Patricia Kaas|Mon mec à moi|FR
+1988|Mylène Farmer|Pourvu qu'elles soient douces|FR
+1989|Roch Voisine|Hélène|QC,FR|e
+1990|Patrick Bruel|Place des grands hommes|FR|e
+1990|Fredericks Goldman Jones|Né en 17 à Leidenstadt|FR|e
+1991|MC Solaar|Caroline|FR
+1994|Alain Bashung|Ma petite entreprise|FR
+1995|Zazie|Zen|FR
+1995|Ophélie Winter|Dieu m'a donné la foi|FR
+1996|Pascal Obispo|Lucie|FR
+1997|Florent Pagny|Savoir aimer|FR|e
+1997|Lara Fabian|Je t'aime|FR,QC,BE|e
+1998|Céline Dion|S'il suffisait d'aimer|FR,QC
+1999|Hélène Ségara|Il y a trop de gens qui t'aiment|FR
+1999|Axelle Red|Parce que c'est toi|FR,BE
+2000|Yannick|Ces soirées-là|FR
+2000|Isabelle Boulay|Parle-moi|QC,FR
+2001|Star Academy|La Musique (Angelica)|FR
+2001|Lorie|Près de moi|FR
+2002|Jenifer|J'attends l'amour|FR
+2002|Magic System|Premier Gaou|FR
+2003|Kyo|Dernière danse|FR
+2004|Corneille|Parce qu'on vient de loin|FR,QC
+2004|Sinsemilia|Tout le bonheur du monde|FR
+2005|Raphaël|Caravane|FR
+2005|Bénabar|Le Dîner|FR
+2006|Superbus|Butterfly|FR
+2006|Kamini|Marly-Gomont|FR
+2007|Christophe Willem|Double je|FR
+2008|Grégoire|Toi + Moi|FR
+2008|Cœur de pirate|Comme des enfants|QC,FR
+2010|Sexion d'Assaut|Désolé|FR
+2012|Sexion d'Assaut|Avant qu'elle parte|FR
+2012|Shy'm|Et alors !|FR
+2012|Tal|Le Sens de la vie|FR
+2013|Stromae|Formidable|FR,BE
+2014|Christine and the Queens|Saint Claude|FR
+2014|Fréro Delavega|Le Chant des sirènes|FR
+2015|Kids United|On écrit sur les murs|FR
+2016|Claudio Capéo|Un homme debout|FR
+2016|Soprano|Cosmo|FR
+2018|Vegedream|Ramenez la coupe à la maison|FR|e
+2019|Dadju|Reine|FR
+2019|Vitaa & Slimane|Ça va ça vient|FR
+2021|Vitaa & Slimane|Avant toi|FR
+2021|Juliette Armanet|Le dernier jour du disco|FR
+2022|Pierre de Maere|Un jour je marierai un ange|FR,BE
+2024|Slimane|Mon amour|FR
+# ajout 26.12.2026 : année|artiste|titre|zones|e|genre|langue (si différente de celle déduite des zones)
+1952|Georges Brassens|Le Gorille|FR|e|chanson
+1954|Boris Vian|Le Déserteur|FR|e|chanson
+1954|Georges Brassens|Chanson pour l'Auvergnat|FR|e|chanson
+1956|Jacques Brel|Quand on n'a que l'amour|FR,BE|e|chanson
+1957|Paul Anka|Diana|INT||retro
+1958|Serge Gainsbourg|Le poinçonneur des Lilas|FR|e|chanson
+1959|Ray Charles|What'd I Say|US|e|soul
+1959|Édith Piaf|Milord|FR,INT|e|chanson
+1960|Elvis Presley|It's Now or Never|INT|e|retro
+1960|The Drifters|Save the Last Dance for Me|US,UK||retro
+1960|Chubby Checker|The Twist|US,INT||retro
+1961|Del Shannon|Runaway|US,UK||retro
+1962|The Beatles|Love Me Do|INT|e|rock
+1962|Claude Nougaro|Le Jazz et la Java|FR|e|jazz
+1962|Françoise Hardy|Le temps de l'amour|FR|e|chanson
+1963|The Beatles|She Loves You|INT|e|rock
+1963|Trini Lopez|If I Had a Hammer|INT||folk
+1963|Jean Ferrat|Nuit et Brouillard|FR||chanson
+1964|The Beatles|A Hard Day's Night|INT|e|rock
+1964|Manfred Mann|Do Wah Diddy Diddy|UK,US|e|rock
+1964|Barbara|Dis, quand reviendras-tu ?|FR||chanson
+1964|Jean Ferrat|La Montagne|FR|e|chanson
+1964|Enrico Macias|Les filles de mon pays|FR|e|chanson
+1965|The Beatles|Help!|INT|e|rock
+1965|The Byrds|Mr. Tambourine Man|US,UK||folk
+1965|James Brown|I Got You (I Feel Good)|INT|e|soul
+1965|Sam the Sham & The Pharaohs|Wooly Bully|US,INT||rock
+1965|Hervé Vilard|Capri c'est fini|FR|e|chanson
+1965|Nino Ferrer|Mirza|FR|e|chanson
+1966|The Rolling Stones|Paint It, Black|INT|e|rock
+1966|The Beatles|Yellow Submarine|INT|e|rock
+1966|The Monkees|I'm a Believer|INT|e|pop
+1966|The Troggs|Wild Thing|INT|e|rock
+1966|Percy Sledge|When a Man Loves a Woman|INT|e|soul
+1966|The Supremes|You Can't Hurry Love|INT|e|soul
+1966|France Gall|Les Sucettes|FR||chanson
+1966|Violeta Parra|Gracias a la vida|LATAM,ES||folk
+1967|The Beatles|All You Need Is Love|INT|e|rock
+1967|The Moody Blues|Nights in White Satin|INT|e|rock
+1967|The Turtles|Happy Together|INT|e|pop
+1967|Van Morrison|Brown Eyed Girl|US,UK|e|rock
+1967|Jimi Hendrix|Purple Haze|INT|e|rock
+1967|Charles Aznavour|Emmenez-moi|FR|e|chanson
+1967|Jacques Dutronc|J'aime les filles|FR|e|chanson
+1967|Claude Nougaro|Toulouse|FR|e|chanson
+1968|Steppenwolf|Born to Be Wild|INT|e|rock
+1968|Mary Hopkin|Those Were the Days|INT|e|folk
+1968|Joe Cocker|With a Little Help from My Friends|INT|e|rock
+1968|Aphrodite's Child|Rain and Tears|INT,FR|e|pop|en
+1968|The Rolling Stones|Sympathy for the Devil|INT|e|rock
+1968|Creedence Clearwater Revival|Proud Mary|INT|e|rock
+1968|Jacques Dutronc|Il est cinq heures, Paris s'éveille|FR|e|chanson
+1968|Françoise Hardy|Comment te dire adieu|FR|e|chanson
+1968|Los Iracundos|Puerto Montt|LATAM,BO||latino
+1968|Gianni Morandi|Scende la pioggia|IT||chanson
+1969|Creedence Clearwater Revival|Bad Moon Rising|INT|e|rock
+1969|The Beatles|Here Comes the Sun|INT|e|rock
+1969|Shocking Blue|Venus|INT,NL|e|rock
+1969|Neil Diamond|Sweet Caroline|US,UK,INT|e|pop
+1969|B.J. Thomas|Raindrops Keep Fallin' on My Head|INT|e|pop
+1969|Georges Moustaki|Le Métèque|FR||chanson
+1970|The Beatles|Let It Be|INT|e|rock
+1970|Mungo Jerry|In the Summertime|INT|e|rock
+1970|Black Sabbath|Paranoid|INT|e|hard
+1970|Deep Purple|Black Night|INT|e|hard
+1970|Free|All Right Now|INT|e|rock
+1970|Creedence Clearwater Revival|Have You Ever Seen the Rain|INT|e|rock
+1970|Cat Stevens|Wild World|INT||folk
+1970|Joe Dassin|L'Amérique|FR|e|chanson
+1970|Léo Ferré|Avec le temps|FR|e|chanson
+1971|The Rolling Stones|Brown Sugar|INT|e|rock
+1971|Middle of the Road|Chirpy Chirpy Cheep Cheep|INT||pop
+1971|John Denver|Take Me Home, Country Roads|INT|e|folk
+1971|Bill Withers|Ain't No Sunshine|INT|e|soul
+1971|America|A Horse with No Name|INT|e|folk
+1971|Nicoletta|Mamy Blue|FR|e|chanson
+1971|Julien Clerc|Ce n'est rien|FR|e|chanson
+1971|Claude François|C'est la même chanson|FR|e|chanson
+1971|Véronique Sanson|Amoureuse|FR|e|chanson
+1972|Deep Purple|Smoke on the Water|INT,CH|e|hard
+1972|Lou Reed|Walk on the Wild Side|INT|e|rock
+1972|Neil Young|Heart of Gold|INT|e|folk
+1972|Hot Butter|Popcorn|INT|e|dance
+1972|Maxime Le Forestier|San Francisco|FR|e|folk
+1972|Michel Fugain & Le Big Bazar|Fais comme l'oiseau|FR|e|chanson
+1972|Lucio Battisti|I giardini di marzo|IT||chanson
+1973|The Rolling Stones|Angie|INT|e|rock
+1973|Bob Dylan|Knockin' on Heaven's Door|INT|e|folk
+1973|Roberta Flack|Killing Me Softly with His Song|INT|e|soul
+1973|Suzi Quatro|Can the Can|UK,DE||rock|en
+1973|Dolly Parton|Jolene|INT|e|folk
+1973|Serge Lama|Je suis malade|FR|e|chanson
+1973|Michel Fugain & Le Big Bazar|La Fête|FR|e|chanson
+1973|Serge Lama|Les P'tites Femmes de Pigalle|FR|e|chanson
+1973|Johnny Hallyday & Sylvie Vartan|J'ai un problème|FR|e|chanson
+1973|Dalida|Il venait d'avoir 18 ans|FR|e|chanson
+1974|The Rubettes|Sugar Baby Love|INT,FR|e|pop|en
+1974|Terry Jacks|Seasons in the Sun|INT|e|pop
+1974|Lynyrd Skynyrd|Sweet Home Alabama|INT|e|rock
+1974|Barry White|You're the First, the Last, My Everything|INT|e|soul
+1974|Bob Marley & The Wailers|No Woman, No Cry|INT|e|reggae
+1974|Pierre Perret|Le Zizi|FR|e|chanson
+1974|Claude François|Le Téléphone pleure|FR|e|chanson
+1974|Claude François|Le Mal aimé|FR|e|chanson
+1974|Dave|Vanina|FR|e|chanson
+1974|Roberto Carlos|Un millón de amigos|LATAM,ES||latino
+1975|ABBA|Mamma Mia|INT|e|pop
+1975|Pink Floyd|Wish You Were Here|INT|e|rock
+1975|Aerosmith|Walk This Way|US,UK||rock
+1975|Michel Delpech|Quand j'étais chanteur|FR|e|chanson
+1975|Nicolas Peyrac|So Far Away from L.A.|FR|e|chanson
+1975|Dalida|J'attendrai|FR|e|disco
+1976|ABBA|Fernando|INT|e|pop
+1976|ABBA|Money, Money, Money|INT|e|pop
+1976|Bonnie Tyler|Lost in France|UK,DE||rock|en
+1976|Wild Cherry|Play That Funky Music|US,INT|e|disco
+1976|Smokie|Living Next Door to Alice|DE,CH,UK||rock|en
+1976|Johnny Hallyday|Gabrielle|FR|e|rock
+1976|Johnny Hallyday|Requiem pour un fou|FR|e|rock
+1976|Joe Dassin|Il était une fois nous deux|FR|e|chanson
+1976|Rumpelstilz|Kiosk|CHD||rock
+1977|Stevie Wonder|Sir Duke|INT|e|soul
+1977|Queen|We Are the Champions|INT|e|rock
+1977|Bob Marley & The Wailers|Jamming|INT|e|reggae
+1977|Bee Gees|How Deep Is Your Love|INT|e|disco
+1977|Donna Summer|I Feel Love|INT|e|disco
+1977|Eric Clapton|Cocaine|INT|e|rock
+1977|Eric Clapton|Wonderful Tonight|INT|e|rock
+1977|Baccara|Yes Sir, I Can Boogie|INT|e|disco
+1977|Boney M.|Ma Baker|INT,DE|e|disco|en
+1977|Space|Magic Fly|FR,INT||dance|en
+1977|Bonnie Tyler|It's a Heartache|INT|e|rock
+1977|Michel Sardou|La Java de Broadway|FR|e|chanson
+1977|Claude François|Magnolias for Ever|FR|e|disco
+1977|Francis Cabrel|Petite Marie|FR|e|chanson
+1977|Renaud|Laisse béton|FR|e|chanson
+1977|Yves Simon|Diabolo menthe|FR|e|chanson
+1977|Pepe Lienhard Band|Swiss Lady|CH||pop
+1977|Udo Jürgens|Mit 66 Jahren|DE,CHD||chanson
+1978|Bee Gees|Night Fever|INT|e|disco
+1978|John Travolta & Olivia Newton-John|You're the One That I Want|INT|e|pop
+1978|Boney M.|Rasputin|INT,DE|e|disco|en
+1978|Chic|Le Freak|INT|e|disco
+1978|The Police|Roxanne|INT|e|rock
+1978|Gerry Rafferty|Baker Street|INT|e|rock
+1978|Dire Straits|Sultans of Swing|INT|e|rock
+1978|Earth, Wind & Fire|September|INT|e|disco
+1978|Billy Joel|My Life|US,INT||rock
+1978|Queen|Don't Stop Me Now|INT|e|rock
+1978|Blondie|Heart of Glass|INT|e|rock
+1978|Alain Souchon|Allô maman bobo|FR|e|chanson
+1978|Michel Sardou|En chantant|FR|e|chanson
+1978|Julien Clerc|Ma préférence|FR|e|chanson
+1978|Serge Gainsbourg|Sea, Sex and Sun|FR|e|chanson
+1978|Michel Sardou|Je vole|FR|e|chanson
+1978|Daniel Balavoine|Le Chanteur|FR|e|pop
+1978|Umberto Tozzi|Tu|IT|e|pop
+1978|Marius Müller-Westernhagen|Mit Pfefferminz bin ich dein Prinz|DE||rock
+1979|Sylvester|You Make Me Feel (Mighty Real)|INT||disco
+1979|The Police|Message in a Bottle|INT|e|rock
+1979|Supertramp|The Logical Song|INT,FR|e|rock|en
+1979|Supertramp|Breakfast in America|INT,FR|e|rock|en
+1979|ABBA|Gimme! Gimme! Gimme! (A Man After Midnight)|INT|e|pop
+1979|Kiss|I Was Made for Lovin' You|INT|e|hard
+1979|AC/DC|Highway to Hell|INT|e|hard
+1979|Donna Summer|Hot Stuff|INT|e|disco
+1979|Earth, Wind & Fire|Boogie Wonderland|INT||disco
+1979|Sister Sledge|We Are Family|INT|e|disco
+1979|Queen|Crazy Little Thing Called Love|INT|e|rock
+1979|The Clash|London Calling|INT|e|rock
+1979|The Sugarhill Gang|Rapper's Delight|INT|e|rap
+1979|The Knack|My Sharona|INT|e|rock
+1979|Téléphone|La Bombe humaine|FR|e|rock
+1979|Johnny Hallyday|Ma gueule|FR|e|rock
+1979|Bernard Lavilliers|Stand the Ghetto|FR|e|reggae
+1979|Peter Maffay|So bist du|DE||rock
+1980|ABBA|The Winner Takes It All|INT|e|pop
+1980|Lipps Inc.|Funkytown|INT|e|disco
+1980|Visage|Fade to Grey|INT|e|pop
+1980|Orchestral Manoeuvres in the Dark|Enola Gay|INT|e|pop
+1980|Barbra Streisand|Woman in Love|INT|e|pop
+1980|Bob Marley & The Wailers|Could You Be Loved|INT|e|reggae
+1980|Bob Marley & The Wailers|Redemption Song|INT|e|reggae
+1980|Diana Ross|Upside Down|INT|e|disco
+1980|Kool & The Gang|Celebration|INT||disco
+1980|AC/DC|You Shook Me All Night Long|INT|e|hard
+1980|Dolly Parton|9 to 5|US,UK,INT|e|folk
+1980|Ottawan|D.I.S.C.O.|FR,INT|e|disco|en
+1980|The Police|Don't Stand So Close to Me|INT|e|rock
+1980|Gérard Lenorman|Si j'étais président|FR|e|chanson
+1980|France Gall|Il jouait du piano debout|FR|e|pop
+1980|Daniel Balavoine|Mon fils, ma bataille|FR|e|pop
+1980|Alain Bashung|Gaby oh Gaby|FR||rock
+1980|Michel Berger|La Groupie du pianiste|FR|e|pop
+1980|Francis Cabrel|La Dame de Haute-Savoie|FR|e|chanson
+1980|Michel Berger|Quelques mots d'amour|FR|e|pop
+1980|Taxi Girl|Cherchez le garçon|FR|e|rock
+1980|Lio|Amoureux solitaires|FR,BE|e|pop
+1980|Krokus|Bedside Radio|CH||hard
+1980|Peter Maffay|Über sieben Brücken musst du gehn|DE,CHD||rock
+1981|Soft Cell|Tainted Love|INT|e|pop
+1981|Phil Collins|In the Air Tonight|INT|e|rock
+1981|The Human League|Don't You Want Me|INT|e|pop
+1981|Depeche Mode|Just Can't Get Enough|INT|e|pop
+1981|The Rolling Stones|Start Me Up|INT|e|rock
+1981|Olivia Newton-John|Physical|INT|e|pop
+1981|Ottawan|Hands Up (Give Me Your Heart)|FR,INT||disco|en
+1981|Herbert Léonard|Pour le plaisir|FR|e|chanson
+1981|Diane Tell|Si j'étais un homme|FR,QC|e|chanson
+1981|Chagrin d'amour|Chacun fait (c'qui lui plaît)|FR|e|rap
+1981|Jean-Jacques Goldman|Il suffira d'un signe|FR|e|pop
+1981|Alain Chamfort|Bambou|FR||pop
+1981|Michel Sardou|Être une femme|FR|e|chanson
+1981|Renaud|Manu|FR|e|chanson
+1981|Alice|Per Elisa|IT,DE||pop|it
+1981|Ricchi e Poveri|Sarà perché ti amo|IT,FR,DE,CH|e|pop|it
+1981|Franco Battiato|Centro di gravità permanente|IT||pop
+1981|Spider Murphy Gang|Skandal im Sperrbezirk|DE,CHD|e|rock
+1982|Culture Club|Do You Really Want to Hurt Me|INT|e|pop
+1982|The Weather Girls|It's Raining Men|INT|e|disco
+1982|The Clash|Should I Stay or Should I Go|INT|e|rock
+1982|Imagination|Just an Illusion|INT,FR||disco|en
+1982|F.R. David|Words|INT,FR|e|pop|en
+1982|Marvin Gaye|Sexual Healing|INT|e|soul
+1982|Alan Parsons Project|Eye in the Sky|INT|e|rock
+1982|Yazoo|Don't Go|INT||pop
+1982|Michael Jackson|Beat It|INT|e|pop
+1982|Michael Jackson|Thriller|INT|e|pop
+1982|Indeep|Last Night a D.J. Saved My Life|INT|e|disco
+1982|The Clash|Rock the Casbah|INT|e|rock
+1982|Jean-Jacques Goldman|Comme toi|FR|e|pop
+1982|Philippe Lavil|Il tape sur des bambous|FR|e|chanson
+1982|Daniel Balavoine|Vivre ou survivre|FR|e|pop
+1982|Al Bano & Romina Power|Felicità|IT,DE,CH|e|pop|it
+1982|Nena|Nur geträumt|DE,CHD|e|pop
+1983|Bonnie Tyler|Total Eclipse of the Heart|INT|e|rock
+1983|David Bowie|Let's Dance|INT|e|rock
+1983|New Order|Blue Monday|INT|e|dance
+1983|U2|Sunday Bloody Sunday|INT|e|rock
+1983|Cyndi Lauper|Time After Time|INT|e|pop
+1983|Lionel Richie|All Night Long (All Night)|INT|e|soul
+1983|UB40|Red Red Wine|INT|e|reggae
+1983|Spandau Ballet|True|INT|e|pop
+1983|Madonna|Holiday|INT|e|pop
+1983|Gazebo|I Like Chopin|INT,IT|e|pop|en
+1983|Ryan Paris|Dolce Vita|INT,IT|e|dance
+1983|Billy Joel|Uptown Girl|INT|e|rock
+1983|Genesis|That's All|INT||rock
+1983|Mike Oldfield|Moonlight Shadow|INT|e|pop
+1983|Queen|Radio Ga Ga|INT|e|rock
+1983|Laid Back|Sunshine Reggae|DE,CH,FR|e|reggae|en
+1983|Isabelle Adjani|Pull marine|FR|e|pop
+1983|Bernard Lavilliers|Idées noires|FR|e|rock
+1983|Rose Laurens|Africa|FR|e|pop
+1983|Alain Souchon|On avance|FR||chanson
+1983|Vasco Rossi|Vita spericolata|IT||rock
+1984|Wham!|Wake Me Up Before You Go-Go|INT|e|pop
+1984|George Michael|Careless Whisper|INT|e|pop
+1984|Queen|I Want to Break Free|INT|e|rock
+1984|Prince|When Doves Cry|INT|e|disco
+1984|Alphaville|Forever Young|INT,DE|e|pop|en
+1984|Alphaville|Big in Japan|INT,DE|e|pop|en
+1984|Bronski Beat|Smalltown Boy|INT|e|dance
+1984|Stevie Wonder|I Just Called to Say I Love You|INT|e|soul
+1984|Laura Branigan|Self Control|INT|e|pop
+1984|Kenny Loggins|Footloose|INT|e|rock
+1984|Scorpions|Still Loving You|INT,FR,DE|e|hard|en
+1984|Leonard Cohen|Hallelujah|INT|e|folk
+1984|Talk Talk|Such a Shame|INT,CH,DE,FR|e|pop|en
+1984|Depeche Mode|People Are People|INT|e|pop
+1984|Foreigner|I Want to Know What Love Is|INT|e|rock
+1984|Tina Turner|What's Love Got to Do with It|INT|e|rock
+1984|Bruce Springsteen|Dancing in the Dark|INT|e|rock
+1984|Tears for Fears|Shout|INT|e|pop
+1984|Nik Kershaw|The Riddle|INT,FR,DE||pop|en
+1984|Madonna|Material Girl|INT|e|pop
+1984|Opus|Live Is Life|INT,DE|e|rock|en
+1984|Jennifer Rush|The Power of Love|INT|e|pop
+1984|Baltimora|Tarzan Boy|INT,IT|e|dance|en
+1984|Sade|Smooth Operator|INT|e|soul
+1984|Les Rita Mitsouko|Marcia Baïla|FR|e|pop
+1984|France Gall|Débranche|FR|e|pop
+1984|Julien Clerc|La fille aux bas nylon|FR||chanson
+1984|Eros Ramazzotti|Terra promessa|IT||pop
+1984|Nena|Irgendwie, irgendwo, irgendwann|DE,CHD|e|pop
+1985|Modern Talking|Cheri, Cheri Lady|INT,DE|e|pop|en
+1985|Simple Minds|Don't You (Forget About Me)|INT|e|rock
+1985|Bryan Adams|Summer of '69|INT|e|rock
+1985|Madonna|Into the Groove|INT|e|pop
+1985|Whitney Houston|Saving All My Love for You|INT||soul
+1985|Starship|We Built This City|INT|e|rock
+1985|Dire Straits|Walk of Life|INT|e|rock
+1985|Dire Straits|Brothers in Arms|INT|e|rock
+1985|Tina Turner|We Don't Need Another Hero (Thunderdome)|INT|e|rock
+1985|Eurythmics|There Must Be an Angel (Playing with My Heart)|INT|e|pop
+1985|Kate Bush|Running Up That Hill (A Deal with God)|INT|e|pop
+1985|Stevie Wonder|Part-Time Lover|INT|e|soul
+1985|The Bangles|Walk Like an Egyptian|INT|e|pop
+1985|Sandra|Maria Magdalena|INT,DE|e|pop|en
+1985|Jean-Pierre Mader|Macumba|FR|e|pop
+1985|Marc Lavoine|Elle a les yeux revolver|FR|e|pop
+1985|Johnny Hallyday|Quelque chose de Tennessee|FR|e|rock
+1985|Jean-Luc Lahaye|Papa chanteur|FR||pop
+1985|Laurent Voulzy|Belle-Île-en-Mer, Marie-Galante|FR|e|pop
+1985|Soda Stereo|Cuando pase el temblor|LATAM|e|rock
+1985|Die Ärzte|Zu spät|DE||rock
+1986|Berlin|Take My Breath Away|INT|e|pop
+1986|Madonna|Papa Don't Preach|INT|e|pop
+1986|Prince|Kiss|INT|e|disco
+1986|Peter Gabriel|Sledgehammer|INT|e|rock
+1986|Bon Jovi|You Give Love a Bad Name|INT|e|rock
+1986|Chris de Burgh|The Lady in Red|INT|e|pop
+1986|Samantha Fox|Touch Me (I Want Your Body)|INT|e|pop
+1986|Queen|Who Wants to Live Forever|INT|e|rock
+1986|Genesis|Invisible Touch|INT||rock
+1986|Paul Simon|You Can Call Me Al|INT|e|pop
+1986|Bananarama|Venus|INT|e|pop
+1986|Jeanne Mas|En rouge et noir|FR|e|pop
+1986|Stéphanie|Ouragan|FR|e|pop
+1986|Caroline Loeb|C'est la ouate|FR|e|pop
+1986|Gold|Ville de lumière|FR|e|pop
+1986|Jean-Jacques Goldman|Pas toi|FR|e|pop
+1986|Marc Lavoine|Le Parking des anges|FR||pop
+1986|Los Prisioneros|El baile de los que sobran|LATAM||rock
+1986|Soda Stereo|Persiana americana|LATAM|e|rock
+1986|Lucio Dalla|Caruso|IT,INT|e|chanson
+1987|Madonna|La Isla Bonita|INT|e|pop
+1987|U2|I Still Haven't Found What I'm Looking For|INT|e|rock
+1987|U2|Where the Streets Have No Name|INT|e|rock
+1987|Michael Jackson|Bad|INT|e|pop
+1987|Michael Jackson|Smooth Criminal|INT|e|pop
+1987|Michael Jackson|The Way You Make Me Feel|INT|e|pop
+1987|Guns N' Roses|Welcome to the Jungle|INT|e|hard
+1987|Whitesnake|Here I Go Again|INT|e|hard
+1987|Bill Medley & Jennifer Warnes|(I've Had) The Time of My Life|INT|e|pop
+1987|Belinda Carlisle|Heaven Is a Place on Earth|INT|e|pop
+1987|Pet Shop Boys|It's a Sin|INT|e|pop
+1987|Suzanne Vega|Luka|INT||folk
+1987|George Michael|Faith|INT|e|pop
+1987|Depeche Mode|Never Let Me Down Again|INT,DE,FR|e|pop|en
+1987|INXS|Need You Tonight|INT|e|rock
+1987|M/A/R/R/S|Pump Up the Volume|INT||dance
+1987|Bee Gees|You Win Again|INT,DE,CH||pop|en
+1987|T'Pau|China in Your Hand|UK,DE,CH||pop|en
+1987|Kylie Minogue|I Should Be So Lucky|INT|e|pop
+1987|Vaya Con Dios|Just a Friend of Mine|BE,FR,CH||soul|en
+1987|Guesch Patti|Étienne|FR|e|pop
+1987|Jean-Jacques Goldman|Elle a fait un bébé toute seule|FR|e|pop
+1987|Jean-Jacques Goldman|Là-bas|FR|e|pop
+1987|France Gall|Évidemment|FR|e|pop
+1987|Mory Kanté|Yé ké yé ké|INT,FR,DE|e|monde|xx
+1987|Les Innocents|Jodie|FR||pop
+1987|Maxime Le Forestier|Né quelque part|FR|e|chanson
+1987|Udo Lindenberg|Horizont|DE||rock
+1988|Billy Ocean|Get Outta My Dreams, Get into My Car|INT||soul
+1988|Metallica|One|INT|e|hard
+1988|Phil Collins|A Groovy Kind of Love|INT|e|pop
+1988|Enya|Orinoco Flow|INT|e|pop
+1988|The Proclaimers|I'm Gonna Be (500 Miles)|INT|e|rock
+1988|Milli Vanilli|Girl You Know It's True|INT,DE|e|pop|en
+1988|Robin Beck|First Time|DE,CH,UK||rock|en
+1988|The Beach Boys|Kokomo|INT|e|pop
+1988|Tanita Tikaram|Twist in My Sobriety|INT,DE,CH|e|folk|en
+1988|Florent Pagny|N'importe quoi|FR|e|rock
+1988|Mylène Farmer|Ainsi soit je...|FR|e|pop
+1988|Bernard Lavilliers|On the Road Again|FR|e|rock
+1988|Renaud|Putain de camion|FR||chanson
+1988|Laurent Voulzy|Le soleil donne|FR|e|pop
+1988|Mano Negra|Mala vida|FR,ES|e|rock|es
+1988|Mecano|La fuerza del destino|ES,LATAM||pop
+1988|Mecano|Mujer contra mujer|ES,FR,LATAM||pop|es
+1988|Herbert Grönemeyer|Was soll das|DE||rock
+1989|Alannah Myles|Black Velvet|INT|e|rock
+1989|Phil Collins|Another Day in Paradise|INT|e|rock
+1989|Depeche Mode|Personal Jesus|INT|e|pop
+1989|Queen|I Want It All|INT|e|rock
+1989|The Bangles|Eternal Flame|INT|e|pop
+1989|Tina Turner|The Best|INT|e|rock
+1989|Cher|If I Could Turn Back Time|INT|e|rock
+1989|Lenny Kravitz|Let Love Rule|INT,FR||rock|en
+1989|Tom Petty|Free Fallin'|US,INT|e|rock
+1989|Black Box|Ride on Time|INT,IT|e|dance|en
+1989|Fine Young Cannibals|She Drives Me Crazy|INT|e|pop
+1989|Billy Joel|We Didn't Start the Fire|INT|e|rock
+1989|Roxette|Listen to Your Heart|INT|e|pop
+1989|The Cure|Lovesong|INT|e|rock
+1989|The Cure|Lullaby|INT,FR|e|rock|en
+1989|Soul II Soul|Back to Life (However Do You Want Me)|INT||soul
+1989|Elton John|Sacrifice|INT|e|pop
+1989|Philippe Lafontaine|Cœur de loup|FR,BE|e|pop
+1989|Alain Souchon|Quand j'serai K.O.|FR||chanson
+1989|Francis Cabrel|C'est écrit|FR|e|chanson
+1989|Francis Cabrel|Sarbacane|FR|e|chanson
+1989|Zouk Machine|Maldòn (la musique dans la peau)|FR|e|monde|xx
+1989|Noir Désir|Aux sombres héros de l'amer|FR|e|rock
+1989|Patrick Bruel|Alors regarde|FR|e|pop
+1989|Jean-Louis Aubert|Voilà, c'est fini|FR|e|rock
+1989|Züri West|Bümpliz Casablanca|CHD||rock
+1989|Juan Luis Guerra|Ojalá que llueva café|LATAM,ES||latino
+1990|Depeche Mode|Enjoy the Silence|INT|e|pop
+1990|Madonna|Vogue|INT|e|pop
+1990|Enigma|Sadeness, Pt. I|INT,DE||dance|en
+1990|Snap!|The Power|INT,DE|e|dance|en
+1990|AC/DC|Thunderstruck|INT|e|hard
+1990|Roxette|It Must Have Been Love|INT|e|pop
+1990|Matthias Reim|Verdammt, ich lieb' dich|DE,CHD|e|pop
+1990|Deee-Lite|Groove Is in the Heart|INT|e|dance
+1990|Londonbeat|I've Been Thinking About You|INT||pop
+1990|George Michael|Freedom! '90|INT|e|pop
+1990|Benny B|Vous êtes fous !|FR,BE,CH||rap
+1990|Elmer Food Beat|Daniela|FR||rock
+1990|Niagara|J'ai vu|FR|e|rock
+1990|Liane Foly|Au fur et à mesure|FR||pop
+1990|Fredericks Goldman Jones|À nos actes manqués|FR|e|pop
+1990|Patrick Bruel|J'te l'dis quand même|FR|e|pop
+1990|Angèle & Roméo Elvis|J'ai vu|BE,FR||pop
+1990|Juan Luis Guerra|Burbujas de amor|LATAM,ES|e|latino
+1990|Eros Ramazzotti|Se bastasse una canzone|IT,DE,CH|e|pop|it
+1991|Zucchero & Paul Young|Senza una donna (Without a Woman)|INT,IT|e|rock|en
+1991|Metallica|Nothing Else Matters|INT|e|hard
+1991|Metallica|Enter Sandman|INT|e|hard
+1991|Guns N' Roses|Don't Cry|INT|e|hard
+1991|Guns N' Roses|November Rain|INT|e|hard
+1991|U2|One|INT|e|rock
+1991|Michael Jackson|Black or White|INT|e|pop
+1991|Red Hot Chili Peppers|Under the Bridge|INT|e|rock
+1991|Red Hot Chili Peppers|Give It Away|INT||rock
+1991|Nirvana|Come as You Are|INT|e|rock
+1991|Salt-N-Pepa|Let's Talk About Sex|INT|e|rap
+1991|Massive Attack|Unfinished Sympathy|INT|e|dance
+1991|Mr. Big|To Be with You|INT|e|rock
+1991|Crystal Waters|Gypsy Woman (She's Homeless)|INT|e|dance
+1991|Lenny Kravitz|It Ain't Over 'Til It's Over|INT|e|rock
+1991|The KLF|Justified & Ancient|UK,DE,CH||dance|en
+1991|Genesis|I Can't Dance|INT|e|rock
+1991|Extreme|More Than Words|INT|e|rock
+1991|Mylène Farmer|Je t'aime mélancolie|FR||pop
+1991|Mylène Farmer & Jean-Louis Murat|Regrets|FR|e|pop
+1991|Dany Brillant|Suzette|FR|e|chanson
+1991|Renaud|Marchand de cailloux|FR||chanson
+1991|Alain Bashung|Osez Joséphine|FR|e|rock
+1992|R.E.M.|Everybody Hurts|INT|e|rock
+1992|R.E.M.|Man on the Moon|INT|e|rock
+1992|Eric Clapton|Tears in Heaven|INT|e|rock
+1992|Rage Against the Machine|Killing in the Name|INT|e|hard
+1992|Radiohead|Creep|INT|e|rock
+1992|Kris Kross|Jump|INT|e|rap
+1992|House of Pain|Jump Around|INT|e|rap
+1992|Ugly Kid Joe|Everything About You|INT||rock
+1992|Inner Circle|Sweat (A La La La La Long)|INT|e|reggae
+1992|Bob Marley & The Wailers|Iron Lion Zion|INT||reggae
+1992|Zazie|Sucré salé|FR||pop
+1992|Jordy|Dur dur d'être bébé !|FR,INT|e|dance
+1992|Noir Désir|Tostaky (le continent)|FR|e|rock
+1992|Les Innocents|Un homme extraordinaire|FR|e|pop
+1992|Khaled|Didi|FR|e|monde|xx
+1992|Pow woW|Le chat|FR|e|pop
+1992|Maná|Oye mi amor|LATAM,ES|e|rock
+1992|Ricardo Arjona|Mujeres|LATAM||pop
+1993|Aerosmith|Cryin'|INT|e|rock
+1993|Meat Loaf|I'd Do Anything for Love (But I Won't Do That)|INT|e|rock
+1993|Culture Beat|Mr. Vain|INT,DE|e|dance|en
+1993|Ace of Base|The Sign|INT|e|dance
+1993|Björk|Human Behaviour|INT||pop
+1993|Lenny Kravitz|Are You Gonna Go My Way|INT|e|rock
+1993|Pet Shop Boys|Go West|INT|e|pop
+1993|Urban Cookie Collective|The Key the Secret|INT||dance
+1993|UB40|(I Can't Help) Falling in Love with You|INT|e|reggae
+1993|Reel 2 Real|I Like to Move It|INT|e|dance
+1993|Take That|Pray|UK,DE||pop|en
+1993|Whigfield|Saturday Night|INT|e|dance
+1993|Crash Test Dummies|Mmm Mmm Mmm Mmm|INT|e|rock
+1993|The Connells|'74-'75|INT,FR,DE|e|rock|en
+1993|MC Solaar|Nouveau western|FR|e|rap
+1993|Stephan Eicher|Des hauts, des bas|CH,FR|e|pop
+1993|Les Rita Mitsouko|Y'a d'la haine|FR||rock
+1993|Eros Ramazzotti|Cose della vita|IT,DE,CH|e|pop|it
+1993|Die Ärzte|Schrei nach Liebe|DE,CHD|e|rock
+1993|Die Prinzen|Alles nur geklaut|DE,CHD|e|pop
+1994|Mariah Carey|Without You|INT|e|soul
+1994|Bruce Springsteen|Streets of Philadelphia|INT|e|rock
+1994|Bon Jovi|Always|INT|e|rock
+1994|Green Day|Basket Case|INT|e|rock
+1994|Soundgarden|Black Hole Sun|INT|e|rock
+1994|Youssou N'Dour & Neneh Cherry|7 Seconds|INT,FR|e|monde|en
+1994|Warren G|Regulate|INT|e|rap
+1994|East 17|Stay Another Day|UK,DE,CH|e|pop|en
+1994|Sheryl Crow|All I Wanna Do|INT|e|rock
+1994|Rednex|Cotton Eye Joe|INT|e|dance
+1994|Ini Kamoze|Here Comes the Hotstepper|INT|e|reggae
+1994|Beastie Boys|Sabotage|INT||rap
+1994|The Offspring|Self Esteem|INT|e|rock
+1994|Portishead|Glory Box|INT|e|dance
+1994|Oasis|Live Forever|UK|e|rock
+1994|La Bouche|Be My Lover|INT,DE|e|dance|en
+1994|The Cranberries|Ode to My Family|INT,FR|e|rock|en
+1994|Francis Cabrel|Je t'aimais, je t'aime, je t'aimerai|FR|e|chanson
+1994|Francis Cabrel|La corrida|FR|e|chanson
+1994|Florent Pagny|Si tu veux m'essayer|FR|e|pop
+1994|Enzo Enzo|Juste quelqu'un de bien|FR|e|chanson
+1994|Laura Pausini|Strani amori|IT,ES|e|pop
+1995|Michael Jackson|Earth Song|INT|e|pop
+1995|Michael Jackson|You Are Not Alone|INT|e|pop
+1995|Take That|Back for Good|INT|e|pop
+1995|Björk|It's Oh So Quiet|INT|e|pop
+1995|Everything but the Girl|Missing|INT|e|dance
+1995|Take That|Never Forget|UK,DE||pop|en
+1995|Radiohead|High and Dry|INT||rock
+1995|Shaggy|Boombastic|INT|e|reggae
+1995|Garbage|Only Happy When It Rains|INT||rock
+1995|Alanis Morissette|You Oughta Know|INT|e|rock
+1995|Fool's Garden|Lemon Tree|INT,DE|e|pop|en
+1995|2Pac|California Love|INT|e|rap
+1995|Faithless|Insomnia|INT|e|dance
+1995|The Corrs|Runaway|INT||pop
+1995|NTM|La Fièvre|FR|e|rap
+1995|Mylène Farmer|XXL|FR||pop
+1995|Zazie|Larsen|FR||pop
+1995|Pascal Obispo|Tombé pour elle|FR|e|pop
+1995|Enrique Iglesias|Si tú te vas|LATAM,ES||latino
+1995|Andrea Bocelli|Con te partirò|IT,INT,FR|e|chanson|it
+1996|Mr. President|Coco Jamboo|INT,DE|e|dance|en
+1996|The Prodigy|Firestarter|INT|e|dance
+1996|The Cardigans|Lovefool|INT|e|pop
+1996|Jamiroquai|Virtual Insanity|INT|e|soul
+1996|No Doubt|Don't Speak|INT|e|rock
+1996|Backstreet Boys|Quit Playing Games (With My Heart)|INT,DE,CH|e|pop|en
+1996|Backstreet Boys|We've Got It Goin' On|DE,CH,FR||pop|en
+1996|Toni Braxton|Un-Break My Heart|INT|e|soul
+1996|The Smashing Pumpkins|1979|INT||rock
+1996|Fugees|Ready or Not|INT|e|rap
+1996|Robert Miles|One and One|INT||dance
+1996|The Prodigy|Breathe|INT||dance
+1996|Reciprok|Libres comme l'air|FR||rap
+1996|Mylène Farmer|California|FR|e|pop
+1996|Teri Moïse|Les poèmes de Michelle|FR|e|soul
+1996|Khaled|Aïcha|FR,INT|e|monde
+1996|Doc Gynéco|Nirvana|FR|e|rap
+1996|2Be3|Partir un jour|FR|e|pop
+1996|Noir Désir|Un jour en France|FR|e|rock
+1996|Noir Désir|L'homme pressé|FR|e|rock
+1996|Ophélie Winter|Shame on U|FR|e|soul|en
+1996|Era|Ameno|INT,FR|e|dance|xx
+1996|Ricky Martin|María|INT,FR,LATAM|e|latino|es
+1996|Stomy Bugsy|Mon papa à moi est un gangster|FR|e|rap
+1996|Axelle Red|À tâtons|FR,BE||soul
+1996|Patent Ochsner|W. Nuss vo Bümpliz|CHD||rock
+1996|Shakira|Pies descalzos, sueños blancos|LATAM|e|latino
+1997|Nek|Laura non c'è|IT,CH,ES,LATAM|e|pop
+1997|Tic Tac Toe|Warum?|DE,CHD||rap
+1997|Radiohead|Karma Police|INT|e|rock
+1997|Will Smith|Men in Black|INT|e|rap
+1997|Elton John|Candle in the Wind 1997|INT|e|pop
+1997|Natalie Imbruglia|Torn|INT|e|pop
+1997|Chumbawamba|Tubthumping|INT|e|rock
+1997|Daft Punk|Around the World|INT,FR|e|dance|en
+1997|Spice Girls|Spice Up Your Life|INT|e|pop
+1997|Blur|Song 2|INT|e|rock
+1997|Backstreet Boys|Everybody (Backstreet's Back)|INT|e|pop
+1997|Depeche Mode|It's No Good|INT||pop
+1997|Jamiroquai|Cosmic Girl|INT|e|soul
+1997|Lighthouse Family|High|UK,DE,CH,FR||soul|en
+1997|Shania Twain|You're Still the One|INT|e|pop
+1997|Shania Twain|Man! I Feel Like a Woman!|INT|e|pop
+1997|Texas|Say What You Want|UK,FR,CH||rock|en
+1997|Portishead|All Mine|UK,FR,CH||dance|en
+1997|Bellini|Samba de Janeiro|INT,DE|e|dance|xx
+1997|IAM|Petit frère|FR|e|rap
+1997|IAM|L'Empire du côté obscur|FR|e|rap
+1997|IAM|Nés sous la même étoile|FR|e|rap
+1997|Jean-Jacques Goldman|On ira|FR|e|pop
+1997|Dolly|Je n'veux pas rester sage|FR|e|rock
+1997|Nana|Lonely|DE,CH,FR||rap|en
+1997|Matmatah|Lambé an dro|FR|e|rock
+1997|Louise Attaque|Léa|FR|e|rock
+1997|Passi|Je zappe et je mate|FR|e|rap
+1997|Eagle-Eye Cherry|Save Tonight|INT|e|rock
+1997|Zaz|On ira|FR|e|chanson
+1997|Marc Anthony|Y hubo alguien|LATAM||latino
+1997|Buena Vista Social Club|Chan Chan|INT,LATAM,FR|e|monde|es
+1998|Aerosmith|I Don't Want to Miss a Thing|INT|e|rock
+1998|Madonna|Frozen|INT|e|pop
+1998|Madonna|Ray of Light|INT|e|pop
+1998|Goo Goo Dolls|Iris|INT|e|rock
+1998|Stardust|Music Sounds Better with You|INT,FR|e|dance|en
+1998|Lauryn Hill|Doo Wop (That Thing)|INT|e|soul
+1998|Fatboy Slim|The Rockafeller Skank|INT|e|dance
+1998|The Offspring|Pretty Fly (For a White Guy)|INT|e|rock
+1998|Emilia|Big Big World|INT|e|pop
+1998|Massive Attack|Teardrop|INT|e|dance
+1998|Air|Sexy Boy|FR,UK|e|dance|en
+1998|Lenny Kravitz|Fly Away|INT|e|rock
+1998|Mousse T. & Hot 'n' Juicy|Horny '98|INT,DE||dance|en
+1998|Boyzone|No Matter What|UK,DE,CH||pop|en
+1998|Pras, Mýa & Ol' Dirty Bastard|Ghetto Supastar (That Is What You Are)|INT|e|rap
+1998|Robbie Williams|Let Me Entertain You|UK,INT|e|pop
+1998|ATB|9 PM (Till I Come)|INT,DE|e|dance|en
+1998|Bruno Pelletier|Le Temps des cathédrales|FR,QC||chanson
+1998|NTM|Ma Benz|FR|e|rap
+1998|NTM|Laisse pas traîner ton fils|FR|e|rap
+1998|Ärsenik|Boxe avec les mots|FR||rap
+1998|Khaled, Rachid Taha & Faudel|Abdel Kader|FR||monde|xx
+1998|Zazie|Tout le monde|FR||pop
+1998|Louise Attaque|Ton invitation|FR|e|rock
+1998|Tryo|L'Hymne de nos campagnes|FR|e|reggae
+1998|Matmatah|Emma|FR|e|rock
+1998|Gölä|Uf u dervo|CHD||rock
+1998|Shakira|Ciega, sordomuda|LATAM,ES|e|latino
+1998|Jarabe de Palo|Depende|ES,LATAM||rock
+1998|Die Ärzte|Männer sind Schweine|DE,CHD|e|rock
+1998|Oli.P|Flugzeuge im Bauch|DE,CHD||rap
+1999|Red Hot Chili Peppers|Californication|INT|e|rock
+1999|Red Hot Chili Peppers|Scar Tissue|INT|e|rock
+1999|Red Hot Chili Peppers|Otherside|INT|e|rock
+1999|Moby|Why Does My Heart Feel So Bad?|INT|e|dance
+1999|Moby|Porcelain|INT|e|dance
+1999|Christina Aguilera|Genie in a Bottle|INT|e|pop
+1999|Jennifer Lopez|If You Had My Love|INT|e|pop
+1999|Mr. Oizo|Flat Beat|INT,FR|e|dance|xx
+1999|TLC|No Scrubs|INT|e|soul
+1999|Vengaboys|We're Going to Ibiza!|INT,NL||dance
+1999|Bloodhound Gang|The Bad Touch|INT|e|rock
+1999|Eminem|My Name Is|INT|e|rap
+1999|Dr. Dre|Still D.R.E.|INT|e|rap
+1999|Blink-182|All the Small Things|INT|e|rock
+1999|Britney Spears|(You Drive Me) Crazy|INT||pop
+1999|Limp Bizkit|Break Stuff|US,DE,CH||hard|en
+1999|Westlife|Flying Without Wings|UK||pop
+1999|Darude|Sandstorm|INT|e|dance
+1999|Mylène Farmer|L'Âme-stram-gram|FR|e|pop
+1999|Lara Fabian|Adagio|FR,BE,QC|e|pop
+1999|Francis Cabrel|Presque rien|FR|e|chanson
+1999|Saïan Supa Crew|Angela|FR|e|rap
+1999|Matthieu Chedid|Je dis aime|FR|e|rock
+1999|Tina Arena|Aller plus haut|FR|e|pop
+1999|Marc Anthony|I Need to Know|LATAM,US||latino|en
+2000|U2|Beautiful Day|INT|e|rock
+2000|Bon Jovi|It's My Life|INT|e|rock
+2000|Coldplay|Yellow|INT|e|rock
+2000|Linkin Park|In the End|INT|e|hard
+2000|Linkin Park|One Step Closer|INT|e|hard
+2000|Anastacia|I'm Outta Love|INT||soul
+2000|Madonna|Music|INT|e|pop
+2000|Eminem|Stan|INT|e|rap
+2000|Robbie Williams|Rock DJ|INT|e|pop
+2000|Baha Men|Who Let the Dogs Out|INT|e|pop
+2000|*NSYNC|Bye Bye Bye|INT,US|e|pop
+2000|Spiller|Groovejet (If This Ain't Love)|INT|e|dance
+2000|Papa Roach|Last Resort|INT|e|hard
+2000|Limp Bizkit|Rollin' (Air Raid Vehicle)|INT|e|hard
+2000|Shaggy|It Wasn't Me|INT|e|reggae
+2000|Dido|Thank You|INT|e|pop
+2000|Reamonn|Supergirl|DE,CH,BE|e|rock|en
+2000|ATC|Around the World (La La La La La)|INT,DE|e|dance|en
+2000|Wheatus|Teenage Dirtbag|INT|e|rock
+2000|Safri Duo|Played-A-Live (The Bongo Song)|INT|e|dance
+2000|Daniel Lévi|L'Envie d'aimer|FR|e|pop
+2000|Damien Sargue, Philippe d'Avilla & Grégori Baquet|Les Rois du monde|FR|e|pop
+2000|Alizée|Moi... Lolita|FR,INT|e|pop
+2000|Mylène Farmer|Optimistique-moi|FR||pop
+2000|Pierpoljak|Je sais pas jouer|FR|e|reggae
+2000|Henri Salvador|Jardin d'hiver|FR|e|jazz
+2000|Gérald de Palmas|J'en rêve encore|FR|e|pop
+2000|Son by Four|A puro dolor|LATAM||latino
+2000|Eros Ramazzotti|Fuoco nel fuoco|IT,DE,CH||pop|it
+2001|Manu Chao|Me Gustas Tú|INT,FR,ES,LATAM|e|monde|es
+2001|Train|Drops of Jupiter (Tell Me)|INT|e|rock
+2001|Nickelback|How You Remind Me|INT|e|rock
+2001|Alicia Keys|Fallin'|INT|e|soul
+2001|Destiny's Child|Survivor|INT|e|soul
+2001|Mary J. Blige|Family Affair|INT|e|soul
+2001|Daft Punk|Harder, Better, Faster, Stronger|INT,FR|e|dance|en
+2001|System of a Down|Chop Suey!|INT|e|hard
+2001|Travis|Sing|UK,FR,CH||rock|en
+2001|Geri Halliwell|It's Raining Men|INT|e|pop
+2001|Christina Aguilera, Lil' Kim, Mýa & P!nk|Lady Marmalade|INT|e|soul
+2001|Sophie Ellis-Bextor|Murder on the Dancefloor|INT|e|pop
+2001|Eve & Gwen Stefani|Let Me Blow Ya Mind|INT||rap
+2001|P!nk|Get the Party Started|INT|e|pop
+2001|Dido|Here with Me|INT||pop
+2001|Anastacia|Paid My Dues|DE,CH,IT||soul|en
+2001|Garou & Céline Dion|Sous le vent|FR,QC|e|pop
+2001|Zazie|Rue de la paix|FR|e|pop
+2001|Yann Tiersen|Comptine d'un autre été, l'après-midi|FR,INT|e|chanson|xx
+2001|MC Solaar|Hasta la vista|FR|e|rap
+2001|Jean-Jacques Goldman|Ensemble|FR|e|chanson
+2001|L5|Toutes les femmes de ta vie|FR|e|pop
+2001|Natasha St-Pier|Je n'ai que mon âme|FR,QC||pop
+2001|Billy Crawford|Trackin'|FR,CH||pop|en
+2001|Jean-Louis Aubert|Alter ego|FR|e|rock
+2001|Rammstein|Sonne|DE,FR,INT|e|hard|de
+2001|Seeed|Dickes B|DE||reggae
+2002|Coldplay|Clocks|INT|e|rock
+2002|Coldplay|The Scientist|INT|e|rock
+2002|Eminem|Lose Yourself|INT|e|rap
+2002|Norah Jones|Don't Know Why|INT|e|jazz
+2002|Shakira|Underneath Your Clothes|INT,LATAM|e|latino|en
+2002|Robbie Williams|Feel|INT|e|pop
+2002|Red Hot Chili Peppers|By the Way|INT|e|rock
+2002|Red Hot Chili Peppers|Can't Stop|INT|e|rock
+2002|t.A.T.u.|All the Things She Said|INT|e|pop
+2002|Kylie Minogue|Love at First Sight|INT||pop
+2002|Moby|We Are All Made of Stars|INT||dance
+2002|Nelly & Kelly Rowland|Dilemma|INT|e|soul
+2002|Avril Lavigne|Sk8er Boi|INT|e|rock
+2002|Christina Aguilera|Beautiful|INT|e|pop
+2002|Justin Timberlake|Cry Me a River|INT|e|pop
+2002|Elvis Presley & JXL|A Little Less Conversation|INT|e|dance
+2002|In-Grid|Tu es foutu|INT,FR,IT|e|dance
+2002|Vanessa Carlton|A Thousand Miles|INT|e|pop
+2002|Panjabi MC|Mundian To Bach Ke|INT,DE|e|monde|xx
+2002|Benny Benassi|Satisfaction|INT|e|dance
+2002|The Darkness|I Believe in a Thing Called Love|UK,INT|e|rock
+2002|Renaud & Axelle Red|Manhattan-Kaboul|FR,BE|e|chanson
+2002|Renaud|Docteur Renaud, Mister Renard|FR|e|chanson
+2002|Vincent Delerm|Fanny Ardant et moi|FR||chanson
+2002|Johnny Hallyday|Marie|FR|e|rock
+2002|Natasha St-Pier|Tu trouveras|FR,QC|e|pop
+2002|Leslie|Je suis et je resterai|FR||soul
+2002|Plüsch|Heimweh|CHD||rock
+2002|Diego Torres|Color esperanza|LATAM,ES||latino
+2002|Herbert Grönemeyer|Mensch|DE,CHD||pop
+2002|Herbert Grönemeyer|Der Weg|DE,CHD||pop
+2003|The White Stripes|Seven Nation Army|INT|e|rock
+2003|Sean Paul|Get Busy|INT|e|reggae
+2003|50 Cent|In da Club|INT|e|rap
+2003|Linkin Park|Numb|INT|e|hard
+2003|Dido|White Flag|INT|e|pop
+2003|Muse|Time Is Running Out|INT,FR|e|rock|en
+2003|Britney Spears|Toxic|INT|e|pop
+2003|Nickelback|Someday|INT||rock
+2003|Kevin Lyttle|Turn Me On|INT|e|reggae
+2003|Tryo|Désolé pour hier soir|FR|e|reggae
+2003|Mickey 3D|Respire|FR|e|rock
+2003|Les Wampas|Manu Chao|FR|e|rock
+2003|Carla Bruni|Quelqu'un m'a dit|FR,IT|e|chanson
+2003|Florent Pagny|Ma liberté de penser|FR|e|chanson
+2003|Diam's|DJ|FR|e|rap
+2003|M|Qui de nous deux|FR|e|rock
+2003|Wir sind Helden|Guten Tag|DE||rock
+2004|Maroon 5|She Will Be Loved|INT|e|pop
+2004|Franz Ferdinand|Take Me Out|INT|e|rock
+2004|Anastacia|Left Outside Alone|INT|e|rock
+2004|Eric Prydz|Call on Me|INT|e|dance
+2004|Green Day|American Idiot|INT|e|rock
+2004|U2|Vertigo|INT|e|rock
+2004|Gwen Stefani|What You Waiting For?|INT|e|pop
+2004|Rammstein|Amerika|DE,FR,CH|e|hard|de
+2004|Alicia Keys|If I Ain't Got You|INT|e|soul
+2004|Snoop Dogg|Drop It Like It's Hot|INT|e|rap
+2004|Keane|Somewhere Only We Know|INT|e|rock
+2004|Akon|Lonely|INT|e|soul
+2004|Silbermond|Symphonie|DE,CHD||rock
+2004|Green Day|Wake Me Up When September Ends|INT|e|rock
+2004|Calogero & Passi|Face à la mer|FR|e|pop
+2004|Nâdiya|Parle-moi|FR||soul
+2004|Calogero|Si seulement je pouvais lui manquer|FR|e|pop
+2004|Emma Daumas|Tu seras|FR||pop
+2005|Madonna|Hung Up|INT|e|pop
+2005|Coldplay|Fix You|INT|e|rock
+2005|Daniel Powter|Bad Day|INT|e|pop
+2005|Pussycat Dolls|Don't Cha|INT|e|pop
+2005|Rihanna|Pon de Replay|INT|e|soul
+2005|The Black Eyed Peas|My Humps|INT||rap
+2005|System of a Down|B.Y.O.B.|INT||hard
+2005|James Blunt|Goodbye My Lover|INT|e|pop
+2005|KT Tunstall|Suddenly I See|INT|e|rock
+2005|Sugababes|Push the Button|INT||pop
+2005|Katie Melua|Nine Million Bicycles|UK,DE,CH,FR|e|pop|en
+2005|Crazy Frog|Axel F|INT|e|dance
+2005|The Fray|How to Save a Life|INT|e|rock
+2005|Louise Attaque|Si l'on marchait jusqu'à demain|FR||rock
+2005|Camille|Ta douleur|FR|e|chanson
+2005|Ilona Mitrecey|Un monde parfait|FR|e|dance
+2005|Booba|Boulbi|FR|e|rap
+2005|Amel Bent|Le Droit à l'erreur|FR|e|soul
+2005|Olivia Ruiz|La Femme chocolat|FR|e|chanson
+2005|Xavier Naidoo|Dieser Weg|DE,CHD||soul
+2006|Snow Patrol|Chasing Cars|INT|e|rock
+2006|Muse|Starlight|INT,FR|e|rock|en
+2006|Scissor Sisters|I Don't Feel Like Dancin'|INT|e|disco
+2006|Justin Timberlake|SexyBack|INT|e|pop
+2006|Red Hot Chili Peppers|Dani California|INT|e|rock
+2006|Red Hot Chili Peppers|Snow (Hey Oh)|INT|e|rock
+2006|Nelly Furtado|Say It Right|INT|e|pop
+2006|Beyoncé|Irreplaceable|INT||soul
+2006|Akon|Smack That|INT|e|rap
+2006|Amy Winehouse|Back to Black|INT|e|soul
+2006|Amy Winehouse|You Know I'm No Good|INT|e|soul
+2006|P!nk|Who Knew|INT||pop
+2006|My Chemical Romance|Welcome to the Black Parade|INT|e|rock
+2006|Fedde Le Grand|Put Your Hands Up for Detroit|INT,NL||dance
+2006|Silbermond|Das Beste|DE,CHD||rock
+2006|Plain White T's|Hey There Delilah|INT|e|rock
+2006|Anaïs|Mon cœur, mon amour|FR|e|chanson
+2006|Grand Corps Malade|Saint-Denis|FR||rap
+2006|Faf Larage|Pas le temps|FR|e|rap
+2006|Diam's|Jeune demoiselle|FR|e|rap
+2006|Nâdiya|Tous ces mots|FR||soul
+2006|Fatal Bazooka|Fous ta cagoule|FR,CH,BE|e|rap
+2006|Emmanuel Moire|Le Sourire|FR||pop
+2006|Yannick Noah|Destination ailleurs|FR||monde
+2006|Renan Luce|La Lettre|FR|e|chanson
+2006|Renan Luce|Les Voisines|FR|e|chanson
+2006|Abd al Malik|Gibraltar|FR||rap
+2006|Julieta Venegas|Limón y sal|LATAM,ES|e|pop
+2006|Maná|Labios compartidos|LATAM,ES|e|rock
+2007|Timbaland & OneRepublic|Apologize|INT|e|pop
+2007|Avril Lavigne|Girlfriend|INT|e|rock
+2007|Linkin Park|What I've Done|INT|e|hard
+2007|Foo Fighters|The Pretender|INT|e|rock
+2007|Rihanna|Don't Stop the Music|INT|e|soul
+2007|Alicia Keys|No One|INT|e|soul
+2007|Justice|D.A.N.C.E.|FR,INT|e|dance|en
+2007|Mika|Relax, Take It Easy|INT,FR|e|pop|en
+2007|Feist|1234|INT||pop
+2007|Kanye West|Stronger|INT|e|rap
+2007|MGMT|Kids|INT|e|rock
+2007|Colbie Caillat|Bubbly|INT||pop
+2007|Sean Kingston|Beautiful Girls|INT|e|soul
+2007|The Ting Tings|That's Not My Name|INT|e|pop
+2007|Amy Macdonald|This Is the Life|INT,CH,DE|e|rock|en
+2007|Yannick Noah|Aux arbres citoyens|FR|e|monde
+2007|Christophe Maé|Parce qu'on sait jamais|FR||pop
+2007|BB Brunes|Dis-moi|FR|e|rock
+2007|Vanessa Paradis|Divine Idylle|FR|e|pop
+2007|Zazie|Je suis un homme|FR|e|pop
+2007|Kenza Farah|Je me bats|FR||soul
+2007|Koxie|Garçon|FR|e|rap
+2007|Thomas Dutronc|J'aime plus Paris|FR|e|chanson
+2007|Juanes|Me enamora|LATAM,ES||latino
+2008|Beyoncé|Single Ladies (Put a Ring on It)|INT|e|soul
+2008|Beyoncé|If I Were a Boy|INT|e|soul
+2008|Beyoncé|Halo|INT|e|soul
+2008|Lady Gaga|Just Dance|INT|e|pop
+2008|Kings of Leon|Sex on Fire|INT|e|rock
+2008|Kings of Leon|Use Somebody|INT|e|rock
+2008|Katy Perry|Hot n Cold|INT|e|pop
+2008|MGMT|Electric Feel|INT|e|rock
+2008|Jason Mraz|I'm Yours|INT|e|folk
+2008|Kid Cudi|Day 'n' Nite|INT|e|rap
+2008|Adele|Chasing Pavements|INT|e|pop
+2008|P!nk|So What|INT|e|pop
+2008|Britney Spears|Womanizer|INT|e|pop
+2008|Rihanna|Disturbia|INT|e|soul
+2008|Milow|Ayo Technology|BE,DE,CH,FR|e|folk|en
+2008|Gabriella Cilmi|Sweet About Me|INT||pop
+2008|Christophe Maé|Belle demoiselle|FR|e|pop
+2008|Sheryfa Luna|Il avait les mots|FR|e|soul
+2008|Francis Cabrel|La Robe et l'Échelle|FR||chanson
+2008|Yael Naim|New Soul|FR,INT|e|folk|en
+2008|Zaho|C'est chelou|FR|e|soul
+2008|Julien Doré|Les limites|FR|e|pop
+2008|Orelsan|Changement|FR||rap
+2008|Bligg|Rosalie|CHD||rap
+2008|Rosenstolz|Gib mir Sonne|DE,CHD||pop
+2009|Lady Gaga|Bad Romance|INT|e|pop
+2009|Lady Gaga|Paparazzi|INT|e|pop
+2009|Kesha|TiK ToK|INT|e|pop
+2009|Muse|Uprising|INT|e|rock
+2009|David Guetta & Akon|Sexy Bitch|INT,FR|e|dance|en
+2009|Jay-Z & Alicia Keys|Empire State of Mind|INT|e|rap
+2009|Owl City|Fireflies|INT|e|pop
+2009|The xx|Intro|INT||pop
+2009|Mumford & Sons|Little Lion Man|INT|e|folk
+2009|Train|Hey, Soul Sister|INT|e|rock
+2009|Miley Cyrus|Party in the U.S.A.|INT|e|pop
+2009|Edward Maya & Vika Jigulina|Stereo Love|INT|e|dance
+2009|Taylor Swift|You Belong with Me|INT|e|pop
+2009|Rammstein|Pussy|DE,CH||hard
+2009|Helmut Fritz|Ça m'énerve|FR,CH,BE|e|dance
+2009|Pony Pony Run Run|Hey You|FR|e|pop|en
+2009|Cœur de pirate & Julien Doré|Pour un infidèle|FR,QC|e|pop
+2009|Jena Lee|J'aimerais tellement|FR|e|pop
+2009|Silbermond|Irgendwas bleibt|DE,CHD||rock
+2010|Rihanna|Rude Boy|INT|e|soul
+2010|Adele|Rolling in the Deep|INT|e|pop
+2010|Eminem & Rihanna|Love the Way You Lie|INT|e|rap
+2010|Katy Perry|Firework|INT|e|pop
+2010|Katy Perry & Snoop Dogg|California Gurls|INT|e|pop
+2010|Bruno Mars|Grenade|INT|e|pop
+2010|Yolanda Be Cool & DCUP|We No Speak Americano|INT||dance
+2010|Rihanna|Only Girl (In the World)|INT|e|soul
+2010|Duck Sauce|Barbra Streisand|INT|e|dance
+2010|Martin Solveig & Dragonette|Hello|INT,FR|e|dance|en
+2010|Swedish House Mafia|One (Your Name)|INT||dance
+2010|Hurts|Wonderful Life|DE,CH,UK|e|pop|en
+2010|Unheilig|Geboren um zu leben|DE,CHD||rock
+2010|K'NAAN|Wavin' Flag|INT|e|rap
+2010|CeeLo Green|Forget You|INT||soul
+2010|Foster the People|Pumped Up Kicks|INT|e|rock
+2010|Ben l'Oncle Soul|Soulman|FR,BE,CH|e|soul|en
+2010|Christina Perri|Jar of Hearts|INT||pop
+2010|Christophe Maé|Dingue, dingue, dingue|FR|e|pop
+2010|Yannick Noah|Angela|FR|e|monde
+2010|Colonel Reyel|Celui|FR|e|reggae
+2010|Joyce Jonathan|Je ne sais pas|FR|e|pop
+2010|René la Taupe|Mignon Mignon|FR||dance
+2010|Camélia Jordana|Non non non (écouter Barbara)|FR|e|chanson
+2010|Nolwenn Leroy|Tri Martolod|FR|e|folk|xx
+2010|Sexion d'Assaut|Wati by Night|FR||rap
+2010|M. Pokora|Juste une photo de toi|FR|e|pop
+2010|Kavinsky|Nightcall|FR,INT|e|dance|en
+2010|Shakira|Loca|INT,LATAM,ES||latino
+2011|Rihanna & Calvin Harris|We Found Love|INT|e|dance
+2011|Adele|Set Fire to the Rain|INT|e|pop
+2011|Coldplay|Paradise|INT|e|rock
+2011|Jennifer Lopez & Pitbull|On the Floor|INT|e|dance
+2011|Maroon 5|Moves Like Jagger|INT|e|pop
+2011|Avicii|Levels|INT|e|dance
+2011|Lana Del Rey|Video Games|INT|e|pop
+2011|M83|Midnight City|INT,FR|e|dance|en
+2011|Beyoncé|Run the World (Girls)|INT|e|soul
+2011|Jessie J|Price Tag|INT|e|pop
+2011|Lady Gaga|Born This Way|INT|e|pop
+2011|Pitbull|Give Me Everything|INT|e|dance
+2011|Of Monsters and Men|Little Talks|INT|e|folk
+2011|Christina Perri|A Thousand Years|INT|e|pop
+2011|Alexandra Stan|Mr. Saxobeat|INT|e|dance
+2011|Bruno Mars|The Lazy Song|INT|e|pop
+2011|One Direction|What Makes You Beautiful|INT|e|pop
+2011|Tim Bendzko|Nur noch kurz die Welt retten|DE,CHD||pop
+2011|Fun.|We Are Young|INT|e|pop
+2011|Lykke Li|I Follow Rivers|INT,FR,DE|e|pop|en
+2011|Lana Del Rey|Born to Die|INT|e|pop
+2011|Cro|Easy|DE,CHD||rap
+2011|Macklemore & Ryan Lewis|Can't Hold Us|INT|e|rap
+2011|Inna Modja|French Cancan|FR|e|pop
+2011|Zaz|La Fée|FR||chanson
+2011|Magic System|Chérie Coco|FR||monde
+2011|Colonel Reyel|Aurélie|FR|e|reggae
+2011|Keen'V|J'aimerais trop|FR||monde
+2011|Orelsan|La Terre est ronde|FR|e|rap
+2011|Shaka Ponk|My Name Is Stain|FR||rock|en
+2011|Irma|I Know|FR|e|folk|en
+2011|Brigitte|Battez-vous|FR||pop
+2011|Vanessa Paradis & Matthieu Chedid|La Seine|FR|e|pop
+2012|Marteria|Lila Wolken|DE,CHD||rap
+2012|Adele|Skyfall|INT|e|pop
+2012|Rihanna|Diamonds|INT|e|soul
+2012|Imagine Dragons|Radioactive|INT|e|rock
+2012|The Lumineers|Ho Hey|INT|e|folk
+2012|Bruno Mars|Locked Out of Heaven|INT|e|pop
+2012|Icona Pop|I Love It|INT|e|dance
+2012|Swedish House Mafia|Don't You Worry Child|INT|e|dance
+2012|Asaf Avidan|One Day / Reckoning Song (Wankelmut Remix)|INT,FR,DE|e|dance|en
+2012|will.i.am & Britney Spears|Scream & Shout|INT|e|dance
+2012|Alicia Keys|Girl on Fire|INT|e|soul
+2012|Loreen|Euphoria|INT|e|dance
+2012|Taylor Swift|I Knew You Were Trouble|INT|e|pop
+2012|Lana Del Rey|Summertime Sadness|INT|e|pop
+2012|Passenger|Let Her Go|INT|e|folk
+2012|James Arthur|Impossible|UK,DE,CH||pop|en
+2012|Khaled|C'est la vie|FR,INT|e|monde
+2012|Lou Doillon|I.C.U.|FR||folk|en
+2012|Sexion d'Assaut|Ma direction|FR|e|rap
+2012|C2C|Down the Road|FR|e|dance|en
+2012|Youssoupha|On se connaît|FR|e|rap
+2012|Woodkid|Run Boy Run|FR,INT|e|pop|en
+2013|Bastille|Pompeii|INT|e|rock
+2013|John Legend|All of Me|INT|e|soul
+2013|Lorde|Royals|INT|e|pop
+2013|Arctic Monkeys|Do I Wanna Know?|INT|e|rock
+2013|Robin Thicke|Blurred Lines|INT|e|soul
+2013|Katy Perry|Roar|INT|e|pop
+2013|Miley Cyrus|Wrecking Ball|INT|e|pop
+2013|Avicii|Hey Brother|INT|e|dance
+2013|Imagine Dragons|Demons|INT|e|rock
+2013|Hozier|Take Me to Church|INT|e|rock
+2013|OneRepublic|Counting Stars|INT|e|pop
+2013|Ylvis|The Fox (What Does the Fox Say?)|INT|e|pop
+2013|Idina Menzel|Let It Go|INT|e|pop
+2013|Ellie Goulding|Burn|INT||pop
+2013|Eminem & Rihanna|The Monster|INT|e|rap
+2013|Milky Chance|Stolen Dance|INT,DE|e|folk|en
+2013|Naughty Boy & Sam Smith|La La La|INT|e|pop
+2013|George Ezra|Budapest|INT|e|folk
+2013|Katy Perry|Dark Horse|INT|e|pop
+2013|Vance Joy|Riptide|INT|e|folk
+2013|MAGIC!|Rude|INT|e|reggae
+2013|Mr. Probz|Waves|INT,NL|e|dance
+2013|Maître Gims|J'me tire|FR|e|rap
+2013|Keen'V|La vie du bon côté|FR||monde
+2013|Christophe Maé|Tombé sous le charme|FR||pop
+2013|Vitaa & Maître Gims|Game Over|FR|e|soul
+2013|Julien Doré|Paris-Seychelles|FR|e|pop
+2013|Florent Pagny|Vieillir avec toi|FR|e|chanson
+2013|Marc Anthony|Vivir mi vida|LATAM,ES,INT|e|latino
+2013|Revolverheld|Ich lass für dich das Licht an|DE,CHD||rock
+2014|Sia|Chandelier|INT|e|pop
+2014|Sam Smith|Stay with Me|INT|e|soul
+2014|Meghan Trainor|All About That Bass|INT|e|pop
+2014|Coldplay|A Sky Full of Stars|INT|e|rock
+2014|Ariana Grande|Problem|INT||pop
+2014|Taylor Swift|Blank Space|INT|e|pop
+2014|Clean Bandit|Rather Be|INT|e|dance
+2014|The Avener|Fade Out Lines|FR,INT|e|dance|en
+2014|Kygo|Firestone|INT|e|dance
+2014|Alizée|Blonde|FR||pop
+2014|Calogero|Un jour au mauvais endroit|FR|e|pop
+2014|Indila|Tourner dans le vide|FR,INT|e|pop
+2014|Christine and the Queens|Christine|FR|e|pop
+2014|Kendji Girac|Color Gitano|FR|e|latino
+2014|Black M|Mme Pavoshko|FR||rap
+2014|Louane|Avenir|FR|e|pop
+2014|Louane|Je vole|FR|e|chanson
+2014|Vianney|Pas là|FR|e|pop
+2014|Marina Kaye|Homeless|FR|e|pop|en
+2014|Prince Royce|Darte un beso|LATAM||latino
+2014|Mark Forster|Au revoir|DE,CHD|e|pop
+2015|Hozier|Someone New|UK||rock
+2015|OMI|Cheerleader|INT|e|reggae
+2015|Justin Bieber|Love Yourself|INT|e|pop
+2015|Major Lazer|Light It Up|INT||dance
+2015|Ellie Goulding|Love Me like You Do|INT|e|pop
+2015|Adele|When We Were Young|INT|e|pop
+2015|Drake|Hotline Bling|INT|e|rap
+2015|Kygo|Stole the Show|INT|e|dance
+2015|Lukas Graham|7 Years|INT|e|pop
+2015|Maroon 5|Sugar|INT|e|pop
+2015|Coldplay|Adventure of a Lifetime|INT|e|rock
+2015|Coldplay|Hymn for the Weekend|INT|e|rock
+2015|Twenty One Pilots|Stressed Out|INT|e|rock
+2015|Felix Jaehn|Ain't Nobody (Loves Me Better)|INT,DE|e|dance|en
+2015|Imany|Don't Be So Shy (Filatov & Karas Remix)|FR,DE,CH|e|dance|en
+2015|Sido & Andreas Bourani|Astronaut|DE,CHD|e|rap
+2015|Mike Posner|I Took a Pill in Ibiza (Seeb Remix)|INT|e|dance
+2015|Zara Larsson|Lush Life|INT|e|pop
+2015|Jain|Makeba|FR,INT|e|monde|en
+2015|Jain|Come|FR,CH,BE||pop|en
+2015|DNCE|Cake by the Ocean|INT|e|pop
+2015|Feder|Goodbye|FR,CH||dance|en
+2015|Booba|92i Veyron|FR||rap
+2015|Nekfeu|On verra|FR|e|rap
+2015|Kendji Girac|Conmigo|FR|e|latino
+2015|Maître Gims|Sapés comme jamais|FR|e|rap
+2015|Fréro Delavega|Ton visage|FR|e|folk
+2015|PNL|Le monde ou rien|FR|e|rap
+2015|Petit Biscuit|Sunset Lover|FR,INT|e|dance|en
+2015|Nicky Jam & Enrique Iglesias|El perdón|LATAM,ES,INT||latino
+2015|Maluma|Borró cassette|LATAM||latino
+2015|Il Volo|Grande amore|IT,INT|e|chanson
+2015|Namika|Lieblingsmensch|DE,CHD||pop
+2015|Robin Schulz|Sugar|INT,DE|e|dance|en
+2016|Rag'n'Bone Man|Human|INT|e|soul
+2016|Rihanna|Work|INT|e|soul
+2016|Beyoncé|Formation|INT||soul
+2016|Bruno Mars|24K Magic|INT|e|soul
+2016|The Weeknd|Starboy|INT|e|soul
+2016|Clean Bandit|Rockabye|INT|e|dance
+2016|Shawn Mendes|Treat You Better|INT|e|pop
+2016|Twenty One Pilots|Heathens|INT|e|rock
+2016|Calvin Harris|This Is What You Came For|INT|e|dance
+2016|Kungs|This Girl|INT,FR|e|dance|en
+2016|Alice Merton|No Roots|INT,DE|e|pop|en
+2016|Ofenbach|Be Mine|FR,DE,CH||dance|en
+2016|MHD|A Kele Nta|FR|e|rap
+2016|PNL|DA|FR|e|rap
+2016|Soprano|En feu|FR|e|rap
+2016|M. Pokora|Cette année-là|FR||pop
+2016|Christophe Maé|Il est où le bonheur|FR|e|pop
+2016|Julien Doré|Le lac|FR|e|pop
+2016|Renaud|Toujours debout|FR|e|chanson
+2016|Damso|Bruxelles vie|FR,BE|e|rap
+2016|Imany|Silver Lining (Clap Your Hands)|FR||soul|en
+2016|Soprano|Mon précieux|FR|e|rap
+2016|Carlos Vives & Shakira|La bicicleta|LATAM,ES,INT|e|latino
+2016|Shakira & Maluma|Chantaje|LATAM,ES,INT|e|latino
+2016|CNCO|Reggaetón lento (Bailemos)|LATAM,ES|e|latino
+2016|Wincent Weiss|Musik sein|DE,CHD||pop
+2017|Imagine Dragons|Thunder|INT|e|rock
+2017|Ed Sheeran|Perfect|INT|e|pop
+2017|Ed Sheeran|Castle on the Hill|INT|e|pop
+2017|Camila Cabello|Havana|INT|e|latino
+2017|Portugal. The Man|Feel It Still|INT|e|rock
+2017|Kendrick Lamar|HUMBLE.|INT|e|rap
+2017|Post Malone|Rockstar|INT|e|rap
+2017|Charlie Puth|Attention|INT||pop
+2017|Sam Smith|Too Good at Goodbyes|INT||soul
+2017|P!nk|What About Us|INT||pop
+2017|Shawn Mendes|There's Nothing Holdin' Me Back|INT|e|pop
+2017|Dynoro & Gigi D'Agostino|In My Mind|INT,DE|e|dance|en
+2017|Tom Walker|Leave a Light On|UK,FR,CH||soul|en
+2017|Louane|On était beau|FR||pop
+2017|Damso|Macarena|FR,BE|e|rap
+2017|Niska|Réseaux|FR|e|rap
+2017|Eddy de Pretto|Kid|FR|e|rap
+2017|Orelsan|Tout va bien|FR|e|rap
+2017|Claudio Capéo|Riche|FR||chanson
+2017|Vianney|Dumbo|FR|e|pop
+2017|Indochine|La vie est belle|FR|e|rock
+2017|Trois Cafés Gourmands|À nos souvenirs|FR|e|chanson
+2017|Julien Doré|Coco Câline|FR|e|pop
+2017|Maluma|Felices los 4|LATAM,ES|e|latino
+2017|Nio García, Casper Mágico & Bad Bunny|Te boté (Remix)|LATAM,ES|e|latino
+2017|Bausa|Was du Liebe nennst|DE,CHD||rap
+2018|Childish Gambino|This Is America|INT|e|rap
+2018|Drake|God's Plan|INT|e|rap
+2018|Ariana Grande|thank u, next|INT|e|pop
+2018|George Ezra|Shotgun|INT|e|folk
+2018|Maroon 5|Girls Like You|INT|e|pop
+2018|Namika|Je ne parle pas français|DE,CHD||pop
+2018|Netta|Toy|INT||pop
+2018|Marshmello|Happier|INT|e|dance
+2018|Jax Jones & Years & Years|Play|UK||dance
+2018|Lartiste & Caroliina|Mafiosa|FR|e|rap
+2018|Naestro, Maître Gims, Vitaa, Dadju & Slimane|Bella ciao|FR|e|pop
+2018|Calogero|Voler de nuit|FR||pop
+2018|Dadju|Bob Marley|FR|e|soul
+2018|Therapie TAXI|Hit sale|FR|e|pop
+2018|Orelsan & Stromae|La pluie|FR,BE|e|rap
+2018|Columbine|Pierre, feuille, papier, ciseaux|FR||rap
+2018|Lomepal|Trop beau|FR|e|rap
+2018|Damso|Smog|FR,BE||rap
+2018|Kendji Girac|Pour oublier|FR|e|pop
+2018|Jenifer|Notre idylle|FR|e|pop
+2018|Hoshi|Ta marinière|FR|e|pop
+2018|Pedro Capó|Calma|LATAM,ES|e|latino
+2019|Ariana Grande|7 rings|INT|e|pop
+2019|Billie Eilish|everything i wanted|INT||pop
+2019|Harry Styles|Watermelon Sugar|INT|e|pop
+2019|Dua Lipa|Don't Start Now|INT|e|pop
+2019|Maroon 5|Memories|INT|e|pop
+2019|Regard|Ride It|INT||dance
+2019|SAINt JHN|Roses (Imanbek Remix)|INT|e|dance
+2019|Mabel|Don't Call Me Up|UK,DE||pop|en
+2019|Capital Bra|Cherry Lady|DE,CHD||rap
+2019|Topic & A7S|Breaking Me|INT,DE||dance|en
+2019|Eva|On fleek|FR||pop
+2019|Boulevard des Airs|Allez reste|FR|e|pop
+2019|Ninho|Goutte d'eau|FR|e|rap
+2019|Ninho|La vie qu'on mène|FR|e|rap
+2019|Nekfeu|Alunissons|FR||rap
+2019|Suzane|SLT|FR||pop
+2019|Gims & Maluma|Hola Señorita|FR|e|latino
+2019|Clara Luciani|Nue|FR||pop
+2019|Koba LaD|RR 9.1|FR||rap
+2019|Vald|Journal perso II|FR||rap
+2019|ROSALÍA & J Balvin|Con altura|ES,LATAM|e|latino
+2019|Karol G & Nicki Minaj|Tusa|LATAM,ES|e|latino
+2019|Mahmood|Soldi|IT,INT|e|rap
+2020|Miley Cyrus|Midnight Sky|INT|e|pop
+2020|Jason Derulo & Jawsh 685|Savage Love|INT|e|pop
+2020|The Weeknd|Save Your Tears|INT|e|pop
+2020|Lady Gaga & Ariana Grande|Rain on Me|INT|e|pop
+2020|Joel Corry|Head & Heart|UK,DE,INT||dance|en
+2020|Doja Cat|Say So|INT|e|pop
+2020|Jul|Bande organisée|FR|e|rap
+2020|Grand Corps Malade & Camille Lellouche|Mais je t'aime|FR|e|chanson
+2020|Vianney|Beau-papa|FR|e|pop
+2020|Benjamin Biolay|Comment est ta peine ?|FR|e|chanson
+2020|Wejdene|Anissa|FR|e|soul
+2020|Kendji Girac|Habibi|FR||latino
+2020|Hatik|Angela|FR|e|rap
+2020|Aya Nakamura|Jolie nana|FR|e|soul
+2020|Dua Lipa & Angèle|Fever|INT,FR,BE||pop|en
+2020|Barbara Pravi|Voilà|FR,INT|e|chanson
+2020|Amir|On verra bien|FR||pop
+2020|Grand Corps Malade & Louane|Derrière le brouillard|FR||chanson
+2020|C. Tangana|Tú me dejaste de querer|ES|e|latino
+2021|Olivia Rodrigo|good 4 u|INT|e|rock
+2021|Elton John & Dua Lipa|Cold Heart (PNAU Remix)|INT|e|dance
+2021|Måneskin|I Wanna Be Your Slave|INT,IT||rock|en
+2021|Adele|Easy on Me|INT|e|pop
+2021|Ed Sheeran|Shivers|INT|e|pop
+2021|Doja Cat & SZA|Kiss Me More|INT||pop
+2021|ABBA|I Still Have Faith in You|INT||pop
+2021|GAYLE|abcdefu|INT|e|pop
+2021|Clara Luciani|Le reste|FR|e|pop
+2021|Clara Luciani|Respire encore|FR|e|pop
+2021|Orelsan|Jour meilleur|FR|e|rap
+2021|Orelsan|L'odeur de l'essence|FR|e|rap
+2021|Angèle|Bruxelles je t'aime|BE,FR|e|pop
+2021|Angèle|Libre|BE,FR||pop
+2021|Naps|La kiffance|FR|e|rap
+2021|Lujipeka|Pas à ma place|FR||rap
+2021|Bigflo & Oli|Coup de vieux|FR||rap
+2021|Kungs|Never Going Home|FR,INT|e|dance|en
+2021|Ninho|Jefe|FR|e|rap
+2021|Rauw Alejandro|Todo de ti|LATAM,ES|e|latino
+2022|Sam Smith & Kim Petras|Unholy|INT|e|pop
+2022|David Guetta & Bebe Rexha|I'm Good (Blue)|INT|e|dance
+2022|Lizzo|About Damn Time|INT|e|disco
+2022|OneRepublic|I Ain't Worried|INT|e|pop
+2022|Beyoncé|CUFF IT|INT||soul
+2022|Kalush Orchestra|Stefania|INT||rap
+2022|DJ Robin & Schürze|Layla|DE,CHD|e|dance
+2022|Soolking|Suavemente|FR|e|rap
+2022|Gazo|Die|FR|e|rap
+2022|Tiakola|Meuda|FR|e|rap
+2022|Louane|Secret|FR||pop
+2022|Mentissa|Et bam|FR,BE|e|pop
+2022|Orelsan|La quête|FR|e|rap
+2022|Bad Bunny|Me porto bonito|LATAM,ES|e|latino
+2022|Quevedo & Bizarrap|Quevedo: Bzrp Music Sessions, Vol. 52|ES,LATAM,INT|e|latino
+2022|Karol G|Provenza|LATAM,ES|e|latino
+2023|Billie Eilish|What Was I Made For?|INT|e|pop
+2023|Jung Kook|Seven|INT||pop
+2023|Käärijä|Cha Cha Cha|INT||dance
+2023|Kylie Minogue|Padam Padam|UK,INT||dance
+2023|Teddy Swims|Lose Control|INT|e|soul
+2023|Werenoi|Laboratoire|FR|e|rap
+2023|Vianney & Kendji Girac|Le feu|FR|e|pop
+2023|La Zarra|Évidemment|FR|e|chanson
+2023|Gims|Spider|FR|e|rap
+2023|Yamê|Bécane|FR|e|rap
+2023|Charlotte Cardin|Feel Good|QC,FR||pop|en
+2024|Hozier|Too Sweet|INT|e|rock
+2024|Artemas|i like the way you kiss me|INT|e|pop
+2024|Shaboozey|A Bar Song (Tipsy)|INT|e|folk
+2024|Sabrina Carpenter|Please Please Please|INT|e|pop
+2024|Gigi Perez|Sailor Song|INT||folk
+2024|Lola Young|Messy|INT|e|pop
+2024|Billie Eilish|WILDFLOWER|INT||pop
+2024|Pierre Garnier|Ceux qu'on était|FR|e|pop
+2024|Pierre Garnier|Nous on sait|FR||pop
+2024|Helena|Mauvais garçon|BE,FR|e|pop
+2024|Gims|Ciel|FR|e|rap
+2024|Gazo & Tiakola|Notre Dame|FR|e|rap
+2024|Theodora|Kongolese sous BBL|FR|e|pop
+2025|HUNTR/X|Golden|INT|e|pop
+2025|JJ|Wasted Love|INT||pop
+2025|Disiz & Theodora|melodrama|FR|e|pop
+# ajout 26.12.2026 (2) : tubes des classements annuels USA et UK 1959-2025, n° 1 latinos, reggae ; popularité Deezer
+1959|Bobby Darin|Beyond the Sea|INT|e|jazz
+1959|Paul Anka|Put Your Head on My Shoulder|US|e|retro
+1960|Brenda Lee|I'm Sorry|US|e|retro
+1960|Sam Cooke|Wonderful World|INT|e|soul
+1961|Carla Thomas|Gee Whiz (Look at His Eyes)|US,INT|e|soul
+1961|Chubby Checker|Let's Twist Again|INT|e|retro
+1961|Dion|The Wanderer|INT||retro
+1961|The Paris Sisters|I Love How You Love Me|US|e|retro
+1962|Booker T. & the M.G.'s|Green Onions|INT|e|retro
+1962|Brenda Lee|Rockin' Around the Christmas Tree|INT|e|retro
+1962|Little Eva|The Loco-Motion|INT||soul
+1962|Ray Charles|I Can't Stop Loving You|INT||soul
+1962|Skeeter Davis|The End of the World|US|e|retro
+1962|The Four Seasons|Sherry|INT||soul
+1963|Bobby Vinton|Blue Velvet|INT||retro
+1963|Elvis Presley|(You're the) Devil in Disguise|INT|e|retro
+1963|Gerry and the Pacemakers|You'll Never Walk Alone|UK|e|retro
+1963|Johnny Cash|Ring of Fire|US|e|retro
+1963|Lesley Gore|You Don't Own Me|US|e|pop
+1963|Lesley Gore|It's My Party|INT||retro
+1963|Roy Orbison|In Dreams|INT||retro
+1963|The Beach Boys|Surfin' U.S.A.|US|e|pop
+1963|The Beatles|Twist and Shout|US|e|rock
+1963|The Surfaris|Wipe Out|INT||retro
+1963|Tito Puente|Oye cómo va|LATAM||latino
+1964|Dean Martin|Everybody Loves Somebody|US|e|pop
+1964|Dionne Warwick|Walk On By|INT|e|pop
+1964|Louis Armstrong|Hello, Dolly!|INT||jazz
+1964|Mary Wells|My Guy|INT||soul
+1964|Petula Clark|Downtown|INT|e|pop
+1964|Stan Getz & Astrud Gilberto|The Girl from Ipanema|US|e|jazz
+1964|The Beach Boys|I Get Around|INT|e|pop
+1964|The Beatles|Can't Buy Me Love|INT|e|rock
+1964|The Kinks|All Day and All of the Night|INT|e|rock
+1964|The Righteous Brothers|You've Lost That Lovin' Feelin'|INT||pop
+1964|The Supremes|Baby Love|INT|e|soul
+1964|The Supremes|Where Did Our Love Go|INT||soul
+1964|The Temptations|My Girl|INT|e|soul
+1965|Four Tops|I Can't Help Myself (Sugar Pie Honey Bunch)|INT|e|soul
+1965|Jackie DeShannon|What the World Needs Now Is Love|US|e|pop
+1965|The Beach Boys|Barbara Ann|INT||pop
+1965|The Who|My Generation|UK|e|rock
+1966|Bobby Darin|If I Were a Carpenter|INT||pop
+1966|Bobby Hebb|Sunny|US,INT|e|soul
+1966|Chris Montez|The More I See You|INT||pop
+1966|Four Tops|Reach Out I'll Be There|INT|e|soul
+1966|The Beach Boys|God Only Knows|UK|e|pop
+1966|The Easybeats|Friday on My Mind|INT||rock
+1966|The Isley Brothers|This Old Heart of Mine|INT|e|soul
+1966|The Kinks|Sunny Afternoon|UK|e|rock
+1966|The Lovin' Spoonful|Daydream|INT|e|rock
+1966|The Lovin' Spoonful|Summer in the City|INT|e|pop
+1966|The Spencer Davis Group|Gimme Some Lovin'|INT||pop
+1967|Buffalo Springfield|For What It's Worth|US|e|pop
+1967|Frank & Nancy Sinatra|Somethin' Stupid|US|e|soul
+1967|Frankie Valli|Can't Take My Eyes Off You|US,INT|e|pop
+1967|Jefferson Airplane|Somebody to Love|US|e|rock
+1967|The Beatles|Penny Lane|US|e|rock
+1967|The Box Tops|The Letter|INT|e|pop
+1967|The Foundations|Baby, Now That I've Found You|INT||pop
+1967|The Monkees|Daydream Believer|INT|e|pop
+1967|Tom Jones|Delilah|INT||pop
+1968|Aretha Franklin|I Say a Little Prayer|INT|e|rock
+1968|Cream|Sunshine of Your Love|US|e|pop
+1968|Dean Martin|Gentle on My Mind|UK,INT|e|pop
+1968|Nina Simone|Ain't Got No, I Got Life|UK|e|jazz
+1968|Stevie Wonder|For Once in My Life|UK|e|soul
+1968|The Foundations|Build Me Up Buttercup|INT|e|pop
+1968|The Rolling Stones|Jumpin' Jack Flash|INT|e|rock
+1968|The Zombies|Time of the Season|US|e|pop
+1968|Toots & The Maytals|54-46 Was My Number|JA|e|reggae
+1969|Bob Dylan|Lay Lady Lay|INT|e|folk
+1969|Desmond Dekker|Israelites|JA,UK,INT|e|reggae
+1969|Elvis Presley|In the Ghetto|INT|e|retro
+1969|Elvis Presley|Suspicious Minds|INT|e|retro
+1969|Jimmy Cliff|Many Rivers to Cross|JA,INT|e|reggae
+1969|Norman Greenbaum|Spirit in the Sky|INT|e|rock
+1969|Sandro|Rosa, Rosa|LATAM||latino
+1969|Simon & Garfunkel|Cecilia|US|e|folk
+1969|The Rolling Stones|Honky Tonk Women|INT||rock
+1969|The Who|Pinball Wizard|UK|e|rock
+1970|Bread|Make It with You|INT||rock
+1970|Creedence Clearwater Revival|Up Around the Bend|INT||rock
+1970|Derek and the Dominos|Layla|INT|e|pop
+1970|Diana Ross|Ain't No Mountain High Enough|INT|e|disco
+1970|Edison Lighthouse|Love Grows (Where My Rosemary Goes)|INT|e|pop
+1970|Edwin Starr|War|INT|e|soul
+1970|George Harrison|My Sweet Lord|UK,INT|e|rock
+1970|Jimmy Cliff|You Can Get It If You Really Want|JA,INT|e|reggae
+1970|John Lennon|Instant Karma!|INT|e|rock
+1970|José José|El triste|LATAM|e|latino
+1970|Los Ángeles Negros|Y volveré|LATAM||latino
+1970|Santana|Oye como va|INT,LATAM|e|rock
+1970|Santana|Black Magic Woman|INT,LATAM|e|rock|en
+1970|Stevie Wonder|Signed, Sealed, Delivered I'm Yours|US|e|soul
+1970|The Carpenters|(They Long to Be) Close to You|INT|e|pop
+1970|The Jackson 5|ABC|INT|e|pop
+1970|The Jackson 5|I'll Be There|INT|e|soul
+1970|The Jackson 5|The Love You Save|INT||pop
+1970|The Kinks|Lola|INT||rock
+1970|Tom Jones|She's a Lady|US|e|pop
+1971|Al Green|Let's Stay Together|INT|e|soul
+1971|Al Green|Tired of Being Alone|INT|e|soul
+1971|Cat Stevens|Morning Has Broken|INT|e|folk
+1971|David Bowie|Life on Mars|UK,INT|e|rock
+1971|Don McLean|Vincent|INT|e|pop
+1971|Harry Nilsson|Without You|US|e|rock
+1971|Isaac Hayes|Theme from Shaft|INT|e|soul
+1971|Janis Joplin|Me and Bobby McGee|US|e|rock
+1971|John Lennon, Yoko Ono & Plastic Ono Band|Happy Xmas (War is Over)|UK,INT|e|pop
+1971|Marvin Gaye|What's Going On|US|e|soul
+1971|Marvin Gaye|Mercy Mercy Me (The Ecology)|US|e|soul
+1971|Rod Stewart|Maggie May|INT|e|pop
+1971|T. Rex|Get It On|UK,INT|e|rock
+1971|The Jackson 5|Never Can Say Goodbye|US|e|soul
+1971|The Temptations|Just My Imagination (Running Away with Me)|INT||soul
+1972|Alice Cooper|School's Out|INT|e|pop
+1972|Billy Paul|Me and Mrs. Jones|US|e|soul
+1972|Bob Marley & The Wailers|Stir It Up|INT,JA|e|reggae
+1972|Carly Simon|You're So Vain|INT|e|pop
+1972|Elvis Presley|Burning Love|INT|e|retro
+1972|Gilbert O'Sullivan|Alone Again (Naturally)|INT|e|pop
+1972|Jimmy Cliff|The Harder They Come|JA,INT|e|reggae
+1972|Johnny Nash|I Can See Clearly Now|INT,JA|e|reggae
+1972|King Harvest|Dancing in the Moonlight|US|e|pop
+1972|The Carpenters|Top of the World|INT|e|pop
+1972|The Hollies|Long Cool Woman in a Black Dress|US|e|rock
+1972|The O'Jays|Love Train|INT|e|soul
+1972|Vicente Fernández|Volver, volver|LATAM,ES||latino
+1973|Aerosmith|Dream On|US,INT|e|rock
+1973|Bob Marley & The Wailers|I Shot the Sheriff|INT,JA|e|reggae
+1973|Bob Marley & The Wailers|Get Up, Stand Up|INT,JA|e|reggae
+1973|Gladys Knight & the Pips|Midnight Train to Georgia|INT|e|pop
+1973|Jim Croce|Time in a Bottle|US|e|rock
+1973|Los Terrícolas|Te juro que te amo|LATAM||latino
+1973|Marvin Gaye|Let's Get It On|US|e|soul
+1973|Paul McCartney & Wings|Live and Let Die|INT|e|rock
+1973|Queen|Killer Queen|INT|e|rock
+1973|Redbone|Come and Get Your Love|US,INT|e|rock
+1973|Stealers Wheel|Stuck in the Middle with You|INT|e|rock
+1973|Steve Miller Band|The Joker|INT|e|rock
+1973|The Carpenters|Yesterday Once More|INT|e|pop
+1973|The Doobie Brothers|Long Train Runnin'|INT|e|rock
+1974|Average White Band|Pick Up the Pieces|INT|e|soul
+1974|Bachman-Turner Overdrive|You Ain't Seen Nothing Yet|INT|e|rock
+1974|Billy Preston|Nothing from Nothing|US|e|pop
+1974|Billy Swan|I Can Help|INT||pop
+1974|Blue Swede|Hooked on a Feeling|US|e|rock
+1974|Bob Marley & The Wailers|Lively Up Yourself|JA|e|reggae
+1974|Celia Cruz & Johnny Pacheco|Quimbara|LATAM||latino
+1974|Charles Aznavour|She|UK,INT|e|chanson
+1974|George McCrae|Rock Your Baby|INT|e|pop
+1974|Joe Cocker|You Are So Beautiful|US|e|rock
+1974|Labelle|Lady Marmalade|US|e|soul
+1974|Paul McCartney & Wings|Band on the Run|INT|e|pop
+1974|The Hollies|The Air That I Breathe|INT|e|rock
+1975|Burning Spear|Marcus Garvey|JA||reggae
+1975|Diana Ross|Theme from Mahogany (Do You Know Where You're Going To)|INT||disco
+1975|Donna Summer|Love to Love You Baby|INT|e|disco
+1975|Eagles|One of These Nights|US|e|pop
+1975|Electric Light Orchestra|Evil Woman|INT||rock
+1975|Eric Carmen|All by Myself|US|e|rock
+1975|Glen Campbell|Rhinestone Cowboy|INT||rock
+1975|KC and the Sunshine Band|That's the Way (I Like It)|INT|e|pop
+1975|Mike Oldfield|In Dulci Jubilo|UK|e|pop
+1975|Minnie Riperton|Lovin' You|INT|e|soul
+1975|Nazareth|Love Hurts|US|e|rock
+1975|Oscar D'León|Llorarás|LATAM|e|latino
+1975|Paul Simon|50 Ways to Leave Your Lover|US|e|pop
+1975|Sweet|Fox on the Run|INT||pop
+1975|Van McCoy & the Soul City Symphony|The Hustle|INT|e|pop
+1976|10cc|The Things We Do for Love|INT||pop
+1976|Bee Gees|You Should Be Dancing|INT|e|disco
+1976|Bob Marley & The Wailers|Roots, Rock, Reggae|INT,JA|e|reggae
+1976|Bob Seger & The Silver Bullet Band|Night Moves|US|e|rock
+1976|Boney M.|Sunny|UK|e|disco
+1976|Candi Staton|Young Hearts Run Free|INT|e|soul
+1976|Chicago|If You Leave Me Now|INT|e|rock
+1976|Cliff Richard|Devil Woman|INT|e|pop
+1976|Diana Ross|Love Hangover|INT|e|disco
+1976|Eagles|New Kid in Town|US|e|rock
+1976|Electric Light Orchestra|Livin' Thing|INT||rock
+1976|Elton John & Kiki Dee|Don't Go Breaking My Heart|INT|e|pop
+1976|John Miles|Music|UK|e|rock
+1976|Johnny Mathis|When a Child Is Born|UK|e|pop
+1976|Junior Murvin|Police & Thieves|JA,UK|e|reggae
+1976|Kansas|Carry On Wayward Son|US,INT|e|rock
+1976|Leo Sayer|You Make Me Feel Like Dancing|INT|e|pop
+1976|Lou Rawls|You'll Never Find Another Love Like Mine|INT||soul
+1976|Peter Frampton|Show Me the Way|INT||rock
+1976|Peter Tosh|Legalize It|JA,INT|e|reggae
+1976|Queen|Somebody to Love|INT|e|rock
+1976|Rose Royce|Car Wash|INT|e|pop
+1976|Stevie Wonder|I Wish|INT|e|soul
+1976|Tavares|Heaven Must Be Missing an Angel|INT||soul
+1976|The Bellamy Brothers|Let Your Love Flow|INT|e|pop
+1976|The Manhattans|Kiss and Say Goodbye|INT||pop
+1976|The Trammps|Disco Inferno|US|e|pop
+1976|Tina Charles|I Love to Love|UK|e|pop
+1977|ABBA|Knowing Me, Knowing You|INT|e|pop
+1977|Althea & Donna|Uptown Top Ranking|JA,UK||reggae
+1977|Bill Withers|Lovely Day|UK,INT|e|soul
+1977|Billy Joel|Just the Way You Are|US|e|rock
+1977|Bob Marley & The Wailers|Waiting in Vain|INT,JA|e|reggae
+1977|Bob Marley & The Wailers|Exodus|INT,JA|e|reggae
+1977|Bob Marley & The Wailers|Three Little Birds|INT,JA|e|reggae
+1977|Bob Marley & The Wailers|One Love / People Get Ready|INT,JA|e|reggae
+1977|Commodores|Easy|INT|e|pop
+1977|Fleetwood Mac|Don't Stop|US|e|rock
+1977|Glen Campbell|Southern Nights|US|e|pop
+1977|Heart|Barracuda|US|e|rock
+1977|John Paul Young|Love Is in the Air|INT||rock
+1977|Kansas|Dust in the Wind|US,INT|e|rock
+1977|Marvin Gaye|Got to Give It Up|INT|e|soul
+1977|Peter Tosh|Equal Rights|JA||reggae
+1977|Player|Baby Come Back|US|e|rock
+1977|The Congos|Fisherman|JA|e|reggae
+1977|The Emotions|Best of My Love|INT|e|soul
+1977|Thelma Houston|Don't Leave Me This Way|US|e|pop
+1977|Yvonne Elliman|If I Can't Have You|INT||pop
+1978|10cc|Dreadlock Holiday|UK|e|pop
+1978|A Taste of Honey|Boogie Oogie Oogie|INT||pop
+1978|ABBA|Take a Chance on Me|INT|e|pop
+1978|Bee Gees|Too Much Heaven|INT|e|disco
+1978|Bob Marley & The Wailers|Is This Love|INT,JA|e|reggae
+1978|Bob Marley & The Wailers|Satisfy My Soul|INT,JA|e|reggae
+1978|Bobby Caldwell|What You Won't Do for Love|US|e|soul
+1978|Cheryl Lynn|Got to Be Real|US|e|pop
+1978|Dennis Brown|Money in My Pocket|JA,UK||reggae
+1978|Donna Summer|Last Dance|US|e|disco
+1978|Eruption|I Can't Stand the Rain|INT||pop
+1978|Frankie Valli|Grease|INT|e|pop
+1978|Héctor Lavoe|El cantante|LATAM|e|latino
+1978|John Travolta & Olivia Newton-John|Summer Nights|INT|e|pop
+1978|Julio Iglesias|Me olvidé de vivir|LATAM,ES|e|latino
+1978|Kenny Rogers|The Gambler|US|e|pop
+1978|Olivia Newton-John|Hopelessly Devoted to You|INT|e|pop
+1978|Patti Smith Group|Because the Night|INT|e|pop
+1978|Rose Royce|Wishing on a Star|UK|e|soul
+1978|The Police|Can't Stand Losing You|UK|e|rock
+1978|The Rolling Stones|Miss You|INT|e|rock
+1978|Third World|Now That We Found Love|INT,JA||reggae
+1978|Toto|Hold the Line|US,INT|e|pop
+1978|Willie Colón & Rubén Blades|Pedro Navaja|LATAM,ES|e|latino
+1978|Willie Colón & Rubén Blades|Plástico|LATAM||latino
+1979|ABBA|Chiquitita|UK,INT|e|pop
+1979|Amii Stewart|Knock on Wood|INT|e|soul
+1979|Anita Ward|Ring My Bell|INT|e|soul
+1979|Bee Gees|Tragedy|INT|e|disco
+1979|Bette Midler|The Rose|US|e|pop
+1979|Bob Marley & The Wailers|Zimbabwe|JA|e|reggae
+1979|Chic|Good Times|INT|e|disco
+1979|Chic|I Want Your Love|INT||disco
+1979|Donna Summer|Bad Girls|US|e|disco
+1979|Earth, Wind & Fire|After the Love Has Gone|INT||disco
+1979|Electric Light Orchestra|Don't Bring Me Down|INT|e|rock
+1979|Gary Numan|Cars|INT|e|rock
+1979|KC and the Sunshine Band|Please Don't Go|INT|e|pop
+1979|Kool & the Gang|Ladies' Night|INT|e|disco
+1979|McFadden & Whitehead|Ain't No Stoppin' Us Now|INT||soul
+1979|Pink Floyd|Another Brick in the Wall (Part 2)|UK,INT|e|rock
+1979|Rupert Holmes|Escape (The Piña Colada Song)|US|e|pop
+1979|Sister Sledge|He's the Greatest Dancer|INT|e|disco
+1979|The Doobie Brothers|What a Fool Believes|US|e|rock
+1979|The Police|Walking on the Moon|UK|e|rock
+1979|The Pretenders|Brass in Pocket|INT|e|pop
+1979|The Whispers|And the Beat Goes On|UK|e|pop
+1979|Village People|In the Navy|INT|e|pop
+1980|ABBA|Super Trouper|UK,INT|e|pop
+1980|Air Supply|All Out of Love|US|e|pop
+1980|Barbra Streisand & Barry Gibb|Guilty|US|e|pop
+1980|Black Uhuru|Guess Who's Coming to Dinner|JA||reggae
+1980|Blondie|Atomic|UK|e|rock
+1980|Blondie|The Tide is High|INT||rock
+1980|Bruce Springsteen|Hungry Heart|US|e|rock
+1980|Christopher Cross|Sailing|US,INT|e|pop
+1980|Christopher Cross|Ride Like the Wind|US|e|pop
+1980|David Bowie|Ashes to Ashes|UK|e|rock
+1980|Donna Summer|On the Radio|US|e|disco
+1980|Irene Cara|Fame|INT|e|pop
+1980|John Lennon|(Just Like) Starting Over|INT||rock
+1980|Jona Lewie|Stop the Cavalry|UK,INT|e|pop
+1980|REO Speedwagon|Keep on Loving You|INT|e|pop
+1980|Stephanie Mills|Never Knew Love Like This Before|UK|e|soul
+1980|Stevie Wonder|Master Blaster (Jammin')|INT|e|soul
+1980|The Brothers Johnson|Stomp!|INT|e|soul
+1980|The Police|De Do Do Do, De Da Da Da|INT|e|rock
+1980|The Rolling Stones|Emotional Rescue|INT|e|rock
+1981|ABBA|One of Us|UK|e|pop
+1981|Black Uhuru|Sponji Reggae|JA|e|reggae
+1981|Christopher Cross|Arthur's Theme (Best That You Can Do)|INT|e|pop
+1981|Daryl Hall & John Oates|I Can't Go for That (No Can Do)|US|e|pop
+1981|Foreigner|Urgent|US,INT|e|rock
+1981|Foreigner|Waiting for a Girl Like You|INT|e|rock
+1981|Grace Jones|I've Seen That Face Before (Libertango)|INT,JA,FR|e|pop|en
+1981|Grover Washington, Jr. & Bill Withers|Just the Two of Us|US,INT|e|soul
+1981|John Lennon|Woman|INT|e|rock
+1981|Kim Carnes|Bette Davis Eyes|INT|e|pop
+1981|Kool & the Gang|Get Down on It|INT|e|disco
+1981|Men at Work|Who Can It Be Now?|US,INT|e|pop
+1981|Men at Work|Down Under|INT|e|rock
+1981|Menudo|Súbete a mi moto|LATAM||pop
+1981|Orchestral Manoeuvres in the Dark|Souvenir|UK|e|pop
+1981|Quarterflash|Harden My Heart|US|e|rock
+1981|Rocío Dúrcal|La gata bajo la lluvia|LATAM,ES|e|latino
+1981|Rod Stewart|Young Turks|US|e|rock
+1981|Roxy Music|Jealous Guy|UK|e|rock
+1981|Stevie Wonder|Happy Birthday|UK|e|soul
+1981|The J. Geils Band|Centerfold|INT||rock
+1981|The Police|Every Little Thing She Does Is Magic|INT|e|rock
+1981|The Stranglers|Golden Brown|UK,INT|e|rock
+1982|A Flock of Seagulls|I Ran (So Far Away)|US|e|pop
+1982|Asia|Heat of the Moment|US|e|rock
+1982|Boys Town Gang|Can't Take My Eyes Off You|UK|e|disco
+1982|Chicago|Hard to Say I'm Sorry|INT|e|rock
+1982|Daryl Hall & John Oates|Maneater|US,INT|e|pop
+1982|Dionne Warwick|Heartbreaker|INT|e|pop
+1982|Dire Straits|Private Investigations|UK|e|rock
+1982|Duran Duran|Save a Prayer|UK|e|pop
+1982|Eddy Grant|Electric Avenue|INT,JA,UK|e|reggae
+1982|Gregory Isaacs|Night Nurse|JA,UK|e|reggae
+1982|Iron Maiden|The Number of the Beast|UK|e|rock
+1982|Joe Cocker & Jennifer Warnes|Up Where We Belong|INT|e|rock
+1982|José Luis Perales|¿Y cómo es él?|LATAM,ES|e|pop
+1982|José Luis Rodríguez|Dueño de nada|LATAM||latino
+1982|KC and the Sunshine Band|Give It Up|INT||pop
+1982|Kajagoogoo|Too Shy|INT|e|pop
+1982|Laura Branigan|Gloria|INT|e|pop
+1982|Men Without Hats|The Safety Dance|INT|e|pop
+1982|Musical Youth|Pass the Dutchie|INT,JA,UK|e|reggae
+1982|Paul McCartney & Stevie Wonder|Ebony and Ivory|INT|e|pop
+1982|Phil Collins|You Can't Hurry Love|INT|e|rock
+1982|Prince|1999|INT||disco
+1982|Steve Miller Band|Abracadabra|INT|e|rock
+1982|Tears for Fears|Mad World|UK,INT|e|pop
+1982|The Jam|Town Called Malice|UK|e|pop
+1982|Toto|Rosanna|US|e|pop
+1983|Air Supply|Making Love Out of Nothing at All|US|e|pop
+1983|Bob Marley & The Wailers|Buffalo Soldier|INT,JA|e|reggae
+1983|Bryan Adams|Straight from the Heart|US|e|rock
+1983|Charly García|Los dinosaurios|LATAM||rock
+1983|Christopher Cross|All Right|US|e|pop
+1983|Culture Club|Karma Chameleon|INT|e|pop
+1983|David Bowie|Modern Love|UK,INT|e|rock
+1983|David Bowie|China Girl|INT|e|rock
+1983|Duran Duran|The Reflex|INT|e|rock
+1983|Elton John|I'm Still Standing|INT|e|pop
+1983|Eurythmics|Here Comes the Rain Again|INT|e|pop
+1983|Genesis|Mama|UK|e|rock
+1983|Jimmy Cliff|Reggae Night|JA,INT,FR|e|reggae|en
+1983|José José|El amor acaba|LATAM||latino
+1983|Journey|Separate Ways (Worlds Apart)|US|e|pop
+1983|Lionel Richie|Hello|INT|e|soul
+1983|Lionel Richie|Running with the Night|INT|e|soul
+1983|Matthew Wilder|Break My Stride|INT|e|pop
+1983|Michael Sembello|Maniac|US,INT|e|pop
+1983|Pat Benatar|Love Is a Battlefield|US|e|rock
+1983|Paul McCartney & Michael Jackson|Say Say Say|INT|e|pop
+1983|Paul Young|Come Back and Stay|UK|e|pop
+1983|Rod Stewart|Baby Jane|UK,INT|e|rock
+1983|Spandau Ballet|Gold|UK|e|pop
+1983|Thompson Twins|Hold Me Now|INT||pop
+1983|Wham!|Club Tropicana|UK|e|pop
+1983|Yes|Owner of a Lonely Heart|US,INT|e|rock
+1984|Ashford & Simpson|Solid|INT|e|rap
+1984|Billy Idol|Eyes Without a Face|US,INT|e|rock
+1984|Billy Ocean|Caribbean Queen (No More Love on the Run)|INT|e|soul
+1984|Bonnie Tyler|Holding Out for a Hero|UK,INT|e|rock
+1984|Bryan Adams|Run to You|US|e|rock
+1984|Chaka Khan|I Feel for You|INT|e|disco
+1984|Chicago|You're the Inspiration|US|e|rock
+1984|Dead|You Spin Me Round (Like a Record)|UK,INT|e|pop
+1984|Deniece Williams|Let's Hear It for the Boy|INT||pop
+1984|Don Henley|The Boys of Summer|US|e|rock
+1984|Frankie Goes to Hollywood|The Power of Love|UK,INT|e|disco
+1984|Grupo Niche|Cali pachanguero|LATAM|e|latino
+1984|John Waite|Missing You|INT|e|pop
+1984|Juan Gabriel|Querida|LATAM||latino
+1984|Kool & the Gang|Cherish|INT||disco
+1984|Lionel Richie|Stuck on You|US|e|soul
+1984|Mercedes Sosa|Todo cambia|LATAM||folk
+1984|Murray Head|One Night in Bangkok|US|e|pop
+1984|Nik Kershaw|Wouldn't It Be Good|UK|e|pop
+1984|Phil Collins|Against All Odds (Take a Look at Me Now)|INT|e|rock
+1984|Phil Collins|One More Night|INT|e|rock
+1984|Phil Collins|Sussudio|US|e|rock
+1984|Philip Bailey & Phil Collins|Easy Lover|INT|e|soul
+1984|Pimpinela|Olvídame y pega la vuelta|LATAM,ES||pop
+1984|REO Speedwagon|Can't Fight This Feeling|US|e|pop
+1984|Rockwell|Somebody's Watching Me|INT|e|soul
+1984|The Cars|Drive|INT|e|pop
+1984|The Pointer Sisters|Jump (For My Love)|INT|e|pop
+1984|U2|Pride (In the Name of Love)|UK,INT|e|rock
+1984|Ultravox|Dancing with Tears in My Eyes|UK|e|pop
+1984|Wham!|Everything She Wants|US,INT|e|pop
+1985|A-ha|The Sun Always Shines on T.V.|UK|e|pop
+1985|Billy Ocean|When the Going Gets Tough, the Tough Get Going|INT|e|soul
+1985|Bryan Adams|Heaven|US,INT|e|rock
+1985|Commodores|Nightshift|INT|e|pop
+1985|Diana Ross|Chain Reaction|UK|e|disco
+1985|Duran Duran|A View to a Kill|INT|e|rock
+1985|Grace Jones|Slave to the Rhythm|INT,JA||pop
+1985|Huey Lewis and the News|The Power of Love|US,INT|e|rock
+1985|James Brown|Living in America|INT||soul
+1985|John Parr|St. Elmo's Fire (Man in Motion)|INT||pop
+1985|Level 42|Something About You|INT|e|pop
+1985|Lionel Richie|Say You, Say Me|INT|e|soul
+1985|Miami Sound Machine|Conga|US|e|pop
+1985|Mr. Mister|Broken Wings|INT|e|pop
+1985|Paul Young|Everytime You Go Away|INT|e|pop
+1985|Sade|The Sweetest Taboo|US|e|soul
+1985|Shakin' Stevens|Merry Christmas Everyone|UK,INT|e|pop
+1985|Simple Minds|Alive and Kicking|INT|e|rock
+1985|Simply Red|Holding Back the Years|INT|e|pop
+1985|Survivor|Burning Heart|INT|e|pop
+1985|Tears for Fears|Head over Heels|US|e|pop
+1985|UB40|I Got You Babe|UK|e|reggae
+1985|Virus|Pronta entrega|LATAM||rock
+1985|Wham!|I'm Your Man|INT|e|pop
+1985|Whitney Houston|How Will I Know|INT|e|soul
+1986|Alpha Blondy|Jerusalem|JA,FR|e|reggae|en
+1986|Bruce Hornsby and the Range|The Way It Is|US,INT|e|pop
+1986|Cameo|Word Up!|INT|e|soul
+1986|Crowded House|Don't Dream It's Over|US,INT|e|pop
+1986|Cutting Crew|(I Just) Died in Your Arms|INT|e|rock
+1986|Cyndi Lauper|True Colors|US,INT|e|pop
+1986|David Bowie|Absolute Beginners|UK|e|rock
+1986|Eddie Santiago|Lluvia|LATAM|e|latino
+1986|Enanitos Verdes|La muralla verde|LATAM|e|rock
+1986|Gregory Abbott|Shake You Down|INT||soul
+1986|Joe Arroyo|La rebelión|LATAM|e|latino
+1986|Juan Gabriel|Hasta que te conocí|LATAM|e|latino
+1986|Kenny Loggins|Danger Zone|US|e|rock
+1986|Kim Wilde|You Keep Me Hangin' On|INT|e|pop
+1986|Level 42|Lessons in Love|UK|e|pop
+1986|Madonna|Live to Tell|INT|e|pop
+1986|Madonna|True Blue|INT|e|pop
+1986|Patti LaBelle & Michael McDonald|On My Own|INT||soul
+1986|Peter Cetera|Glory of Love|INT|e|rock
+1986|Queen|A Kind of Magic|UK,INT|e|rock
+1986|Robert Palmer|Addicted to Love|INT||pop
+1986|Status Quo|In the Army Now|UK|e|rock
+1986|The Bangles|Manic Monday|INT|e|pop
+1986|The Communards|Don't Leave Me This Way|UK|e|pop
+1986|The Human League|Human|INT||pop
+1986|The Outfield|Your Love|US,INT|e|pop
+1986|Van Halen|Why Can't This Be Love|INT||hard
+1986|Wham!|The Edge of Heaven|UK|e|pop
+1987|Billy Idol|Mony Mony|INT||rock
+1987|Def Leppard|Pour Some Sugar on Me|US|e|rock
+1987|Eric Carmen|Hungry Eyes|US|e|pop
+1987|Europe|Carrie|US|e|pop
+1987|Fleetwood Mac|Little Lies|INT|e|pop
+1987|George Harrison|Got My Mind Set on You|INT|e|rock
+1987|Heart|Alone|INT|e|rock
+1987|Inner Circle|Bad Boys|INT,JA|e|reggae
+1987|Johnny Hates Jazz|Shattered Dreams|INT|e|rock
+1987|Los Bukis|Tu cárcel|LATAM||latino
+1987|Luis Miguel|Ahora te puedes marchar|LATAM,ES|e|pop
+1987|Madonna|Who's That Girl|INT|e|pop
+1987|Michael Jackson|Dirty Diana|INT|e|pop
+1987|Michael Jackson|Man in the Mirror|INT|e|pop
+1987|Miguel Mateos|Cuando seas grande|LATAM||rock
+1987|New Order|True Faith|UK|e|dance
+1987|Patrick Swayze|She's Like the Wind|US,INT|e|pop
+1987|Pet Shop Boys|Always on My Mind|INT|e|pop
+1987|Prince|Sign o' the Times|INT||disco
+1987|Sabrina|Boys (Summertime Love)|UK|e|dance
+1987|Starship|Nothing's Gonna Stop Us Now|INT|e|rock
+1987|Taylor Dayne|Tell It to My Heart|INT||pop
+1987|The Pogues|Fairytale of New York|UK,INT|e|pop
+1987|Tiffany|I Think We're Alone Now|INT|e|pop
+1987|Whitesnake|Is This Love|INT|e|hard
+1988|Boy Meets Girl|Waiting for a Star to Fall|INT||pop
+1988|Def Leppard|Love Bites|US|e|rock
+1988|Eddy Grant|Gimme Hope Jo'anna|INT|e|reggae
+1988|Erasure|A Little Respect|UK|e|pop
+1988|George Michael|Father Figure|US,INT|e|pop
+1988|George Michael|One More Try|INT|e|pop
+1988|INXS|New Sensation|US|e|rock
+1988|Kylie Minogue|The Loco-Motion|INT||pop
+1988|Neneh Cherry|Buffalo Stance|INT||rap
+1988|Paula Abdul|Straight Up|INT|e|pop
+1988|Rick Astley|Together Forever|INT|e|pop
+1988|Sam Brown|Stop|UK|e|pop
+1988|U2|Desire|INT|e|rock
+1988|Womack & Womack|Teardrops|UK|e|pop
+1989|Alice Cooper|Poison|INT|e|pop
+1989|Ana Gabriel|Quién Como Tú|LATAM,ES||pop
+1989|Bette Midler|Wind Beneath My Wings|INT||pop
+1989|Bon Jovi|I'll Be There for You|US|e|rock
+1989|Fine Young Cannibals|Good Thing|INT|e|pop
+1989|Gloria Estefan|Don't Wanna Lose You|INT||pop
+1989|Guns N' Roses|Patience|INT|e|hard
+1989|Juan Luis Guerra|Visa para un sueño|LATAM||latino
+1989|Lisa Stansfield|All Around the World|INT|e|pop
+1989|Los Auténticos Decadentes|Loco (Tu forma de ser)|LATAM|e|rock
+1989|Martika|Toy Soldiers|INT|e|pop
+1989|Milli Vanilli|Girl I'm Gonna Miss You|INT|e|pop
+1989|Richard Marx|Right Here Waiting|INT|e|pop
+1989|Roy Orbison|You Got It|UK|e|rock
+1989|Simply Red|If You Don't Know Me by Now|INT|e|pop
+1989|Skid Row|18 and Life|US|e|hard
+1989|Soda Stereo|En la ciudad de la furia|LATAM|e|rock
+1989|Tears for Fears|Sowing the Seeds of Love|INT|e|pop
+1989|The B-52's|Love Shack|INT|e|pop
+1990|Bell Biv DeVoe|Poison|US|e|soul
+1990|Beverley Craven|Promise Me|UK|e|pop
+1990|C+C Music Factory|Gonna Make You Sweat (Everybody Dance Now)|INT|e|pop
+1990|Caifanes|La célula que explota|LATAM|e|rock
+1990|Divinyls|I Touch Myself|INT||rock
+1990|Enigma|Sadeness (Part I)|INT|e|dance
+1990|Grupo Niche|Una aventura|LATAM|e|latino
+1990|Heart|All I Wanna Do Is Make Love to You|INT||rock
+1990|Jon Bon Jovi|Blaze of Glory|US|e|rock
+1990|Juan Gabriel|Amor eterno|LATAM||latino
+1990|Michael Bolton|How Am I Supposed to Live Without You|INT||pop
+1990|New Kids on the Block|Step by Step|INT||pop
+1990|Phil Collins|I Wish It Would Rain Down|INT|e|rock
+1990|Seal|Crazy|INT|e|pop
+1990|UB40|Kingston Town|UK,INT|e|reggae
+1990|Wilson Phillips|Hold On|INT||pop
+1991|CeCe Peniston|Finally|INT||dance
+1991|Cher|The Shoop Shoop Song (It's in His Kiss)|UK|e|rock
+1991|EMF|Unbelievable|INT||rock
+1991|Genesis|No Son of Mine|INT|e|rock
+1991|George Michael & Elton John|Don't Let the Sun Go Down on Me|INT|e|pop
+1991|Guns N' Roses|You Could Be Mine|UK|e|hard
+1991|Luis Miguel|No sé tú|LATAM,ES|e|latino
+1991|Luis Miguel|Inolvidable|LATAM,ES||pop
+1991|Michael Bolton|When a Man Loves a Woman|INT|e|pop
+1991|Michael Jackson|Remember the Time|INT|e|pop
+1991|P.M. Dawn|Set Adrift on Memory Bliss|INT|e|rap
+1991|Rick Astley|Cry for Help|INT||pop
+1991|Roxette|Joyride|INT||pop
+1992|Arrested Development|People Everyday|INT|e|rap
+1992|Billy Ray Cyrus|Achy Breaky Heart|INT|e|pop
+1992|Bon Jovi|Bed of Roses|US|e|rock
+1992|Boyz II Men|End of the Road|INT|e|pop
+1992|En Vogue|My Lovin' (You're Never Gonna Get It)|INT||soul
+1992|Fito Páez|El amor después del amor|LATAM||rock
+1992|Genesis|Hold on My Heart|US|e|rock
+1992|Guns N' Roses|Knockin' on Heaven's Door|UK,INT|e|hard
+1992|Jerry Rivera|Amores como el nuestro|LATAM|e|latino
+1992|Jon Secada|Just Another Day|INT|e|pop
+1992|Michael Jackson|Heal the World|UK,INT|e|pop
+1992|Richard Marx|Hazard|INT|e|pop
+1992|Robin S.|Show Me Love|INT|e|pop
+1992|SWV|Right Here (Human Nature)|INT||soul
+1992|Shabba Ranks|Mr. Loverman|JA,UK,INT|e|reggae
+1992|Snow|Informer|INT||rap
+1992|The Cure|Friday I'm in Love|INT|e|rock
+1993|All-4-One|I Swear|INT|e|pop
+1993|Billy Joel|The River of Dreams|INT||rock
+1993|Bryan Adams, Rod Stewart & Sting|All for Love|INT|e|rock
+1993|Cappella|U Got 2 Let the Music|UK|e|pop
+1993|Celine Dion|The Power of Love|INT|e|pop
+1993|Chaka Demus & Pliers|Murder She Wrote|JA,INT|e|reggae
+1993|Cristian Castro|Nunca Voy a Olvidarte|LATAM,ES||latino
+1993|Cypress Hill|Insane in the Brain|US|e|rap
+1993|Duran Duran|Come Undone|US|e|rock
+1993|Duran Duran|Ordinary World|INT|e|rock
+1993|Gabrielle|Dreams|INT||pop
+1993|Janet Jackson|That's the Way Love Goes|INT|e|soul
+1993|Los Fabulosos Cadillacs|Vasos vacíos|LATAM|e|rock
+1993|Luis Miguel|Hasta Que Me Olvides|LATAM,ES||latino
+1993|Mariah Carey|Hero|INT|e|soul
+1993|Real McCoy|Another Night|US|e|pop
+1993|Salt-n-Pepa|Whatta Man|INT||rap
+1993|Shaggy|Oh Carolina|INT,JA||reggae
+1993|Soul Asylum|Runaway Train|INT|e|rock
+1993|Spin Doctors|Two Princes|INT|e|pop
+1993|The Cranberries|Linger|US,INT|e|rock
+1993|Toni Braxton|Breathe Again|INT||soul
+1993|Ugly Kid Joe|Cat's in the Cradle|INT|e|rock
+1993|Whitney Houston|I Have Nothing|INT|e|soul
+1994|Ace of Base|Don't Turn Around|INT|e|dance
+1994|Aerosmith|Crazy|US|e|rock
+1994|Beck|Loser|US|e|rock
+1994|Big Mountain|Baby, I Love Your Way|INT,JA|e|reggae
+1994|Boyz II Men|I'll Make Love to You|INT||pop
+1994|Brownstone|If You Love Me|INT||soul
+1994|Café Tacvba|Las flores|LATAM||rock
+1994|Café Tacvba|El baile y el salón|LATAM||rock
+1994|Dawn Penn|You Don't Love Me (No, No, No)|JA,INT|e|reggae
+1994|Edwyn Collins|A Girl Like You|UK|e|rock
+1994|Elton John|Can You Feel the Love Tonight|US,INT|e|pop
+1994|Enigma|Return to Innocence|INT|e|dance
+1994|Fito Páez|Mariposa tecknicolor|LATAM||rock
+1994|Jimmy Cliff|I Can See Clearly Now (from Cool Runnings)|US|e|reggae
+1994|Kylie Minogue|Confide in Me|UK|e|pop
+1994|Luis Miguel|La Media Vuelta|LATAM,ES||pop
+1994|Luther Vandross & Mariah Carey|Endless Love|INT||soul
+1994|Marc Anthony|Vivir lo nuestro|LATAM||latino
+1994|Oasis|Whatever|UK|e|rock
+1994|Prince|The Most Beautiful Girl in the World|INT||disco
+1994|Seal|Kiss from a Rose|US,INT|e|pop
+1994|Selena|Amor prohibido|LATAM,US|e|latino
+1994|Selena|Bidi Bidi Bom Bom|LATAM,US||latino
+1994|The Notorious B.I.G.|Big Poppa|US,INT|e|rap
+1995|2Pac|Dear Mama|US|e|rap
+1995|Annie Lennox|No More I Love You's|INT|e|pop
+1995|Aterciopelados|Bolero falaz|LATAM||rock
+1995|Bon Jovi|This Ain't a Love Song|INT|e|rock
+1995|Bryan Adams|Have You Ever Really Loved a Woman?|INT|e|rock
+1995|Buju Banton|Champion|JA||reggae
+1995|Buju Banton|Untold Stories|JA||reggae
+1995|Celine Dion|Because You Loved Me|INT|e|rock
+1995|Des'ree|You Gotta Be|INT|e|pop
+1995|Diana King|Shy Guy|INT|e|pop
+1995|Dr. Dre|Keep Their Heads Ringin'|US|e|rap
+1995|George Michael|Jesus to a Child|UK|e|pop
+1995|Groove Theory|Tell Me|US|e|soul
+1995|Joan Osborne|One of Us|INT|e|pop
+1995|Luniz|I Got 5 on It|INT|e|rap
+1995|Mariah Carey|Fantasy|INT|e|soul
+1995|Montell Jordan|This Is How We Do It|US|e|rap
+1995|Nightcrawlers|Push the Feeling On|UK|e|dance
+1995|No Doubt|Just a Girl|INT|e|rock
+1995|Skee-Lo|I Wish|US|e|rap
+1995|Thalía|Piel morena|LATAM||pop
+1995|The Rembrandts|I'll Be There for You|UK|e|rock
+1995|Underworld|Born Slippy (Nuxx)|UK|e|dance
+1996|Barbra Streisand & Bryan Adams|I Finally Found Someone|INT||pop
+1996|Blackstreet|No Diggity|INT|e|soul
+1996|Bone Thugs-n-Harmony|Tha Crossroads|INT||rap
+1996|Celine Dion|All by Myself|INT|e|pop
+1996|Celine Dion|It's All Coming Back to Me Now|INT|e|pop
+1996|Deep Blue Something|Breakfast at Tiffany's|INT|e|pop
+1996|Donna Lewis|I Love You Always Forever|INT|e|pop
+1996|En Vogue|Don't Let Go (Love)|INT|e|soul
+1996|Enrique Iglesias|Experiencia Religiosa|LATAM,ES||latino
+1996|Enrique Iglesias|Por Amarte|LATAM,ES||latino
+1996|Fugees|No Woman, No Cry|UK|e|rap
+1996|George Michael|Fastlove|INT|e|pop
+1996|Ginuwine|Pony|US|e|soul
+1996|LL Cool J|Loungin|INT|e|rap
+1996|Los Ángeles Azules|Cómo te voy a olvidar|LATAM|e|latino
+1996|Los Ángeles Azules|El listón de tu pelo|LATAM||latino
+1996|Mark Morrison|Return of the Mack|INT|e|soul
+1996|No Mercy|Where Do You Go|INT||pop
+1996|Savage Garden|To the Moon and Back|UK|e|pop
+1996|Sheryl Crow|If It Makes You Happy|INT|e|rock
+1996|Spice Girls|2 Become 1|INT|e|pop
+1996|Spice Girls|Say You'll Be There|INT|e|pop
+1996|Thalía|Amor a la mexicana|LATAM,ES,FR||pop|es
+1996|The Notorious B.I.G.|Hypnotize|INT|e|rap
+1996|Toni Braxton|You're Makin' Me High|INT|e|soul
+1996|Tracy Chapman|Give Me One Reason|US|e|folk
+1996|Whitney Houston|I Believe in You and Me|US,INT|e|soul
+1997|All Saints|Never Ever|INT|e|pop
+1997|Backstreet Boys|As Long As You Love Me|UK|e|pop
+1997|Eric Clapton|Change the World|US|e|rock
+1997|Janet Jackson|Together Again|UK|e|soul
+1997|Mase|Feel So Good|INT||rap
+1997|Molotov|Gimme tha Power|LATAM||rock
+1997|Oasis|Stand By Me|UK|e|rock
+1997|Radiohead|Paranoid Android|UK|e|rock
+1997|Run–D.M.C. vs. Jason Nevins|It's Like That|UK|e|soul
+1997|Sarah Brightman & Andrea Bocelli|Time to Say Goodbye|UK|e|pop|en
+1997|Sash!|Ecuador|UK|e|dance
+1997|Savage Garden|Truly Madly Deeply|INT|e|pop
+1997|Shania Twain|From This Moment On|INT|e|pop
+1997|The Notorious B.I.G.|Mo Money Mo Problems|INT|e|rap
+1997|Ultra Naté|Free|UK|e|dance
+1997|White Town|Your Woman|INT|e|dance
+1998|2Pac|Changes|UK,INT|e|rap
+1998|Beenie Man|Who Am I|JA,INT||reggae
+1998|Bersuit Vergarabat|Yo tomo|LATAM||rock
+1998|Blondie|Maria|UK|e|rock
+1998|Brandy & Monica|The Boy Is Mine|INT|e|pop
+1998|Celia Cruz|La vida es un carnaval|LATAM,ES|e|latino
+1998|Chayanne|Dejaría todo|LATAM,ES||latino
+1998|Jay-Z|Hard Knock Life (Ghetto Anthem)|INT|e|rap
+1998|Jennifer Paige|Crush|INT|e|pop
+1998|Juan Luis Guerra|Mi PC|LATAM||latino
+1998|K-Ci & JoJo|All My Life|INT|e|pop
+1998|Mariah Carey|My All|INT|e|soul
+1998|Mr. Vegas|Heads High|JA|e|reggae
+1998|NSYNC|I Want You Back|INT|e|pop
+1998|Shania Twain|That Don't Impress Me Much|INT|e|pop
+1998|Sixpence None the Richer|Kiss Me|INT|e|rock
+1998|Spice Girls|Viva Forever|UK|e|pop
+1998|Whitney Houston|My Love Is Your Love|INT|e|soul
+1998|Whitney Houston|It's Not Right but It's Okay|INT|e|soul
+1998|Will Smith|Miami|INT|e|rap
+1998|Will Smith|Gettin' Jiggy wit It|INT|e|rap
+1999|All Saints|Pure Shores|UK|e|pop
+1999|Ann Lee|2 Times|UK|e|dance
+1999|Armand van Helden|You Don't Know Me|UK|e|dance
+1999|Backstreet Boys|Show Me the Meaning of Being Lonely|INT|e|pop
+1999|Bob Marley vs. Funkstar De Luxe|Sun Is Shining|UK|e|reggae
+1999|Brian McKnight|Back at One|US|e|soul
+1999|Celine Dion|That's the Way It Is|US|e|rock
+1999|Creed|Higher|US|e|rock
+1999|Delerium|Silence (Remixes)|UK|e|dance
+1999|Destiny's Child|Bills, Bills, Bills|INT|e|soul
+1999|Enrique Iglesias|Bailamos|INT,LATAM|e|latino
+1999|Fatboy Slim|Right Here, Right Now|UK|e|dance
+1999|Fatboy Slim|Praise You|UK|e|dance
+1999|La Mosca Tsé-Tsé|Para no verte más|LATAM|e|rock
+1999|LeAnn Rimes|Can't Fight the Moonlight|INT|e|pop
+1999|Macy Gray|I Try|INT|e|soul
+1999|Montell Jordan|Get It On Tonite|US|e|soul
+1999|Ronan Keating|When You Say Nothing at All|UK|e|pop
+1999|Savage Garden|I Knew I Loved You|INT||pop
+1999|Smash Mouth|All Star|US,INT|e|rock
+1999|Sugar Ray|Every Morning|INT||pop
+1999|The Chemical Brothers|Hey Boy Hey Girl|UK|e|dance
+1999|The Offspring|Why Don't You Get a Job?|UK,INT|e|rock
+1999|Will Smith|Wild Wild West|INT||rap
+1999|Zombie Nation|Kernkraft 400|UK|e|dance
+2000|3 Doors Down|Kryptonite|US|e|pop
+2000|Aaliyah|Try Again|INT|e|soul
+2000|Afroman|Because I Got High|UK|e|pop
+2000|Chayanne|Yo te amo|LATAM||latino
+2000|Craig David|Walking Away|UK|e|pop
+2000|Crazy Town|Butterfly|INT|e|rock
+2000|Creed|With Arms Wide Open|US|e|rock
+2000|Destiny's Child|Independent Women|UK|e|soul
+2000|Destiny's Child|Jumpin', Jumpin'|INT|e|soul
+2000|Dr. Dre|The Next Episode|INT|e|rap
+2000|Enya|Only Time|US|e|pop
+2000|Incubus|Drive|US|e|rock
+2000|Jay-Z|Big Pimpin'|US|e|rap
+2000|Juan Gabriel|Abrázame Muy Fuerte|LATAM,ES||latino
+2000|Lenny Kravitz|Again|US|e|rock
+2000|Limp Bizkit|Take a Look Around|UK,INT|e|hard
+2000|Nelly Furtado|I'm Like a Bird|INT|e|pop
+2000|Outkast|Ms. Jackson|INT|e|rap
+2000|Santana|Maria Maria|INT|e|pop
+2000|Sisqó|Thong Song|INT|e|soul
+2000|Sting|Desert Rose|US|e|pop
+2000|The Corrs|Breathless|UK|e|pop
+2000|Toni Braxton|He Wasn't Man Enough|INT|e|soul
+2001|Aaliyah|More Than A Woman|INT|e|soul
+2001|Alien Ant Farm|Smooth Criminal|UK|e|rock
+2001|Blu Cantrell|Hit 'Em Up Style (Oops!)|US|e|pop
+2001|Celia Cruz|La negra tiene tumbao|LATAM,ES|e|latino
+2001|Creed|My Sacrifice|US|e|rock
+2001|Cristian Castro|Azul|LATAM,ES||pop
+2001|DMX|Party Up (Up in Here)|US|e|rap
+2001|Destiny's Child|Bootylicious|INT|e|soul
+2001|Ja Rule|Always on Time|INT|e|soul
+2001|Janet Jackson|All for You|UK|e|pop
+2001|Jennifer Lopez|Love Don't Cost a Thing|INT|e|pop
+2001|Jimmy Eat World|The Middle|US|e|rock
+2001|Michael Jackson|You Rock My World|UK,INT|e|pop
+2001|Missy Elliott|Get Ur Freak On|INT|e|soul
+2001|Nelly|Ride wit Me|INT|e|soul
+2001|Paulina Rubio|Y yo sigo aquí|LATAM,ES||pop
+2001|Puddle of Mudd|Blurry|INT|e|rock
+2001|Shaggy|Angel|INT|e|reggae
+2001|Sin Bandera|Entra en mi vida|LATAM|e|pop
+2001|Staind|It's Been Awhile|US|e|pop
+2001|The Calling|Wherever You Will Go|INT|e|pop
+2001|The Supermen Lovers|Starlight|UK,INT|e|dance
+2001|U2|Stuck in a Moment You Can't Get Out Of|UK|e|rock
+2001|Usher|U Remind Me|INT|e|rap
+2002|Ashanti|Foolish|INT|e|pop
+2002|Atomic Kitten|The Tide Is High (Get the Feeling)|UK|e|rock
+2002|Avril Lavigne|I'm with You|INT|e|rock
+2002|B2K & P. Diddy|Bump, Bump, Bump|US|e|pop
+2002|Chad Kroeger|Hero|INT|e|rock
+2002|Chayanne|Y Tú Te Vas|LATAM,ES||pop
+2002|Christina Aguilera|Dirrty|UK|e|pop
+2002|Christina Milian|When You Look at Me|UK|e|pop
+2002|Coldplay|In My Place|UK,INT|e|rock
+2002|Creed|One Last Breath|US,INT|e|rock
+2002|DJ Sammy|Heaven|INT|e|disco
+2002|Eminem|Cleanin' Out My Closet|INT|e|rap
+2002|Fat Joe|What's Luv?|INT|e|rap
+2002|Jennifer Lopez|Jenny from the Block|INT|e|pop
+2002|Las Ketchup|The Ketchup Song (Aserejé)|UK|e|pop
+2002|Nelly|Hot in Herre|INT|e|soul
+2002|Oasis|Stop Crying Your Heart Out|UK|e|rock
+2002|Puddle of Mudd|She Hates Me|US|e|rock
+2002|Ricardo Arjona|El Problema|LATAM,ES||pop
+2002|Sean Paul|Gimme the Light|INT,JA|e|reggae
+2002|Tanya Stephens|It's a Pity|JA,DE,CH|e|reggae|en
+2002|Thalía|¿A quién le importa?|LATAM||pop
+2002|Trapt|Headstrong|US|e|rock
+2002|Truth Hurts|Addictive|INT|e|pop
+2003|3 Doors Down|Here Without You|US|e|rock
+2003|50 Cent|P.I.M.P.|INT|e|rap
+2003|50 Cent|21 Questions|INT|e|rap
+2003|Alicia Keys|You Don't Know My Name|US|e|soul
+2003|Baby Bash|Suga Suga|US|e|soul
+2003|Blu Cantrell|Breathe|UK|e|pop
+2003|Blue|Sorry Seems to be the Hardest Word|UK|e|pop
+2003|Busta Rhymes & Mariah Carey|I Know What You Want|INT|e|rap
+2003|Christina Aguilera|Can't Hold Us Down|INT|e|pop
+2003|Christina Aguilera|Fighter|INT|e|pop
+2003|Conjunto Primavera|Una Vez Más|LATAM,ES||latino
+2003|Craig David|Rise & Fall|UK|e|pop
+2003|Evanescence|My Immortal|INT|e|rock
+2003|Fatman Scoop|Be Faithful|UK|e|rock
+2003|Gloria Estefan|Hoy|LATAM,ES||latino
+2003|Hoobastank|The Reason|US,INT|e|rock
+2003|Junior Senior|Move Your Feet|UK|e|rock
+2003|Justin Timberlake|Rock Your Body|INT|e|pop
+2003|Kanye West|Through the Wire|INT|e|rap
+2003|Kelis|Milkshake|INT|e|rap
+2003|Kudai|Sin despertar|LATAM||pop
+2003|Lumidee|Never Leave You (Uh Oooh, Uh Oooh)|INT|e|pop
+2003|Michael Andrews|Mad World|UK,INT|e|rock
+2003|Michelle Branch|Are You Happy Now?|US|e|pop
+2003|Mis-Teeq|Scandalous|UK|e|rock
+2003|Nas|I Can|US|e|rap
+2003|No Doubt|It's My Life|US|e|rock
+2003|Sean Paul|Like Glue|INT|e|reggae
+2003|Sin Bandera|Que lloro|LATAM|e|pop
+2003|Sin Bandera|Mientes Tan Bien|LATAM,ES||pop
+2003|The Rasmus|In the Shadows|UK,INT|e|rock
+2003|Wayne Wonder|No Letting Go|INT,JA|e|reggae
+2004|Akon|Locked Up|INT|e|soul
+2004|Beyoncé|Naughty Girl|INT|e|soul
+2004|Britney Spears|Everytime|INT|e|pop
+2004|Ciara|1, 2 Step|INT|e|pop
+2004|Ciara|Goodies|INT|e|pop
+2004|D12|My Band|INT|e|rap
+2004|Daddy Yankee|Lo que pasó, pasó|LATAM,ES|e|latino
+2004|Destiny's Child|Lose My Breath|INT|e|soul
+2004|Don Omar|Dile|LATAM|e|latino
+2004|Gavin DeGraw|I Don't Want to Be|US|e|pop
+2004|Gwen Stefani|Rich Girl|INT|e|pop
+2004|Ja Rule|Wonderful|INT|e|rap
+2004|Jamelia|Superstar|UK|e|pop
+2004|JoJo|Leave (Get Out)|INT|e|soul
+2004|Juan Luis Guerra|Las avispas|LATAM||latino
+2004|Kanye West|All Falls Down|INT|e|rap
+2004|Kelis|Trick Me|UK|e|disco
+2004|Kelly Clarkson|Because of You|INT|e|pop
+2004|Kelly Clarkson|Breakaway|US|e|pop
+2004|Mario|Let Me Love You|INT|e|soul
+2004|Mario Winans|I Don't Wanna Know|INT|e|rap
+2004|Natasha Bedingfield|Unwritten|INT|e|pop
+2004|Nina Sky|Move Ya Body|INT|e|soul
+2004|RBD|Rebelde|LATAM|e|pop
+2004|Sean Paul|I'm Still in Love with You|INT,JA|e|reggae
+2004|Terror Squad|Lean Back|US|e|rap
+2004|The Game|How We Do|INT|e|rap
+2004|The Killers|Somebody Told Me|UK,INT|e|rock
+2004|Usher & Alicia Keys|My Boo|US,INT|e|pop
+2004|Víctor Manuelle|Tengo Ganas|LATAM,ES||latino
+2005|50 Cent|Just a Lil Bit|INT|e|rap
+2005|Amerie|1 Thing|INT|e|pop
+2005|Ashanti|Only U|UK|e|soul
+2005|Backstreet Boys|Incomplete|INT|e|pop
+2005|Bobby Valentino|Slow Down|US|e|soul
+2005|Bow Wow|Let Me Hold You|US|e|pop
+2005|Cascada|Everytime We Touch|INT|e|disco
+2005|Coldplay|Speed of Sound|INT|e|rock
+2005|DHT|Listen to Your Heart|INT|e|pop
+2005|Daddy Yankee|Rompe|LATAM|e|latino
+2005|Damian Marley|Welcome to Jamrock|JA,INT|e|reggae
+2005|Don Omar|Reggaetón latino|LATAM||latino
+2005|Eminem|Mockingbird|INT|e|rap
+2005|Fall Out Boy|Dance, Dance|INT|e|rock
+2005|Foo Fighters|Best of You|INT|e|rock
+2005|Gorillaz|Dare|UK,INT|e|rap
+2005|Green Day|Holiday|US,INT|e|rock
+2005|Gwen Stefani|Hollaback Girl|INT|e|pop
+2005|Gym Class Heroes|Cupid's Chokehold|INT|e|rock
+2005|Jennifer Lopez|Get Right|INT|e|pop
+2005|KT Tunstall|Black Horse and the Cherry Tree|US|e|rock
+2005|Lifehouse|You and Me|US|e|pop
+2005|Mariah Carey|We Belong Together|INT|e|soul
+2005|Mary J. Blige|Be Without You|US|e|soul
+2005|Nickelback|Photograph|US|e|rock
+2005|Reik|Yo quisiera|LATAM|e|pop
+2005|Snoop Dogg|Signs|UK|e|rap
+2005|Stereophonics|Dakota|UK|e|rock
+2005|The Black Eyed Peas|Don't Phunk with My Heart|US|e|rap
+2005|The Chemical Brothers|Galvanize|UK|e|dance
+2005|The Game|Hate It or Love It|INT|e|rap
+2005|The Notorious B.I.G.|Nasty Girl|UK|e|rap
+2005|The Pussycat Dolls|Stickwitu|UK|e|pop
+2005|Wisin & Yandel|Rakata|LATAM|e|latino
+2006|Akon|I Wanna Love You|INT|e|soul
+2006|Arctic Monkeys|When the Sun Goes Down|UK|e|rock
+2006|Aventura|Los infieles|LATAM|e|latino
+2006|Beyoncé|Déjà Vu|INT|e|soul
+2006|Black Eyed Peas|Pump It|UK,INT|e|rap
+2006|Bob Sinclar & Cutee B|Rock This Party (Everybody Dance Now)|UK,INT|e|dance
+2006|Calle 13|Atrévete-te-te|LATAM|e|latino
+2006|Carrie Underwood|Before He Cheats|US|e|pop
+2006|Cassie|Me & U|INT|e|pop
+2006|Chamillionaire|Ridin'|INT|e|rap
+2006|Christina Aguilera|Ain't No Other Man|INT|e|pop
+2006|Corinne Bailey Rae|Put Your Records On|UK|e|pop
+2006|Daughtry|It's Not Over|US|e|pop
+2006|Fergie|Fergalicious|US|e|pop
+2006|Fergie|London Bridge|INT|e|pop
+2006|Gwen Stefani|The Sweet Escape|INT|e|pop
+2006|James Morrison|You Give Me Something|UK|e|pop
+2006|JoJo|Too Little Too Late|INT|e|soul
+2006|Justin Timberlake|My Love|INT|e|pop
+2006|Lily Allen|Smile|UK|e|pop
+2006|Lloyd|You|US|e|soul
+2006|Madonna|Sorry|UK|e|pop
+2006|Maná|Bendita Tu Luz|LATAM,ES||rock
+2006|Mary J. Blige & U2|One|UK|e|soul
+2006|Ne-Yo|So Sick|INT|e|soul
+2006|Nelly Furtado|Promiscuous|INT|e|pop
+2006|Nickelback|Savin' Me|US|e|rock
+2006|Panic! at the Disco|I Write Sins Not Tragedies|US|e|rock
+2006|Paolo Nutini|Last Request|UK|e|pop
+2006|Paulina Rubio|Ni Una Sola Palabra|LATAM,ES||pop
+2006|Pussycat Dolls|Buttons|US|e|pop
+2006|Razorlight|America|UK|e|rock
+2006|Sean Paul|(When You Gonna) Give It Up to Me|US,INT|e|reggae
+2006|Sean Paul|Temperature|INT,JA|e|reggae
+2006|September|Cry for You|UK,INT|e|dance
+2006|The Killers|When You Were Young|UK|e|pop
+2006|The Kooks|Naïve|UK|e|rock
+2006|The Pussycat Dolls|Beep|UK|e|pop
+2006|U2 & Green Day|The Saints Are Coming|UK|e|rock
+2007|50 Cent|Ayo Technology|INT|e|rap
+2007|Akon|Don't Matter|INT|e|soul
+2007|Alex Gaudino|Destination Calabria|UK,INT|e|dance
+2007|Arctic Monkeys|Brianstorm|UK|e|rock
+2007|Avril Lavigne|When You're Gone|UK|e|rock
+2007|Basshunter|Now You're Gone|UK|e|dance
+2007|Britney Spears|Gimme More|UK,INT|e|pop
+2007|Camila|Todo cambió|LATAM|e|pop
+2007|Ciara|Like a Boy|US|e|soul
+2007|Fall Out Boy|Thnks fr th Mmrs|US|e|rock
+2007|Fall Out Boy|This Ain't a Scene, It's an Arms Race|INT|e|rock
+2007|Fergie|Glamorous|INT|e|pop
+2007|Fergie|Big Girls Don't Cry|INT|e|pop
+2007|Flo Rida|Low|INT|e|rap
+2007|James Blunt|1973|UK|e|pop
+2007|Jeff Buckley|Hallelujah|UK,INT|e|rock
+2007|Justin Timberlake|What Goes Around... Comes Around|INT|e|pop
+2007|Justin Timberlake|Summer Love|US|e|pop
+2007|Kaiser Chiefs|Ruby|UK|e|rock
+2007|Kany García|Hoy ya me voy|LATAM||pop
+2007|Linkin Park|Shadow of the Day|US,INT|e|hard
+2007|Lupe Fiasco|Superstar|INT|e|rap
+2007|Madcon|Beggin'|UK,INT|e|rap
+2007|Mark Ronson|Valerie|UK|e|pop
+2007|Ne-Yo|Because of You|INT|e|soul
+2007|Nickelback|Rockstar|INT|e|rock
+2007|OneRepublic|Apologize|US,INT|e|pop
+2007|Sara Bareilles|Love Song|INT|e|pop
+2007|Soulja Boy Tell 'Em|Crank That (Soulja Boy)|INT|e|rap
+2007|Timbaland|The Way I Are|INT|e|pop
+2007|Timbaland|Give It to Me|INT|e|pop
+2008|Alexandra Burke|Hallelujah|UK|e|pop
+2008|Basshunter|All I Ever Wanted|UK|e|dance
+2008|Britney Spears|Circus|US,INT|e|pop
+2008|Duffy|Warwick Avenue|UK|e|pop
+2008|Eric Prydz|Pjanoo|UK|e|dance
+2008|Estelle|American Boy|INT|e|soul
+2008|Guru Josh Project|Infinity 2008|UK,INT|e|disco
+2008|James Morrison|Broken Strings|UK,INT|e|pop
+2008|Jordin Sparks & Chris Brown|No Air|INT|e|pop
+2008|Kanye West|Heartless|INT|e|rap
+2008|Kardinal Offishall|Dangerous|US|e|rap
+2008|Kid Rock|All Summer Long|INT|e|rock
+2008|Leona Lewis|Better in Time|US|e|pop
+2008|Lil Wayne|A Milli|US|e|rap
+2008|Luis Fonsi|No Me Doy Por Vencido|LATAM,ES||latino
+2008|M.I.A.|Paper Planes|US,INT|e|dance
+2008|Madonna|4 Minutes|INT|e|pop
+2008|Mariah Carey|Touch My Body|INT|e|soul
+2008|Metro Station|Shake It|INT|e|pop
+2008|Natasha Bedingfield|Pocketful of Sunshine|US,INT|e|pop
+2008|Ne-Yo|Miss Independent|INT|e|soul
+2008|Ne-Yo|Closer|INT|e|soul
+2008|Pussycat Dolls|When I Grow Up|US,INT|e|pop
+2008|T.I.|Live Your Life|INT|e|rap
+2008|T.I.|Whatever You Like|US|e|rap
+2008|The All-American Rejects|Gives You Hell|US|e|rock
+2008|The Fray|You Found Me|US|e|rock
+2008|The Killers|Human|UK|e|rock
+2008|Usher|Love in This Club|INT|e|soul
+2009|Agnes|Release Me|UK|e|pop
+2009|Akon|Beautiful|INT|e|soul
+2009|Aventura|Dile al Amor|LATAM,ES|e|latino
+2009|Beyoncé|Sweet Dreams|INT|e|soul
+2009|Black Eyed Peas|Meet Me Halfway|UK,INT|e|rap
+2009|Camila|Mientes|LATAM|e|pop
+2009|Cascada|Evacuate the Dancefloor|UK|e|disco
+2009|Cheryl Cole|Fight for This Love|UK|e|pop
+2009|Espinoza Paz|Lo Intentamos|LATAM,ES||latino
+2009|Flo Rida|Right Round|INT|e|rap
+2009|Iyaz|Replay|INT|e|pop
+2009|Jason Derulo|Whatcha Say|INT|e|pop
+2009|Jay Sean|Down|INT|e|soul
+2009|Jay-Z|Run This Town|INT|e|rap
+2009|La Roux|Bulletproof|INT|e|dance
+2009|Lady Gaga|LoveGame|US|e|pop
+2009|Linkin Park|New Divide|US|e|hard
+2009|Michael Bublé|Haven't Met You Yet|INT|e|pop
+2009|Miley Cyrus|The Climb|US|e|pop
+2009|Pitbull|I Know You Want Me (Calle Ocho)|INT|e|dance
+2009|Pussycat Dolls|I Hate This Part|US|e|pop
+2009|Shakira|She Wolf|INT|e|latino
+2009|Soulja Boy Tell 'Em|Kiss Me thru the Phone|INT|e|rap
+2009|T.I.|Dead and Gone|INT|e|rap
+2009|Taio Cruz|Break Your Heart|INT|e|pop
+2009|Timbaland & Katy Perry|If We Ever Meet Again|UK|e|pop
+2010|Alicia Keys|Empire State of Mind (Part II) Broken Down|UK,INT|e|soul
+2010|Aloe Blacc|I Need a Dollar|UK|e|pop
+2010|B.o.B|Airplanes|INT|e|rap
+2010|B.o.B|Nothin' on You|INT|e|rap
+2010|Diddy – Dirty Money|Coming Home|INT|e|rap
+2010|Eminem|Not Afraid|INT|e|rap
+2010|Enrique Iglesias|Cuando Me Enamoro|LATAM,ES||latino
+2010|Far East Movement|Like a G6|INT|e|pop
+2010|Gyptian|Hold You|JA,INT|e|reggae
+2010|Jeremih|Down on Me|US|e|soul
+2010|Justin Bieber|Baby|INT|e|pop
+2010|Katy Perry|Teenage Dream|INT|e|pop
+2010|Kesha|We R Who We R|INT|e|pop
+2010|Lady Gaga|Telephone|INT|e|pop
+2010|Lady Gaga|Alejandro|INT|e|pop
+2010|Mike Posner|Cooler Than Me|INT|e|dance
+2010|Nelly|Just a Dream|INT|e|soul
+2010|Pitbull|Hey Baby (Drop It to the Floor)|US,INT|e|dance
+2010|Plan B|She Said|UK|e|rap
+2010|Rihanna|What's My Name?|INT|e|soul
+2010|Taio Cruz|Dynamite|INT|e|pop|en
+2010|The Black Eyed Peas|The Time (Dirty Bit)|US,INT|e|rap
+2010|Usher|DJ Got Us Fallin' in Love|INT|e|soul
+2010|Usher|OMG|INT|e|soul
+2010|Waka Flocka Flame|No Hands|US|e|rap
+2011|Adele|Rumour Has It|US|e|pop
+2011|Black Eyed Peas|Just Can't Get Enough|UK,INT|e|rap
+2011|Britney Spears|I Wanna Go|US,INT|e|pop
+2011|Britney Spears|Till the World Ends|US|e|pop
+2011|Bruno Mars|It Will Rain|US,INT|e|pop
+2011|Calle 13|Latinoamérica|LATAM,ES|e|latino
+2011|Capital Cities|Safe and Sound|US,INT|e|rock
+2011|Cobra Starship|You Make Me Feel...|US|e|pop
+2011|David Guetta|Where Them Girls At|INT|e|dance
+2011|David Guetta|Without You|INT|e|dance
+2011|David Guetta|Turn Me On|INT|e|dance
+2011|Don Omar|Hasta Que Salga el Sol|LATAM,ES||rap
+2011|Dr. Dre|I Need a Doctor|INT|e|rap
+2011|Flo Rida|Good Feeling|INT|e|rap
+2011|Flo Rida|Wild Ones|INT|e|rap
+2011|Gym Class Heroes|Stereo Hearts|INT|e|rock
+2011|Imagine Dragons|It's Time|US,INT|e|rock
+2011|J. Cole|Work Out|US|e|rap
+2011|Jessie J|Domino|INT|e|pop
+2011|Kanye West|All of the Lights|US|e|rap
+2011|Katy Perry|The One That Got Away|US,INT|e|pop
+2011|Katy Perry|Last Friday Night (T.G.I.F.)|INT|e|pop
+2011|Katy Perry|E.T.|INT|e|pop
+2011|Kelly Clarkson|Stronger (What Doesn't Kill You)|INT|e|pop
+2011|Kesha|Blow|US|e|pop
+2011|Miguel|Sure Thing|INT|e|soul
+2011|Pitbull|International Love|INT|e|dance
+2011|Rihanna|S&M|INT|e|soul
+2011|Romeo Santos|Promise|LATAM|e|latino
+2011|Romeo Santos|You|LATAM||latino
+2011|Sean Paul|She Doesn't Mind|UK,INT|e|reggae
+2011|Snoop Dogg vs. David Guetta|Sweat|UK|e|rap
+2012|Avicii & Nicky Romero|I Could Be the One|UK|e|dance
+2012|Coldplay & Rihanna|Princess of China|UK|e|rock
+2012|Disclosure|Latch|US,INT||dance
+2012|Fun|Some Nights|INT|e|pop
+2012|Justin Bieber|Beauty and a Beat|US,INT|e|pop
+2012|Katy Perry|Part of Me|INT|e|pop
+2012|Nicki Minaj|Starships|INT|e|rap
+2012|Olly Murs|Troublemaker|INT|e|pop
+2012|Rihanna|Where Have You Been|INT|e|soul
+2012|The Script|Hall of Fame|INT|e|pop
+2012|Train|Drive By|INT|e|rock
+2012|Wisin & Yandel|Algo Me Gusta de Ti|LATAM,ES||rap
+2012|will.i.am|This Is Love|UK|e|dance
+2013|A Great Big World & Christina Aguilera|Say Something|INT||rock
+2013|American Authors|Best Day of My Life|US||rock
+2013|Beyoncé|Drunk in Love|INT||soul
+2013|Bruno Mars|When I Was Your Man|INT|e|pop
+2013|Bruno Mars|Treasure|US,INT|e|pop
+2013|DJ Snake & Lil Jon|Turn Down for What|US||dance
+2013|Demi Lovato|Heart Attack|INT|e|pop
+2013|Drake|Hold On, We're Going Home|INT|e|rap
+2013|Echosmith|Cool Kids|US||rock
+2013|Fall Out Boy|My Songs Know What You Did in the Dark (Light Em Up)|INT|e|rock
+2013|J Balvin|6 AM|LATAM|e|latino
+2013|Jason Derulo|Trumpets|INT|e|pop
+2013|Jason Derulo|Talk Dirty|INT|e|pop
+2013|John Newman|Love Me Again|UK,INT|e|pop
+2013|Justin Timberlake|Mirrors|INT|e|pop
+2013|Lady Gaga|Applause|INT|e|pop
+2013|Lil Wayne|Love Me|US,INT|e|rap
+2013|Lily Allen|Somewhere Only We Know|UK,INT|e|pop
+2013|Lorde|Team|US,INT||pop
+2013|MKTO|Classic|US||pop
+2013|Miley Cyrus|We Can't Stop|INT|e|pop
+2013|One Direction|Story of My Life|INT|e|pop
+2013|Pitbull|Timber|INT||dance
+2013|Pitbull|Feel This Moment|INT|e|dance
+2013|Rihanna|Stay|INT|e|soul
+2013|Romeo Santos|Propuesta indecente|LATAM,ES|e|latino
+2013|Sam Smith|Money on My Mind|UK||soul
+2013|Selena Gomez|Come & Get It|INT|e|pop
+2013|Sia|Elastic Heart|INT||pop
+2013|Tove Lo|Habits (Stay High)|US,INT||rock
+2013|will.i.am|thatPower|INT|e|dance
+2014|Becky G|Shower|US,INT||pop
+2014|Calvin Harris|Summer|INT||dance
+2014|Calvin Harris|Outside|UK,INT||dance
+2014|Charli XCX|Boom Clap|INT||pop
+2014|DJ Snake & AlunaGeorge|You Know You Like It|US||dance
+2014|Elle King|Ex's & Oh's|US||rock
+2014|Fall Out Boy|Centuries|US||rock
+2014|Galantis|Runaway (U & I)|UK||dance
+2014|Iggy Azalea|Black Widow|INT||rap
+2014|Iggy Azalea|Fancy|INT||rap
+2014|James Bay|Hold Back the River|UK||folk
+2014|James Bay|Let It Go|INT||rock
+2014|Jeremih|Don't Tell 'Em|INT||soul
+2014|Jessie J, Ariana Grande & Nicki Minaj|Bang Bang|INT||pop
+2014|Kiesza|Hideaway|UK,INT||dance
+2014|Lilly Wood and the Prick & Robin Schulz|Prayer in C|UK||folk|en
+2014|Maroon 5|Animals|US,INT||pop|en
+2014|Maroon 5|Maps|INT||pop
+2014|One Direction|Steal My Girl|UK||pop
+2014|Route 94|My Love|UK||dance
+2014|Sam Smith|I'm Not the Only One|INT||soul
+2014|The Weeknd|Earned It|INT||soul
+2014|Trey Songz|Na Na|US,INT||soul
+2014|Walk the Moon|Shut Up and Dance|INT||rock
+2015|Alessia Cara|Here|US,INT||pop
+2015|Ariana Grande|One Last Time|INT||pop
+2015|Ariana Grande and The Weeknd|Love Me Harder|US,INT||pop
+2015|Bryson Tiller|Don't|US,INT||soul
+2015|Calvin Harris & Disciples|How Deep Is Your Love|INT||dance
+2015|Charlie Puth|One Call Away|US||pop
+2015|David Guetta|Hey Mama|INT||dance
+2015|Demi Lovato|Cool for the Summer|INT||pop
+2015|Desiigner|Panda|INT||rap
+2015|Ed Sheeran|Photograph|US,INT||pop
+2015|Fifth Harmony|Worth It|INT||dance
+2015|G-Eazy & Bebe Rexha|Me, Myself & I|US,INT||rap
+2015|Jack Ü|Where Are Ü Now|INT||dance
+2015|Jason Derulo|Want to Want Me|INT||pop
+2015|Justin Bieber|What Do You Mean?|INT||pop
+2015|Naughty Boy|Runnin' (Lose It All)|UK||pop
+2015|One Direction|Drag Me Down|INT||pop
+2015|R. City|Locked Away|INT||dance
+2015|Sam Smith|Writing's on the Wall|UK||soul
+2015|Selena Gomez|Same Old Love|US,INT||pop
+2015|Selena Gomez|Good for You|US||pop
+2015|Shawn Mendes|Stitches|INT||pop
+2015|The Weeknd|The Hills|INT||soul
+2015|Tove Lo|Talking Body|US,INT||rock
+2015|X Ambassadors|Renegades|US,INT||rock
+2015|Zara Larsson & MNEK|Never Forget You|INT||pop
+2016|Adele|Send My Love (To Your New Lover)|INT||pop
+2016|Alessia Cara|Scars to Your Beautiful|US||pop
+2016|Ariana Grande|Into You|US,INT||pop
+2016|Ariana Grande|Dangerous Woman|US,INT||pop
+2016|Calum Scott|Dancing On My Own|UK||pop
+2016|Charlie Puth|We Don't Talk Anymore|US,INT||pop
+2016|Childish Gambino|Redbone|US||rap
+2016|DJ Snake|Let Me Love You|INT||dance
+2016|Daddy Yankee|Shaky Shaky|LATAM|e|latino
+2016|Danny Ocean|Me rehúso|LATAM,ES|e|latino
+2016|Fifth Harmony|Work from Home|INT||pop
+2016|Flume|Never Be Like You|US||dance
+2016|Future|Low Life|US||rap
+2016|Galantis|No Money|UK||dance
+2016|Gnash|I Hate U, I Love U|INT||rock
+2016|James Arthur|Say You Won't Let Go|INT||pop
+2016|Jax Jones|You Don't Know Me|UK,INT||dance
+2016|Jonas Blue|Perfect Strangers|UK||dance
+2016|Kent Jones|Don't Mind|INT||rap
+2016|Lil Wayne, Wiz Khalifa & Imagine Dragons|Sucker for Pain|US,INT||rap
+2016|Lizzo|Good as Hell|INT||disco
+2016|Maroon 5|Don't Wanna Know|INT||pop
+2016|Meghan Trainor|No|US,INT||pop
+2016|Meghan Trainor|Me Too|US||pop
+2016|P!nk|Just Like Fire|US||pop
+2016|Post Malone|Congratulations|US||rap
+2016|Rae Sremmurd|Black Beatles|INT||rap
+2016|Rihanna|Love on the Brain|US,INT||soul
+2016|Shawn Mendes|Mercy|US,INT||pop
+2016|Sia|The Greatest|UK,INT||pop
+2016|The Chainsmokers|Don't Let Me Down|INT||dance
+2016|The Weeknd|I Feel It Coming|INT||soul
+2016|Travis Scott|Goosebumps|INT||rap
+2016|Twenty One Pilots|Ride|US,INT||rock
+2016|Zayn|Pillowtalk|INT||dance
+2016|Zayn & Taylor Swift|I Don't Wanna Live Forever|INT||pop
+2017|Avicii|Lonely Together|UK||dance
+2017|Bruno Mars|That's What I Like|US,INT||pop
+2017|Calvin Harris|Feels|INT||dance
+2017|Camila Cabello|Never Be the Same|INT||latino
+2017|Charlie Puth|How Long|INT||pop
+2017|Clean Bandit|Symphony|UK,INT||dance
+2017|DJ Khaled|Wild Thoughts|INT||rap
+2017|DJ Khaled|I'm the One|INT||rap
+2017|Drake|Passionfruit|INT||rap
+2017|Ed Sheeran|Galway Girl|UK,INT||pop
+2017|French Montana|Unforgettable|INT||rap
+2017|Future|Mask Off|US,INT||rap
+2017|G-Eazy & Halsey|Him & I|US,INT||rap
+2017|Harry Styles|Sign of the Times|INT||pop
+2017|Imagine Dragons|Whatever It Takes|US,INT||rock
+2017|Jonas Blue|Mama|UK||dance
+2017|Julia Michaels|Issues|INT||pop
+2017|Keala Settle & The Greatest Showman Ensemble|This Is Me|UK||pop
+2017|Khalid|Young Dumb & Broke|US||soul
+2017|Kygo & Selena Gomez|It Ain't Me|INT||dance
+2017|Lauv|I Like Me Better|US||pop
+2017|Lewis Capaldi|Bruises|UK||rock
+2017|Lil Uzi Vert|XO Tour Llif3|US||rap
+2017|Loud Luxury|Body|UK||dance
+2017|Maroon 5|Cold|US,INT||pop
+2017|Marshmello|Silence|UK||dance
+2017|Måneskin|Beggin'|INT||rock
+2017|NF|Let You Down|INT||rap
+2017|Natti Natasha & Ozuna|Criminal|LATAM|e|latino
+2017|Offset & Metro Boomin|Ric Flair Drip|US||rap
+2017|Ozuna|Se preparó|LATAM|e|latino
+2017|Rae Sremmurd|Swang|US||rap
+2017|Taylor Swift|Look What You Made Me Do|INT||pop
+2017|The Chainsmokers|Paris|INT||dance
+2017|Zayn|Dusk Till Dawn|UK,INT||rock
+2018|5 Seconds of Summer|Youngblood|INT||pop
+2018|A Boogie wit da Hoodie|Look Back at It|US||rap
+2018|Ariana Grande|No Tears Left to Cry|INT||pop
+2018|Bad Bunny|Mia|US,INT,LATAM||latino
+2018|Becky G & Natti Natasha|Sin pijama|LATAM,ES|e|latino
+2018|Billie Eilish|When the Party's Over|US,INT||pop
+2018|Bruno Mars|Finesse|INT||pop
+2018|Calvin Harris & Sam Smith|Promises|UK,INT||dance
+2018|Cardi B, Bad Bunny & J Balvin|I Like It|INT||rap
+2018|Clean Bandit|Solo|UK,INT||dance
+2018|DJ Snake|Taki Taki|US,LATAM||dance
+2018|Dean Lewis|Be Alright|US,INT||folk
+2018|Drake|Don't Matter to Me|UK,INT||rap
+2018|Ellie Goulding & Diplo|Close to Me|US,INT||pop
+2018|Gucci Mane, Bruno Mars & Kodak Black|Wake Up in the Sky|US||rap
+2018|Halsey|Without Me|INT||rock
+2018|Imagine Dragons|Natural|US,INT||rock
+2018|Juice Wrld|Lucid Dreams|INT||rap
+2018|Kendrick Lamar & SZA|All the Stars|INT||rap
+2018|Koffee|Toast|JA|e|reggae
+2018|Lauren Daigle|You Say|US||pop
+2018|Lil Baby & Gunna|Drip Too Hard|US||rap
+2018|Mark Ronson|Nothing Breaks Like a Heart|UK,INT||dance
+2018|Marshmello & Anne-Marie|Friends|INT||dance
+2018|Migos|Walk It Talk It|US||rap
+2018|Panic! at the Disco|High Hopes|US,INT||rock
+2018|Post Malone|Better Now|INT||rap
+2018|Post Malone & Swae Lee|Sunflower|INT||rap
+2018|Rudimental|These Days|UK,INT||dance
+2018|Shaed|Trampoline|US,INT||pop
+2018|Shawn Mendes|In My Blood|INT||pop
+2018|Travis Scott|Sicko Mode|INT||rap
+2018|Trevor Daniel|Falling|US||pop
+2018|Tyga|Taste|INT||rap
+2018|YNW Melly|Murder on My Mind|US||rap
+2019|Arizona Zervas|Roxanne|INT||rap
+2019|CKay|Love Nwantiti (Ah Ah Ah)|INT||pop
+2019|Cardi B & Bruno Mars|Please Me|US||rap
+2019|Harry Styles|Adore You|INT||pop
+2019|Kygo & Whitney Houston|Higher Love|UK||dance
+2019|Lewis Capaldi|Before You Go|INT||rock
+2019|Lil Tecca|Ransom|INT||rap
+2019|Meduza|Piece of Your Heart|UK||dance
+2019|Sam Smith & Normani|Dancing with a Stranger|INT||soul
+2019|Selena Gomez|Lose You to Love Me|INT||pop
+2019|Taylor Swift|Cruel Summer|INT||pop
+2019|Travis Scott|Highest in the Room|INT||rap
+2019|Young Thug, J. Cole & Travis Scott|The London|US||rap
+2020|24kGoldn|Mood|INT||rock
+2020|Billie Eilish|No Time to Die|UK,INT||pop
+2020|Chappell Roan|Pink Pony Club|INT||pop
+2020|DaBaby|Rockstar|INT||rap
+2020|Eminem|Godzilla|INT||rap
+2020|Future|Life Is Good|INT||rock
+2020|Internet Money & Gunna|Lemonade|INT||rap
+2020|Jawsh 685 & Jason Derulo|Savage Love (Laxed – Siren Beat)|INT||pop
+2020|Justin Bieber & Benny Blanco|Lonely|US,INT||pop
+2020|Maluma|Hawái|LATAM,ES,INT|e|latino
+2020|Pop Smoke|What You Know Bout Love|INT||rap
+2020|Pop Smoke|For the Night|US||rap
+2020|Powfu|Death Bed|INT||rap
+2020|Roddy Ricch|The Box|INT||rap
+2020|SZA|Good Days|US||soul
+2020|Tate McRae|You Broke Me First|INT||dance
+2020|Tiësto|The Business|UK||dance
+2021|Adele|Oh My God|INT||pop
+2021|BTS|Butter|INT||pop
+2021|Billie Eilish|Happier Than Ever|INT||pop
+2021|Coldplay & BTS|My Universe|UK,INT||rock
+2021|Doja Cat|Woman|US,INT||pop
+2021|Farruko|Pepas|LATAM,ES,INT|e|latino
+2021|Imagine Dragons & JID|Enemy|US,INT||rock
+2021|Kali Uchis|Telepatía|US,LATAM||latino
+2021|Lil Nas X|Thats What I Want|INT||pop
+2021|Lil Nas X & Jack Harlow|Industry Baby|INT||rap
+2021|Lost Frequencies|Where Are You Now|UK,INT||dance
+2021|Maroon 5|Beautiful Mistakes|US||pop
+2021|Nathan Evans, 220 Kid & Billen Ted|Wellerman|UK,INT||pop
+2021|Nicky Youre & Dazy|Sunroof|US||pop
+2021|Olivia Rodrigo|Deja Vu|INT||rock
+2021|Olivia Rodrigo|Traitor|INT||rock
+2021|Stephen Sanchez|Until I Found You|US,INT||folk
+2022|Bad Bunny|Moscow Mule|US,INT,LATAM||latino
+2022|Becky G & Karol G|Mamiii|US,LATAM||latino
+2022|Burna Boy|Last Last|UK||pop
+2022|Camila Cabello|Bam Bam|INT||latino
+2022|Central Cee|Doja|UK||rap
+2022|Djo|End of Beginning|INT||rock
+2022|Elton John & Britney Spears|Hold Me Closer|UK||pop
+2022|Future|Wait for U|INT||rap
+2022|Harry Styles|Late Night Talking|INT||pop
+2022|Joji|Glimpse of Us|US,INT||pop
+2022|Jvke|Golden Hour|US||pop
+2022|Lewis Capaldi|Forget Me|UK||rock
+2022|Libianca|People|UK||pop
+2022|Lizzy McAlpine|Ceilings|UK||rock
+2022|Metro Boomin, Future & Chris Brown|Superhero (Heroes & Villains)|US||rap
+2022|Metro Boomin, the Weeknd & 21 Savage|Creepin'|INT||rap
+2022|Noah Kahan|Stick Season|INT||rock
+2022|Raye|Escapism|INT||pop
+2022|Shakira & Ozuna|Monotonía|LATAM,ES|e|latino
+2022|Shakira & Rauw Alejandro|Te felicito|LATAM,ES|e|latino
+2022|Steve Lacy|Bad Habit|INT||soul
+2023|Cassö, Raye & D-Block Europe|Prada|UK,INT||dance
+2023|Dasha|Austin|INT||pop
+2023|David Kushner|Daylight|INT||pop
+2023|Doja Cat|Paint the Town Red|INT||pop
+2023|Drake|Rich Baby Daddy|INT||rap
+2023|Dua Lipa|Houdini|INT||pop
+2023|Eslabon Armado & Peso Pluma|Ella Baila Sola|LATAM,ES,US||latino
+2023|FloyyMenor & Cris MJ|Gata Only|LATAM,ES,US,INT||latino
+2023|Grupo Frontera & Bad Bunny|Un x100to|LATAM,ES,US||latino
+2023|Kenya Grace|Strangers|UK||dance
+2023|Luke Combs|Fast Car|US||pop
+2023|Olivia Rodrigo|Vampire|INT||rock
+2023|Peggy Gou|(It Goes Like) Nanana|UK,INT||dance
+2023|SZA|Snooze|US,INT||soul
+2023|Teddy Swims|The Door|UK,INT||soul
+2023|The Beatles|Now and Then|UK||rock
+2023|Tyla|Water|INT||pop
+2023|YG Marley|Praise Jah in the Moonlight|UK||reggae
+2024|Ariana Grande|We Can't Be Friends (Wait for Your Love)|INT||pop
+2024|Benson Boone|Slow It Down|US,INT||pop
+2024|Billie Eilish|Lunch|INT||pop
+2024|Charli XCX|Guess|UK,INT||dance
+2024|Chrystal|The Days|UK,INT||dance
+2024|Eminem|Houdini|INT||rap
+2024|Gracie Abrams|That's So True|INT||pop
+2024|Gracie Abrams|I Love You, I'm Sorry|UK,INT||pop
+2024|Karol G|Si antes te hubiera conocido|LATAM,ES|e|latino
+2024|Kendrick Lamar & SZA|Luther|INT||rap
+2024|Myles Smith|Stargazing|INT||rock
+2024|Ravyn Lenae|Love Me Not|INT||soul
+2024|Sabrina Carpenter|Taste|INT||pop
+2024|Sombr|Back to Friends|INT||rock
+2024|Teddy Swims|Bad Dreams|INT||soul
+2024|The Marías|No One Noticed|US,INT||rock
+2024|The Weeknd & Playboi Carti|Timeless|INT||soul
+2024|Tommy Richman|Million Dollar Baby|INT||rap
+2024|Tyler, the Creator|Like Him|US,INT||rap
+2025|Bad Bunny|DTMF|LATAM,ES,US,INT||latino
+2025|Bad Bunny|Baile Inolvidable|LATAM,ES,US,INT||latino
+2025|Benson Boone|Mystical Magical|US,INT||pop
+2025|Benson Boone|Sorry I'm Here for Someone Else|US||pop
+2025|Dave|Raindance|UK,INT||chanson
+2025|Disco Lines & Tinashe|No Broke Boys|UK,INT||dance
+2025|Doechii|Anxiety|INT||rap
+2025|Drake|Nokia|INT||rap
+2025|Ed Sheeran|Azizam|UK,INT||pop
+2025|Ed Sheeran|Sapphire|UK,INT||pop
+2025|Justin Bieber|Daisies|INT||pop
+2025|Lewis Capaldi|Survive|UK||rock
+2025|Olivia Dean|So Easy (To Fall in Love)|UK,INT||pop
+2025|Olivia Dean|Man I Need|UK,INT||pop
+2025|Olivia Dean|Nice to Each Other|UK||pop
+2025|Raye|Where Is My Husband!|UK,INT||pop
+2025|Sabrina Carpenter|Manchild|INT||pop
+2025|Sabrina Carpenter|Tears|UK||pop
+2025|Saja Boys|Soda Pop|UK,INT||pop
+2025|Sam Fender & Olivia Dean|Rein Me In|UK,INT||rock
+2025|Sombr|Undressed|INT||rock
+2025|Tate McRae|Sports Car|INT||pop
+2025|Taylor Swift|The Fate of Ophelia|UK,INT||pop
+2025|Taylor Swift|Opalite|UK,INT||pop
+2025|Taylor Swift|Elizabeth Taylor|UK,INT||pop
+2025|WizTheMc & Bees & Honey|Show Me Love|UK,INT||pop
+# ajout 26.12.2026 (3) : jazz et reggae
+1937|Django Reinhardt & Stéphane Grappelli|Minor Swing|FR,INT|e|jazz|xx
+1940|Django Reinhardt|Nuages|FR|e|jazz|xx
+1939|Glenn Miller|In the Mood|INT|e|jazz
+1939|Glenn Miller|Moonlight Serenade|INT|e|jazz
+1937|Benny Goodman|Sing, Sing, Sing|INT||jazz
+1941|Duke Ellington|Take the "A" Train|INT||jazz
+1939|Billie Holiday|Strange Fruit|INT|e|jazz
+1941|Billie Holiday|God Bless the Child|INT||jazz
+1936|Billie Holiday|Summertime|INT||jazz
+1958|Billie Holiday|I'm a Fool to Want You|US,UK|e|jazz
+1952|Sidney Bechet|Petite fleur|FR,INT|e|jazz|xx
+1949|Sidney Bechet|Les Oignons|FR||jazz|xx
+1950|Sidney Bechet|Dans les rues d'Antibes|FR||jazz|xx
+1950|Louis Armstrong|La vie en rose|INT|e|jazz|en
+1938|Louis Armstrong|When the Saints Go Marching In|INT|e|jazz
+1955|Louis Armstrong|Mack the Knife|INT|e|jazz
+1961|Louis Armstrong|Go Down Moses|INT|e|jazz
+1969|Louis Armstrong|We Have All the Time in the World|INT|e|jazz
+1956|Ella Fitzgerald & Louis Armstrong|Cheek to Cheek|INT|e|jazz
+1957|Ella Fitzgerald & Louis Armstrong|Summertime|INT|e|jazz
+1956|Ella Fitzgerald & Louis Armstrong|Dream a Little Dream of Me|INT|e|jazz
+1956|Ella Fitzgerald|The Lady Is a Tramp|INT||jazz
+1956|Ella Fitzgerald|Ev'ry Time We Say Goodbye|INT||jazz
+1960|Ella Fitzgerald|Mack the Knife|INT||jazz
+1957|Ella Fitzgerald|Blue Skies|US,UK||jazz
+1951|Nat King Cole|Unforgettable|INT|e|jazz
+1950|Nat King Cole|Mona Lisa|INT||jazz
+1964|Nat King Cole|L-O-V-E|INT|e|jazz
+1948|Nat King Cole|Nature Boy|INT|e|jazz
+1956|Nat King Cole|When I Fall in Love|INT|e|jazz
+1958|Nat King Cole|Quizás, quizás, quizás|INT,LATAM,ES|e|jazz
+1956|Frank Sinatra|I've Got You Under My Skin|INT|e|jazz
+1964|Frank Sinatra|Fly Me to the Moon|INT|e|jazz
+1980|Frank Sinatra|Theme from New York, New York|INT|e|jazz
+1957|Frank Sinatra|The Lady Is a Tramp|INT|e|jazz
+1966|Frank Sinatra|That's Life|INT|e|jazz
+1965|Frank Sinatra|It Was a Very Good Year|US,UK|e|jazz
+1964|Frank Sinatra|The Way You Look Tonight|INT|e|jazz
+1956|Frank Sinatra|You Make Me Feel So Young|US,UK|e|jazz
+1958|Peggy Lee|Fever|INT|e|jazz
+1960|Etta James|At Last|INT|e|jazz
+1955|Julie London|Cry Me a River|INT|e|jazz
+1954|Sarah Vaughan|Lullaby of Birdland|US,UK|e|jazz
+1959|Sarah Vaughan|Broken Hearted Melody|US,UK||jazz
+1965|Nina Simone|Feeling Good|INT|e|jazz
+1958|Nina Simone|My Baby Just Cares for Me|INT|e|jazz
+1965|Nina Simone|I Put a Spell on You|INT|e|jazz
+1965|Nina Simone|Sinnerman|INT|e|jazz
+1965|Nina Simone|Ne me quitte pas|INT,FR|e|jazz
+1964|Nina Simone|Don't Let Me Be Misunderstood|INT|e|jazz
+1964|Nina Simone|Mississippi Goddam|US,FR||jazz|en
+1967|Nina Simone|I Wish I Knew How It Would Feel to Be Free|INT|e|jazz
+1959|Nina Simone|I Loves You, Porgy|US,FR||jazz|en
+1954|Chet Baker|My Funny Valentine|INT|e|jazz
+1954|Chet Baker|I Fall in Love Too Easily|INT|e|jazz
+1954|Chet Baker|But Not for Me|US,FR|e|jazz|en
+1959|Miles Davis|So What|INT|e|jazz|xx
+1959|Miles Davis|Blue in Green|INT|e|jazz|xx
+1959|Miles Davis|Freddie Freeloader|US,FR|e|jazz|xx
+1957|Miles Davis|'Round Midnight|INT||jazz|xx
+1958|Miles Davis|Générique|FR|e|jazz|xx
+1961|Miles Davis|Someday My Prince Will Come|US,FR||jazz|xx
+1961|John Coltrane|My Favorite Things|INT|e|jazz|xx
+1960|John Coltrane|Giant Steps|INT||jazz|xx
+1960|John Coltrane|Naima|US,FR|e|jazz|xx
+1957|John Coltrane|Blue Train|US,FR|e|jazz|xx
+1959|The Dave Brubeck Quartet|Take Five|INT|e|jazz
+1959|The Dave Brubeck Quartet|Blue Rondo à la Turk|INT||jazz
+1961|The Dave Brubeck Quartet|Unsquare Dance|US,UK||jazz
+1958|Art Blakey & The Jazz Messengers|Moanin'|INT|e|jazz
+1964|Horace Silver|Song for My Father|US,FR||jazz|en
+1959|Charles Mingus|Goodbye Pork Pie Hat|US,FR||jazz|en
+1947|Thelonious Monk|'Round Midnight|US,FR||jazz|en
+1961|Bill Evans|Waltz for Debby|US,FR||jazz|en
+1956|Sonny Rollins|St. Thomas|US,FR||jazz|en
+1958|Cannonball Adderley|Autumn Leaves|US,FR|e|jazz|en
+1966|Cannonball Adderley|Mercy, Mercy, Mercy|US,UK||jazz
+1962|Herbie Hancock|Watermelon Man|INT|e|jazz
+1965|Herbie Hancock|Maiden Voyage|US,FR||jazz|en
+1964|Herbie Hancock|Cantaloupe Island|INT|e|jazz
+1973|Herbie Hancock|Chameleon|INT|e|jazz
+1983|Herbie Hancock|Rockit|INT|e|jazz
+1977|Weather Report|Birdland|INT||jazz
+1962|Stan Getz & Charlie Byrd|Desafinado|INT|e|jazz
+1964|Stan Getz & João Gilberto|Corcovado|INT|e|jazz
+1962|Quincy Jones|Soul Bossa Nova|INT|e|jazz
+1963|Kenny Burrell|Chitlins con Carne|US,UK||jazz
+1960|Wes Montgomery|Four on Six|US,FR||jazz|en
+1965|Vince Guaraldi Trio|Linus and Lucy|US|e|jazz
+1965|Ramsey Lewis|The In Crowd|US,UK||jazz
+1973|Eumir Deodato|Also sprach Zarathustra|INT||jazz
+1976|George Benson|Breezin'|INT|e|jazz
+1977|George Benson|On Broadway|INT|e|jazz
+1980|George Benson|Give Me the Night|INT|e|disco
+1976|George Benson|This Masquerade|US,UK||jazz
+1983|George Benson|In Your Eyes|US,UK||jazz
+1977|Chuck Mangione|Feels So Good|US||jazz
+1980|Grover Washington Jr.|Just the Two of Us|INT|e|jazz
+1981|Al Jarreau|We're in This Love Together|INT||jazz
+1983|Al Jarreau|Mornin'|INT|e|jazz
+1987|Al Jarreau|Moonlighting|INT||jazz
+1987|Kenny G|Songbird|US,INT||jazz
+1978|Pat Metheny Group|Phase Dance|US,FR||jazz|en
+1972|Chick Corea|Spain|US,ES||jazz|en
+1976|The Manhattan Transfer|Chanson d'amour|INT,FR||jazz|en
+1993|Us3|Cantaloop (Flip Fantasia)|INT|e|jazz
+2002|Norah Jones|Come Away with Me|INT|e|jazz
+2002|Norah Jones|Turn Me On|INT|e|jazz
+2004|Norah Jones|Sunrise|INT|e|jazz
+1999|Diana Krall|Let's Face the Music and Dance|INT||jazz
+2001|Diana Krall|The Look of Love|INT|e|jazz
+2001|Diana Krall|Cry Me a River|INT|e|jazz
+2003|Jamie Cullum|What a Difference a Day Made|UK,FR,CH|e|jazz|en
+2003|Jamie Cullum|All at Sea|UK,CH||jazz
+2005|Jamie Cullum|Mind Trick|UK,CH||jazz
+2004|Madeleine Peyroux|Dance Me to the End of Love|INT,FR|e|jazz|en
+2005|Michael Bublé|Feeling Good|INT|e|jazz
+2005|Michael Bublé|Home|INT|e|pop
+2003|Michael Bublé|Sway|INT|e|jazz
+2007|Michael Bublé|Everything|INT|e|pop
+2003|Michael Bublé|Fever|INT|e|jazz
+2009|Michael Bublé|Cry Me a River|INT||jazz
+2001|Robbie Williams|Beyond the Sea|UK,INT|e|jazz
+2009|Melody Gardot|Baby I'm a Fool|FR,INT|e|jazz|en
+2008|Melody Gardot|Worrisome Heart|FR|e|jazz|en
+2010|Gregory Porter|1960 What?|UK,FR||jazz|en
+2013|Gregory Porter|Liquid Spirit|INT|e|jazz
+2013|Gregory Porter|Hey Laura|UK,FR,DE|e|jazz|en
+2011|Esperanza Spalding|Black Gold|US,FR||jazz|en
+2010|Caro Emerald|A Night Like This|INT,NL|e|jazz
+2009|Caro Emerald|Back It Up|NL,DE,CH||jazz|en
+2012|Parov Stelar|Booty Swing|INT|e|dance
+2009|Caravan Palace|Jolie coquine|FR,INT|e|dance
+2015|Caravan Palace|Lone Digger|FR,INT|e|dance|en
+2015|Postmodern Jukebox|Creep|INT|e|jazz
+2023|Laufey|From the Start|INT|e|jazz
+2022|Laufey|Valentine|INT|e|jazz
+1962|Tony Bennett|I Left My Heart in San Francisco|INT||jazz
+1948|Yves Montand|C'est si bon|FR||chanson
+1937|Charles Trenet|Y'a d'la joie|FR|e|chanson
+1962|Henri Salvador|Syracuse|FR|e|chanson
+1948|Henri Salvador|Maladie d'amour|FR||chanson
+2000|Henri Salvador|Chambre avec vue|FR|e|jazz
+1965|Claude Nougaro|Armstrong|FR|e|jazz
+1965|Claude Nougaro|À bout de souffle|FR||jazz
+1978|Claude Nougaro|Tu verras|FR|e|jazz
+1987|Claude Nougaro|Nougayork|FR|e|chanson
+1963|Claude Nougaro|Cécile ma fille|FR|e|chanson
+1968|Michel Legrand|Les moulins de mon cœur|FR,INT|e|chanson
+1989|Michel Petrucciani|Looking Up|FR||jazz|xx
+2000|St Germain|Rose rouge|FR,INT|e|jazz|en
+2000|St Germain|So Flute|FR,INT|e|jazz|en
+2007|Stacey Kent|Ces petits riens|FR|e|jazz
+2013|Ibrahim Maalouf|True Sorry|FR|e|jazz|xx
+2011|Ibrahim Maalouf|Beirut|FR||jazz|xx
+2010|Youn Sun Nah|My Favorite Things|FR||jazz|en
+1981|Paolo Conte|Via con me|IT,FR,INT|e|jazz|it
+1956|Fats Domino|Blueberry Hill|INT|e|retro
+1961|Ray Charles|One Mint Julep|US||jazz
+1967|Dusty Springfield|The Look of Love|INT|e|jazz
+1931|Cab Calloway|Minnie the Moocher|INT|e|jazz
+1956|Louis Prima|Just a Gigolo / I Ain't Got Nobody|INT||jazz
+1957|Louis Prima|Jump, Jive an' Wail|INT||jazz
+1956|Louis Prima|Buona Sera|INT,IT|e|jazz|en
+1941|Glenn Miller|Chattanooga Choo Choo|INT|e|jazz
+1961|Acker Bilk|Stranger on the Shore|UK,INT||jazz
+1959|Chris Barber|Petite fleur|UK,DE||jazz|xx
+1963|Henry Mancini|The Pink Panther Theme|INT||jazz
+1959|Henry Mancini|Peter Gunn|INT|e|jazz
+1961|Henry Mancini|Moon River|INT||jazz
+1976|Bob Marley & The Wailers|Positive Vibration|INT,JA|e|reggae
+1977|Bob Marley & The Wailers|Natural Mystic|INT,JA|e|reggae
+1973|Bob Marley & The Wailers|Concrete Jungle|JA,INT|e|reggae
+1976|Bob Marley & The Wailers|War|JA,INT|e|reggae
+1979|Bob Marley & The Wailers|Africa Unite|JA,INT|e|reggae
+1970|The Melodians|Rivers of Babylon|JA||reggae
+1973|Toots & The Maytals|Funky Kingston|JA||reggae
+1967|Desmond Dekker|007 (Shanty Town)|JA,UK||reggae
+1970|Desmond Dekker|You Can Get It If You Really Want|JA,UK||reggae
+1974|Ken Boothe|Everything I Own|JA,UK|e|reggae
+1967|The Paragons|The Tide Is High|JA||reggae
+1978|Steel Pulse|Ku Klux Klan|JA,UK|e|reggae
+1978|Steel Pulse|Handsworth Revolution|JA,UK|e|reggae
+1978|Israel Vibration|The Same Song|JA|e|reggae
+1976|Max Romeo|Chase the Devil|JA,INT|e|reggae
+1985|Barrington Levy|Here I Come|JA||reggae
+1985|Barrington Levy|Under Mi Sensi|JA||reggae
+1983|Yellowman|Zungguzungguguzungguzeng|JA|e|reggae
+1982|Freddie McGregor|Big Ship|JA,UK|e|reggae
+1988|Ziggy Marley|Tomorrow People|JA,INT||reggae
+1988|Maxi Priest|Wild World|INT,JA||reggae
+1990|Maxi Priest|Close to You|INT,JA|e|reggae
+1994|Aswad|Shine|UK,DE,CH,FR|e|reggae|en
+1988|Aswad|Don't Turn Around|UK,DE||reggae|en
+1997|Sizzla|Praise Ye Jah|JA||reggae
+2003|Elephant Man|Pon de River, Pon de Bank|JA,US||reggae
+2005|Jah Cure|Longing For|JA||reggae
+2008|Mavado|So Special|JA||reggae
+2016|Vybz Kartel|Fever|JA||reggae
+2012|Popcaan|Only Man She Want|JA||reggae
+2014|Protoje|Who Knows|JA,INT|e|reggae
+2013|Chronixx|Here Comes Trouble|JA||reggae
+2008|Alborosie|Kingston Town|JA,IT|e|reggae|en
+2005|SOJA|True Love|US||reggae
+2005|Matisyahu|King Without a Crown|US||reggae
+2008|Matisyahu|One Day|US,INT|e|reggae
+2015|Stick Figure|World on Fire|US||reggae
+1997|Sublime|Santeria|US,INT|e|reggae
+1996|Sublime|What I Got|US||reggae
+1982|Alpha Blondy|Brigadier Sabari|FR|e|reggae|xx
+1984|Alpha Blondy|Cocody Rock!!!|FR|e|reggae
+1987|Alpha Blondy|Sweet Fanta Diallo|FR|e|reggae
+1996|Tiken Jah Fakoly|Mangercratie|FR||reggae
+2002|Tiken Jah Fakoly|Françafrique|FR||reggae
+2007|Tiken Jah Fakoly|Ouvrez les frontières|FR|e|reggae
+2004|Tiken Jah Fakoly|Plus rien ne m'étonne|FR|e|reggae
+1991|Tonton David|Peuples du monde|FR||reggae
+1995|Raggasonic|Bleu Blanc Rouge|FR||reggae
+1998|Pierpoljak|Pierpoljak|FR|e|reggae
+1997|Neg' Marrons|Lève-toi, bats-toi|FR||reggae
+2000|Neg' Marrons|Le bilan|FR|e|reggae
+2003|Dub Inc|Rude Boy|FR|e|reggae|en
+2010|Dub Inc|Tout ce qu'ils veulent|FR|e|reggae
+2013|Dub Inc|Better Run|FR||reggae|en
+2008|Danakil|Marley|FR|e|reggae
+2011|Danakil|Ne touche pas|FR|e|reggae
+2013|Naâman|Skanking Shoes|FR|e|reggae|en
+2015|Biga*Ranx|My Face|FR|e|reggae|en
+2017|Biga*Ranx|Liquid Sunshine|FR|e|reggae|en
+1998|Tryo|La main verte|FR|e|reggae
+1979|Serge Gainsbourg|Aux armes et cætera|FR||reggae
+1979|Serge Gainsbourg|Des laids des laids|FR||reggae
+2002|Gentleman|Dem Gone|DE,CH||reggae|en
+2004|Gentleman|Superior|DE,CH||reggae|en
+2005|Culcha Candela|Next Generation|DE||reggae
+2003|Seeed|Music Monks|DE||reggae|en
+2005|Seeed|Aufstehn|DE,CHD||reggae
+2005|Seeed|Schwinger|DE||reggae
+1979|The Specials|A Message to You Rudy|UK,INT|e|reggae
+1981|The Specials|Ghost Town|UK,INT|e|reggae
+1979|Madness|One Step Beyond|INT|e|reggae
+1979|The Selecter|On My Radio|UK||reggae
+1978|The Police|So Lonely|INT|e|reggae
+1980|UB40|Food for Thought|UK|e|reggae
+1986|UB40|Sing Our Own Song|UK,NL||reggae
+1994|Los Pericos|Runaway|LATAM||reggae|en
+1998|Los Pericos|Pupilas lejanas|LATAM||reggae
+2004|Los Cafres|Si el amor se cae|LATAM||reggae
+1999|Gondwana|Verde amarillo y rojo|LATAM||reggae
+1998|Gondwana|Armonía de amor|LATAM||reggae
+2010|Cultura Profética|La complicidad|LATAM||reggae
+2008|Dread Mar I|Tú sin mí|LATAM|e|reggae
+2008|Natiruts|Natiruts reggae power|LATAM,PT|e|reggae
+1996|Skank|Garota nacional|LATAM,PT||reggae

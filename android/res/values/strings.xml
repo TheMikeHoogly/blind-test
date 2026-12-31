@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="tab_host">🖥 Écran du jeu</string>
+  <string name="tab_play">📱 Je joue</string>
+  <string name="running">Le jeu tourne sur ce téléphone</string>
+  <string name="quit_q">Arrêter le Blind Test ? Les autres joueurs seront déconnectés.</string>
+  <string name="quit">Arrêter</string>
+  <string name="hide">Continuer</string>
+  <string name="starting">Démarrage…</string>
+  <string name="failed">Le jeu n’a pas pu démarrer sur ce téléphone.</string>
+</resources>

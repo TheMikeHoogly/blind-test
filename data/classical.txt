@@ -1,0 +1,130 @@
+# Musique classique : année|compositeur|titre|recherche|mots à retrouver dans le résultat (a/b = l'un ou l'autre)
+1670|Jean-Baptiste Lully|Marche pour la cérémonie des Turcs|lully marche ceremonie turcs|marche turcs/turc/turkish
+1692|Marc-Antoine Charpentier|Te Deum (Eurovision)|charpentier te deum prelude|te deum prelude/marche/prélude
+1694|Johann Pachelbel|Canon|pachelbel canon in d|canon
+1704|Jean-Sébastien Bach|Toccata et fugue en ré mineur|bach toccata and fugue in d minor bwv 565|toccata 565/fugue d/re
+1717|Georg Friedrich Haendel|Water Music|handel water music hornpipe|water hornpipe/hornpipes
+1720|Jean-Sébastien Bach|Suite pour violoncelle n° 1 (Prélude)|bach cello suite no 1 in g major prelude|cello/violoncelle suite 1 prelude
+1721|Jean-Sébastien Bach|Concerto brandebourgeois n° 3|bach brandenburg concerto no 3 allegro|brandenburg/brandebourgeois/brandenburgisches 3
+1722|Jean-Sébastien Bach|Prélude en do majeur (Le Clavier bien tempéré)|bach well tempered clavier prelude in c major bwv 846|prelude 846 c/ut/do
+1723|Jean-Sébastien Bach|Jésus, que ma joie demeure|bach jesu joy of man's desiring|jesu/jesus joy/joie/bleibet
+1725|Antonio Vivaldi|Le Printemps|vivaldi four seasons spring allegro|spring/primavera/printemps allegro
+1725|Antonio Vivaldi|L'Été (l'orage)|vivaldi four seasons summer presto|summer/estate/ete presto
+1725|Antonio Vivaldi|L'Automne|vivaldi four seasons autumn allegro|autumn/autunno/automne allegro
+1725|Antonio Vivaldi|L'Hiver|vivaldi four seasons winter allegro non molto|winter/inverno/hiver allegro
+1727|Georg Friedrich Haendel|Zadok the Priest|handel zadok the priest|zadok
+1731|Jean-Sébastien Bach|Air sur la corde de sol|bach air on the g string orchestral suite no 3|air 3/string
+1733|Georg Friedrich Haendel|Sarabande|handel sarabande suite d minor hwv 437|sarabande
+1735|Jean-Philippe Rameau|Les Sauvages (Les Indes galantes)|rameau les indes galantes les sauvages|sauvages
+1739|Jean-Sébastien Bach|Badinerie|bach orchestral suite no 2 badinerie|badinerie
+1741|Georg Friedrich Haendel|Hallelujah (Le Messie)|handel messiah hallelujah|hallelujah/alleluia
+1741|Jean-Sébastien Bach|Variations Goldberg (Aria)|bach goldberg variations aria|goldberg aria
+1749|Georg Friedrich Haendel|Musique pour les feux d'artifice royaux|handel music for the royal fireworks la rejouissance|fireworks rejouissance
+1771|Luigi Boccherini|Menuet|boccherini minuet string quintet|minuet/menuet/minuetto
+1783|Wolfgang Amadeus Mozart|Marche turque|mozart piano sonata 11 rondo alla turca|turca/turkish/turque
+1785|Wolfgang Amadeus Mozart|Concerto pour piano n° 21 (Andante)|mozart piano concerto no 21 andante|concerto 21 andante
+1786|Wolfgang Amadeus Mozart|Les Noces de Figaro (Ouverture)|mozart le nozze di figaro overture|figaro overture/sinfonia/ouverture
+1787|Wolfgang Amadeus Mozart|Une petite musique de nuit|mozart eine kleine nachtmusik allegro|nachtmusik/serenade allegro
+1788|Wolfgang Amadeus Mozart|Symphonie n° 40|mozart symphony no 40 molto allegro|symphony/symphonie/sinfonie 40 allegro
+1791|Wolfgang Amadeus Mozart|Air de la Reine de la nuit (La Flûte enchantée)|mozart die zauberflote der holle rache|holle/hoelle rache
+1791|Wolfgang Amadeus Mozart|Requiem (Lacrimosa)|mozart requiem lacrimosa|requiem lacrimosa
+1791|Wolfgang Amadeus Mozart|Concerto pour clarinette (Adagio)|mozart clarinet concerto adagio|clarinet/clarinette/klarinettenkonzert adagio
+1796|Joseph Haydn|Concerto pour trompette|haydn trumpet concerto allegro|trumpet/trompette/trompetenkonzert
+1798|Ludwig van Beethoven|Sonate Pathétique (Adagio)|beethoven piano sonata no 8 pathetique adagio cantabile|adagio 8/pathetique
+1801|Ludwig van Beethoven|Sonate au clair de lune|beethoven moonlight sonata adagio sostenuto|adagio moonlight/14/mondschein
+1808|Ludwig van Beethoven|Symphonie n° 5|beethoven symphony no 5 allegro con brio|symphony/symphonie/sinfonie 5 allegro brio
+1808|Ludwig van Beethoven|Symphonie n° 6 « Pastorale »|beethoven symphony no 6 pastoral allegro ma non troppo|symphony/symphonie/sinfonie 6 allegro/awakening/erwachen
+1810|Ludwig van Beethoven|La Lettre à Élise|beethoven fur elise|elise
+1812|Ludwig van Beethoven|Symphonie n° 7 (Allegretto)|beethoven symphony no 7 allegretto|symphony/symphonie/sinfonie 7 allegretto
+1816|Gioachino Rossini|Largo al factotum (Le Barbier de Séville)|rossini il barbiere di siviglia largo al factotum|largo factotum
+1817|Gioachino Rossini|La Pie voleuse (Ouverture)|rossini la gazza ladra overture|gazza overture/sinfonia/ouverture
+1824|Ludwig van Beethoven|Ode à la joie (Symphonie n° 9)|beethoven symphony no 9 ode to joy|ode/freude/9 joy/freude/choral/finale
+1825|Franz Schubert|Ave Maria|schubert ave maria|ave maria
+1827|Franz Schubert|Trio n° 2 (Andante, Barry Lyndon)|schubert piano trio no 2 andante con moto|trio 2 andante
+1828|Franz Schubert|Sérénade|schubert standchen serenade schwanengesang|standchen/serenade
+1829|Gioachino Rossini|Guillaume Tell (Ouverture)|rossini william tell overture finale|tell overture/ouverture/finale
+1830|Hector Berlioz|Symphonie fantastique (Marche au supplice)|berlioz symphonie fantastique marche au supplice|marche/march supplice/scaffold
+1832|Frédéric Chopin|Nocturne en mi bémol majeur|chopin nocturne op 9 no 2|nocturne/nocturnes 9 2
+1834|Frédéric Chopin|Fantaisie-Impromptu|chopin fantaisie impromptu|impromptu fantaisie/66/fantasie
+1838|Robert Schumann|Rêverie|schumann kinderszenen traumerei|traumerei/reverie
+1839|Frédéric Chopin|Marche funèbre|chopin piano sonata no 2 marche funebre|marche/march funebre/funeral
+1839|Frédéric Chopin|Prélude « La Goutte d'eau »|chopin prelude op 28 no 15 raindrop|28 15
+1842|Felix Mendelssohn|Marche nuptiale|mendelssohn wedding march midsummer night's dream|wedding/nuptiale/hochzeitsmarsch
+1842|Frédéric Chopin|Polonaise héroïque|chopin polonaise op 53 heroic|polonaise 53/heroic/heroique
+1842|Giuseppe Verdi|Va, pensiero (Nabucco)|verdi nabucco va pensiero|va pensiero
+1844|Felix Mendelssohn|Concerto pour violon|mendelssohn violin concerto e minor allegro molto appassionato|violin/violon concerto allegro
+1847|Franz Liszt|Rhapsodie hongroise n° 2|liszt hungarian rhapsody no 2|hungarian/hongroise/ungarische 2
+1848|Johann Strauss père|Marche de Radetzky|strauss radetzky march|radetzky
+1850|Franz Liszt|Rêve d'amour|liszt liebestraum no 3|liebestraum/liebestraume/reve
+1850|Richard Wagner|Marche nuptiale (Lohengrin)|wagner lohengrin bridal chorus treulich gefuhrt|bridal/treulich
+1851|Franz Liszt|La Campanella|liszt la campanella|campanella
+1851|Giuseppe Verdi|La donna è mobile (Rigoletto)|verdi rigoletto la donna e mobile|donna mobile
+1853|Giuseppe Verdi|Libiamo ne' lieti calici (La Traviata)|verdi la traviata libiamo brindisi|libiamo/brindisi
+1858|Jacques Offenbach|Galop infernal (French Cancan)|offenbach orpheus in the underworld can can galop infernal|can/cancan/galop
+1859|Charles Gounod|Air des bijoux (Faust)|gounod faust air des bijoux ah je ris|bijoux/ris
+1866|Franz von Suppé|Cavalerie légère (Ouverture)|suppe light cavalry overture|light/leichte/cavalerie overture/kavallerie/ouverture
+1867|Johann Strauss|Le Beau Danube bleu|strauss the blue danube|danube/donau
+1867|Modeste Moussorgski|Une nuit sur le mont Chauve|mussorgsky night on bald mountain|bald/bare/chauve
+1868|Edvard Grieg|Concerto pour piano|grieg piano concerto a minor allegro molto moderato|concerto allegro moderato
+1868|Johannes Brahms|Berceuse|brahms wiegenlied lullaby op 49|wiegenlied/lullaby/berceuse
+1869|Johannes Brahms|Danse hongroise n° 5|brahms hungarian dance no 5|hungarian/hongroise/ungarische 5
+1870|Richard Wagner|La Chevauchée des Walkyries|wagner ride of the valkyries|valkyries/walkurenritt/walkyries
+1871|Giuseppe Verdi|Marche triomphale (Aïda)|verdi aida triumphal march|aida march/marcia/gloria/marche
+1872|Georges Bizet|Farandole (L'Arlésienne)|bizet l'arlesienne suite farandole|farandole
+1874|Camille Saint-Saëns|Danse macabre|saint-saens danse macabre|danse macabre
+1874|Giuseppe Verdi|Requiem (Dies iræ)|verdi requiem dies irae|dies irae
+1874|Modeste Moussorgski|Tableaux d'une exposition (Promenade)|mussorgsky pictures at an exhibition promenade|promenade
+1875|Edvard Grieg|Au matin (Peer Gynt)|grieg peer gynt morning mood|morning/morgenstimmung/matin
+1875|Edvard Grieg|Dans l'antre du roi de la montagne|grieg in the hall of the mountain king|hall/antre mountain/montagne
+1875|Georges Bizet|Habanera (Carmen)|bizet carmen habanera l'amour est un oiseau rebelle|habanera/oiseau
+1875|Georges Bizet|Toréador (Carmen)|bizet carmen toreador votre toast|toreador/toreadors/toast
+1875|Piotr Ilitch Tchaïkovski|Concerto pour piano n° 1|tchaikovsky piano concerto no 1 allegro non troppo|concerto 1 allegro
+1877|Piotr Ilitch Tchaïkovski|Le Lac des cygnes|tchaikovsky swan lake scene|swan/cygnes/schwanensee scene/moderato
+1880|Piotr Ilitch Tchaïkovski|Ouverture 1812|tchaikovsky 1812 overture|1812
+1881|Jacques Offenbach|Barcarolle (Les Contes d'Hoffmann)|offenbach barcarolle belle nuit les contes d'hoffmann|barcarolle/nuit
+1883|Léo Delibes|Duo des fleurs (Lakmé)|delibes lakme flower duet|lakme/flower flower/fleurs/dome
+1886|Camille Saint-Saëns|Aquarium (Le Carnaval des animaux)|saint-saens carnival of the animals aquarium|aquarium
+1886|Camille Saint-Saëns|Le Cygne (Le Carnaval des animaux)|saint-saens carnival of the animals the swan|swan/cygne
+1887|Gabriel Fauré|Pavane|faure pavane op 50|pavane
+1888|Erik Satie|Gymnopédie n° 1|satie gymnopedie no 1|gymnopedie/gymnopedies 1
+1888|Nikolaï Rimski-Korsakov|Shéhérazade|rimsky-korsakov scheherazade|scheherazade/sheherazade
+1890|Alexandre Borodine|Danses polovtsiennes|borodin polovtsian dances|polovtsian/polovtsiennes
+1890|Erik Satie|Gnossienne n° 1|satie gnossienne no 1|gnossienne/gnossiennes 1
+1890|Pietro Mascagni|Intermezzo (Cavalleria rusticana)|mascagni cavalleria rusticana intermezzo|intermezzo
+1890|Piotr Ilitch Tchaïkovski|Valse de La Belle au bois dormant|tchaikovsky sleeping beauty waltz|sleeping/belle waltz/valse
+1892|Piotr Ilitch Tchaïkovski|Danse de la fée Dragée (Casse-Noisette)|tchaikovsky nutcracker dance of the sugar plum fairy|sugar/dragee
+1892|Piotr Ilitch Tchaïkovski|Valse des fleurs (Casse-Noisette)|tchaikovsky nutcracker waltz of the flowers|waltz/valse flowers/fleurs
+1892|Ruggero Leoncavallo|Vesti la giubba (Pagliacci)|leoncavallo pagliacci vesti la giubba|vesti
+1893|Antonín Dvořák|Symphonie du Nouveau Monde|dvorak symphony no 9 from the new world allegro con fuoco|symphony/symphonie 9 fuoco
+1894|Claude Debussy|Prélude à l'après-midi d'un faune|debussy prelude a l'apres-midi d'un faune|faune
+1894|Jules Massenet|Méditation de Thaïs|massenet thais meditation|meditation
+1896|Richard Strauss|Ainsi parlait Zarathoustra|strauss also sprach zarathustra sunrise|zarathustra
+1897|Paul Dukas|L'Apprenti sorcier|dukas the sorcerer's apprentice|sorcerers/apprenti/sorcerer
+1900|Giacomo Puccini|E lucevan le stelle (Tosca)|puccini tosca e lucevan le stelle|lucevan
+1900|Nikolaï Rimski-Korsakov|Le Vol du bourdon|rimsky-korsakov flight of the bumblebee|bumblebee/bumble/bourdon
+1901|Edward Elgar|Pomp and Circumstance|elgar pomp and circumstance march no 1|pomp 1
+1901|Sergueï Rachmaninov|Concerto pour piano n° 2|rachmaninoff piano concerto no 2 moderato|concerto 2 moderato
+1904|Giacomo Puccini|Un bel dì vedremo (Madame Butterfly)|puccini madama butterfly un bel di vedremo|bel di
+1904|Gustav Mahler|Adagietto (Symphonie n° 5)|mahler adagietto|adagietto
+1905|Claude Debussy|Clair de lune|debussy clair de lune suite bergamasque|clair lune
+1910|Igor Stravinsky|L'Oiseau de feu|stravinsky the firebird infernal dance|firebird/oiseau infernal/infernale/finale
+1913|Igor Stravinsky|Le Sacre du printemps|stravinsky the rite of spring augurs of spring|augurs/augures
+1918|Giacomo Puccini|O mio babbino caro|puccini gianni schicchi o mio babbino caro|babbino
+1918|Gustav Holst|Mars (Les Planètes)|holst the planets mars the bringer of war|mars
+1918|Gustav Holst|Jupiter (Les Planètes)|holst the planets jupiter the bringer of jollity|jupiter
+1924|George Gershwin|Rhapsody in Blue|gershwin rhapsody in blue|rhapsody blue
+1926|Giacomo Puccini|Nessun dorma (Turandot)|puccini turandot nessun dorma|nessun
+1928|Maurice Ravel|Boléro|ravel bolero|bolero
+1934|Sergueï Rachmaninov|Rhapsodie sur un thème de Paganini|rachmaninoff rhapsody on a theme of paganini variation 18|paganini 18
+1935|Sergueï Prokofiev|Danse des chevaliers (Roméo et Juliette)|prokofiev romeo and juliet dance of the knights|knights/chevaliers/montagues
+1936|Sergueï Prokofiev|Pierre et le loup|prokofiev peter and the wolf|peter/pierre wolf/loup
+1937|Carl Orff|O Fortuna (Carmina Burana)|orff carmina burana o fortuna|fortuna
+1938|Samuel Barber|Adagio pour cordes|barber adagio for strings|adagio strings
+1939|Joaquín Rodrigo|Concerto d'Aranjuez|rodrigo concierto de aranjuez adagio|aranjuez adagio
+1942|Aram Khatchatourian|Danse du sabre|khachaturian sabre dance|sabre/saber
+1956|Dmitri Chostakovitch|Valse n° 2|shostakovich waltz no 2|waltz/valse 2
+1978|Arvo Pärt|Spiegel im Spiegel|arvo part spiegel im spiegel|spiegel
+1982|Philip Glass|Opening (Glassworks)|philip glass glassworks opening|opening
+1993|Michael Nyman|The Heart Asks Pleasure First (La Leçon de piano)|michael nyman the heart asks pleasure first|heart pleasure
+2004|Ludovico Einaudi|Nuvole bianche|ludovico einaudi nuvole bianche|nuvole
+2004|Ludovico Einaudi|Una mattina|ludovico einaudi una mattina|mattina
